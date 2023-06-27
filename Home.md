@@ -1,5 +1,7 @@
 # Object Categorization Framework
 
-To reference FormLists used in Object Categorization Framework go here.
+Welcome to the Object Categorization Framework wiki!
 
-To reference Keywords used in Object Categorization Framework go here.
+To reference FormLists used in Object Categorization Framework [go here](https://github.com/GroundAura/Object-Categorization-Framework/wiki/FormList-Reference).
+
+To reference Keywords used in Object Categorization Framework [go here](https://github.com/GroundAura/Object-Categorization-Framework/wiki/Keyword-Reference).
