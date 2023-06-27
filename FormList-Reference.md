@@ -4,7 +4,7 @@
 
 ## AMMUNITION [`AMMO`]
 
-### Item (Ammo)
+### Item
 
 > Used as way to import [`AMMO`] items into FormLists, as currently creating ammo collections in FLM v1.7.0 causes CTDs.
 
@@ -36,7 +36,7 @@
 
 ## CELL [`CELL`]
 
-### Plane (Cell)
+### Plane
 
 > Used to signify a cell is on a plane of existence other than Mundas.
 
@@ -48,7 +48,7 @@
 
 - ~~`OCF_FL_CELL_Test`~~ **UNUSED**
 
-### Temperature (Cell)
+### Temperature
 
 > Used to signify a cell has a significantly abnormal temperature.
 
@@ -60,7 +60,7 @@
 
 ## CONTAINER [`CONT`]
 
-### Type (Container)
+### Type
 
 > todo
 
@@ -92,13 +92,13 @@
 
 ## DOOR [`DOOR`]
 
-### Trap (Door)
+### Trap
 
 > todo
 
 - `OCF_FL_DOOR_Trap`
 
-### Type (Door)
+### Type
 
 > todo
 
@@ -108,7 +108,7 @@
 
 ## EXPLOSION [`EXPL`]
 
-### Element (Explosion)
+### Element
 
 > todo
 
@@ -148,7 +148,7 @@
 
 ## FACTION [`FACT`]
 
-### Hostility (Faction)
+### Hostility
 
 > todo
 
@@ -158,7 +158,7 @@
 
 ## HAZARD [`HAZD`]
 
-### Element (Hazard)
+### Element
 
 > todo
 
@@ -182,7 +182,7 @@
 
 - `OCF_FL_HAZD_ElementShock`
 
-### Temperature (Hazard)
+### Temperature
 
 > todo
 
@@ -216,7 +216,7 @@
 
 ## LIGHT [`LIGH`]
 
-### Element (Light)
+### Element
 
 > todo
 
@@ -234,7 +234,7 @@
 
 - `OCF_FL_LIGH_HeldElementSun`
 
-### Item (Light)
+### Item
 
 > todo
 
@@ -254,7 +254,7 @@
 
   - `OCF_FL_LIGH_HeldTorch`
 
-### Temperature (Light)
+### Temperature
 
 > todo
 
@@ -288,7 +288,7 @@
 
 ## MOVEABLE STATIC [`MSTT`]
 
-### Temperature (Moveable Static)
+### Temperature
 
 > todo
 
@@ -322,7 +322,7 @@
 
 ## PROJECTILE [`PROJ`]
 
-### Element (Projectile)
+### Element
 
 > todo
 
@@ -358,7 +358,7 @@
 
 - `OCF_FL_PROJ_ElementWind`
 
-### Temperature (Projectile)
+### Temperature
 
 > todo
 
@@ -388,13 +388,13 @@
 
     - ~~`OCF_FL_PROJ_HeatSource_OtherTiny`~~ **UNUSED**
 
-### Trap (Projectile)
+### Trap
 
 > todo
 
 - `OCF_FL_PROJ_Trap`
 
-### Type (Projectile)
+### Type
 
 > todo
 
@@ -418,7 +418,7 @@
 
 ## SOUND MARKER [`SOUN`]
 
-### Resources (Sound Marker)
+### Resources
 
 > todo
 
@@ -428,13 +428,13 @@
 
 ## STATIC [`STAT`]
 
-### Resources (Static)
+### Resources
 
 > todo
 
 - `OCF_FL_STAT_WoodSource`
 
-### Temperature (Static)
+### Temperature
 
 > todo
 
@@ -464,7 +464,7 @@
 
     - `OCF_FL_STAT_HeatSource_OtherTiny`
 
-### Trap (Static)
+### Trap
 
 > todo
 
@@ -474,7 +474,7 @@
 
 ## TREE [`TREE`]
 
-### Harvestable (Tree)
+### Harvestable
 
 > todo
 
@@ -496,7 +496,7 @@
 
     - `OCF_FL_TREE_FlorPlant_Other`
 
-### Resources (Tree)
+### Resources
 
 > todo
 
@@ -506,7 +506,7 @@
 
 ## WORLDSPACE [`WRLD`]
 
-### Plane (Worldspace)
+### Plane
 
 > todo
 
@@ -532,13 +532,13 @@
 
 - `OCF_FL_WRLD_Test`
 
-### Size (Worldspace)
+### Size
 
 > todo
 
 - ~~`OCF_FL_WRLD_Cramped`~~ **UNUSED**
 
-### Temperature (Worldspace)
+### Temperature
 
 > todo
 
@@ -550,7 +550,7 @@
 
 ## WEATHER [`WTHR`]
 
-### Type (Weather)
+### Type
 
 > todo
 
