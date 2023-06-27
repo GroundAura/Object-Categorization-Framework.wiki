@@ -1,5 +1,7 @@
 # Object Categorization Framework - Keyword Reference
 
+---
+
 ## ACTIVATOR [`ACTI`]
 
 ---

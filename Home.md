@@ -1,5 +1,7 @@
 # Object Categorization Framework
 
+---
+
 Welcome to the Object Categorization Framework wiki!
 
 Object Categorization Framework is a utility mod for Skyrim SE to save time on modders having to patch parts of mods that are commonly reused for similar functions.
