@@ -1074,6 +1074,32 @@
 
 ### Temperature
 
+- `OCF_ActiHeatSource`
+
+  - `OCF_ActiHeatSource_Fire`
+
+    - `OCF_ActiHeatSource_FireHuge`
+
+    - `OCF_ActiHeatSource_FireLarge`
+
+    - `OCF_ActiHeatSource_FireMedium`
+
+    - `OCF_ActiHeatSource_FireSmall`
+
+    - ~~`OCF_ActiHeatSource_FireTiny`~~ **UNUSED**
+
+  - `OCF_ActiHeatSource_Other`
+
+    - `OCF_ActiHeatSource_OtherHuge`
+
+    - `OCF_ActiHeatSource_OtherLarge`
+
+    - `OCF_ActiHeatSource_OtherMedium`
+
+    - `OCF_ActiHeatSource_OtherSmall`
+
+    - ~~`OCF_ActiHeatSource_OtherTiny`~~ **UNUSED**
+
 ### Type
 
 ---
@@ -1147,6 +1173,32 @@
 ## NON-PLAYER CHARACTER (ACTOR) [`NPC_`]
 
 ### Temperature
+
+- `OCF_ActiHeatSource`
+
+  - `OCF_ActiHeatSource_Fire`
+
+    - `OCF_ActiHeatSource_FireHuge`
+
+    - `OCF_ActiHeatSource_FireLarge`
+
+    - `OCF_ActiHeatSource_FireMedium`
+
+    - `OCF_ActiHeatSource_FireSmall`
+
+    - ~~`OCF_ActiHeatSource_FireTiny`~~ **UNUSED**
+
+  - `OCF_ActiHeatSource_Other`
+
+    - `OCF_ActiHeatSource_OtherHuge`
+
+    - `OCF_ActiHeatSource_OtherLarge`
+
+    - `OCF_ActiHeatSource_OtherMedium`
+
+    - `OCF_ActiHeatSource_OtherSmall`
+
+    - ~~`OCF_ActiHeatSource_OtherTiny`~~ **UNUSED**
 
 ---
 
