@@ -4,53 +4,1149 @@
 
 ## ACTIVATOR [`ACTI`]
 
+### Temperature
+
+- `OCF_ActiHeatSource`
+
+  - `OCF_ActiHeatSource_Fire`
+
+    - `OCF_ActiHeatSource_FireHuge`
+
+    - `OCF_ActiHeatSource_FireLarge`
+
+    - `OCF_ActiHeatSource_FireMedium`
+
+    - `OCF_ActiHeatSource_FireSmall`
+
+    - ~~`OCF_ActiHeatSource_FireTiny`~~ **UNUSED**
+
+  - `OCF_ActiHeatSource_Other`
+
+    - `OCF_ActiHeatSource_OtherHuge`
+
+    - `OCF_ActiHeatSource_OtherLarge`
+
+    - `OCF_ActiHeatSource_OtherMedium`
+
+    - `OCF_ActiHeatSource_OtherSmall`
+
+    - ~~`OCF_ActiHeatSource_OtherTiny`~~ **UNUSED**
+
+### Trap
+
+- `OCF_ActiTrap`
+
+### Type
+
+- `OCF_ActiAllMakerStone` - An All-Maker stone.
+
+- `OCF_ActiAshPile` - A pile of remains like ash or goo.
+
+- `OCF_ActiBird` - A bird like a Hawk or Felstaad Tern.
+
+- `OCF_ActiBlackBook` - A Black Book. Specifically only the ones that send you from Apocrypha back to Nirn.
+
+- `OCF_ActiCritter` - A critter like a bug or fish.
+
+  - `OCF_ActiCritter_Bug` - A bug like a bee or butterfly.
+
+    - `OCF_ActiCritter_BugBee` - A bee.
+
+    - `OCF_ActiCritter_BugButterfly` - A butterfly or moth.
+
+    - `OCF_ActiCritter_BugDragonfly` - A dragonfly or dartwing.
+
+    - `OCF_ActiCritter_BugFirefly` - A firefly or torchbug.
+
+  - `OCF_ActiCritter_Crab` - A crab.
+
+  - `OCF_ActiCritter_Fish` - A fish.
+
+    - `OCF_ActiCritter_FishFood` - A fish that gives you food, like a salmon.
+
+    - `OCF_ActiCritter_FishIngr` - A fish that gives you an ingredient, like a River Betty.
+
+- `OCF_ActiDisplay` - A decorative activator used to display items.
+
+  - `OCF_ActiDisplay_Bookshelf` - A bookshelf.
+
+  - `OCF_ActiDisplay_Bust` - A bust of a head.
+
+  - ~~`OCF_ActiDisplay_Case` - A display case.~~ **UNUSED**
+
+  - `OCF_ActiDisplay_Mannequin` - A mannequin.
+
+  - `OCF_ActiDisplay_Rack` - A weapon or shield rack.
+
+- `OCF_ActiDoomstone` - A standing stone.
+
+- ~~`OCF_ActiItem` - An activator that gives you an item upon activating.~~ **UNUSED**
+
+- `OCF_ActiLava` - Lava.
+
+- `OCF_ActiMapMarker` - An activator that adds a map marker to your map upon activating.
+
+- ~~`OCF_ActiShelter`~~ **UNUSED**
+
+  - ~~`OCF_ActiShelter_Tent`~~ **UNUSED**
+
+- `OCF_ActiShrine` - A shrine to a deity or other figure.
+
+- ~~`OCF_ActiSpider`~~ **UNUSED**
+
+- `OCF_ActiSoil` - Soil used for planting.
+
+- `OCF_ActiTorchSconce` - A sconce for holding a torch.
+
+- `OCF_ActiThrallCattle` - A vampire's thrall used as cattle.
+
+- `OCF_ActiTrigger` - An activator that triggers something upon activating.
+
+  - `OCF_ActiTrigger_Button` - A pressable button.
+
+  - `OCF_ActiTrigger_ClawDoorRing` - A turnable puzzle ring on a dragon claw door.
+
+    - `OCF_ActiTrigger_ClawDoorRing_Small` - A small/inner turnable puzzle ring on a dragon claw door.
+
+    - `OCF_ActiTrigger_ClawDoorRing_Medium` - A medium/middle turnable puzzle ring on a dragon claw door.
+
+    - `OCF_ActiTrigger_ClawDoorRing_Large` - A large/outer turnable puzzle ring on a dragon claw door.
+
+  - `OCF_ActiTrigger_ClawKeyhole` - A keyhole for a dragon claw.
+
+  - `OCF_ActiTrigger_DoorBar` - A lowerable bar that blocks opening a door from one side.
+
+  - `OCF_ActiTrigger_Lever` - A pullable lever.
+
+  - `OCF_ActiTrigger_Pillar` - A turnable Nordic puzzle pillar.
+
+  - `OCF_ActiTrigger_PullBar` - A pullable bar.
+
+  - `OCF_ActiTrigger_PullChain` - A pullable ring on a chain.
+
+  - `OCF_ActiTrigger_Valve` - A turnable Dwemer valve.
+
+- `OCF_ActiVein` - A minable deposit of resources.
+
+  - `OCF_ActiVein_Chitin` - A minable deposit of chitin, such as a Shellbug.
+
+  - `OCF_ActiVein_Mineral` - A minable deposit of minerals, such as ore, gems, or stone.
+
+- ~~`OCF_ActiWater` - Water.~~ **UNUSED**
+
+- `OCF_FlorCoinpile` - A harvestable pile of coins.
+
+- `OCF_FlorOther` - A miscellaneous harvestable.
+
+  - ~~`OCF_FlorOther_Food` - A miscellaneous harvestable that gives you food.~~ **UNUSED**
+
+  - `OCF_FlorOther_Ingr` - A miscellaneous harvestable that gives you an ingredient.
+
+  - `OCF_FlorOther_Other` - A miscellaneous harvestable that gives you some other item.
+
+- `OCF_FlorPlant` - A harvestable plant.
+
+  - ~~`OCF_FlorPlant_Food` - A harvestable plant that gives you food.~~ **UNUSED**
+
+  - ~~`OCF_FlorPlant_Hanging` - A harvestable plant that has already been picked and is hanging to dry.~~ **UNUSED**
+
+  - `OCF_FlorPlant_Ingr` - A harvestable plant that gives you an ingredient.
+
+  - ~~`OCF_FlorPlant_Mushroom` - A harvestable plant that gives you an mushroom.~~ **UNUSED**
+
+  - `OCF_FlorPlant_Nirnroot` - A harvestable plant that gives you nirnroot.
+
+  - ~~`OCF_FlorPlant_SoulHusk` - A harvestable plant that gives you a soul husk.~~ **UNUSED**
+
 ---
 
 ## AMMUNITION [`AMMO`]
+
+### Element
+
+- `MagicDamageFire`
+
+- `MagicDamageFrost`
+
+- `MagicDamageShock`
+
+- `MAG_MagicDamagePoison`
+
+- `MAG_MagicDamageSun`
+
+### Inventory Material
+
+### Inventory Rarity
+
+- `OCF_RarityAedric`
+
+- `OCF_RarityDaedric`
+
+### Inventory Style
+
+### Material A
+
+### Material B
+
+### Throwable
+
+- `OCF_WeapThrowable`
+
+### Type
+
+- `OCF_AmmoTypeArrow`
+
+  - `OCF_AmmoTypeArrow_Basic`
+
+  - `OCF_AmmoTypeGreatarrow`
+
+  - `OCF_AmmoTypeJavelin`
+
+- `OCF_AmmoTypeBolt`
+
+- `OCF_AmmoTypeBullet`
+
+  - `OCF_AmmoTypeBullet1H`
+
+    - `OCF_AmmoTypeBullet1H_Basic`
+
+    - ~~`OCF_AmmoTypeBullet1H_Shotgun`~~ **UNUSED**
+
+    - ~~`OCF_AmmoTypeBullet1H_Launcher`~~ **UNUSED**
+
+  - `OCF_AmmoTypeBullet2H`
+
+    - `OCF_AmmoTypeBullet2H_Basic`
+
+    - `OCF_AmmoTypeBullet2H_Shotgun`
+
+    - `OCF_AmmoTypeBullet2H_Launcher`
+
+- `OCF_AmmoTypeDart`
+
+- `OCF_AmmoTypeSlingshot`
+
+- `OCF_WeapTypeMelee`
+
+  - `WeapTypeDagger`
+
+  - `WeapTypeWarAxe`
+
+    - `OCF_WeapTypeHatchet1H`
+
+  - `OCF_WeapTypePole1H`
+
+    - `OCF_WeapTypeJavelin1H`
+
+- `WAF_WeapTypeGrenade`
 
 ---
 
 ## ARMOR [`ARMO`]
 
+### Artifacts
+
+- `OCF_Artifact`
+
+  - `OCF_ArtifactAedric`
+
+    - `OCF_ArtifactAedric_AmuletKings`
+
+    - `OCF_ArtifactAedric_AurielShield`
+
+    - `OCF_ArtifactAedric_Crusader`
+
+      - `OCF_ArtifactAedric_CrusaderHelm`
+
+      - `OCF_ArtifactAedric_CrusaderCuirass`
+
+      - `OCF_ArtifactAedric_CrusaderGauntlets`
+
+      - `OCF_ArtifactAedric_CrusaderBoots`
+
+      - `OCF_ArtifactAedric_CrusaderShield`
+
+    - `OCF_ArtifactAedric_LordMail`
+
+    - `OCF_ArtifactAedric_Morihaus`
+
+      - `OCF_ArtifactAedric_MorihausCuirass`
+
+    - `OCF_ArtifactAedric_RingPhynaster`
+
+    - `OCF_ArtifactAedric_RingWarlock`
+
+    - `OCF_ArtifactAedric_RingWind`
+
+  - `OCF_ArtifactDaedric`
+
+    - `OCF_ArtifactDaedric_EbonyMail`
+
+    - `OCF_ArtifactDaedric_GrayCowlNocturnal`
+
+    - `OCF_ArtifactDaedric_MasqueClavicusVile`
+
+    - `OCF_ArtifactDaedric_Nightingale`
+
+      - `OCF_ArtifactDaedric_NightingaleHelmet`
+
+      - `OCF_ArtifactDaedric_NightingaleCuirass`
+
+      - `OCF_ArtifactDaedric_NightingaleGauntlets`
+
+      - `OCF_ArtifactDaedric_NightingaleBoots`
+
+    - `OCF_ArtifactDaedric_RingMoonStar`
+
+    - `OCF_ArtifactDaedric_RingHircine`
+
+    - `OCF_ArtifactDaedric_RingKhajiit`
+
+    - `OCF_ArtifactDaedric_RingNamira`
+
+    - `OCF_ArtifactDaedric_SanctuaryAmulet`
+
+    - `OCF_ArtifactDaedric_SaviorHide`
+
+    - `OCF_ArtifactDaedric_Spellbreaker`
+
+  - `OCF_ArtifactDwarven`
+
+    - `OCF_ArtifactDwarven_AetherialCrown`
+
+    - `OCF_ArtifactDwarven_AetherialShield`
+
+    - `OCF_ArtifactDwarven_VisageMzund`
+
+    - `OCF_ArtifactDwarven_Wraithguard`
+
+  - `OCF_ArtifactLegendary`
+
+    - `OCF_ArtifactLegendary_AdamantiumHelmTohan`
+
+    - `OCF_ArtifactLegendary_BloodwormHelm`
+
+    - `OCF_ArtifactLegendary_BootsApostle`
+
+    - `OCF_ArtifactLegendary_BootsBlindingSpeed`
+
+    - `OCF_ArtifactLegendary_DragonboneCuirass`
+
+    - `OCF_ArtifactLegendary_DragonPriestMask`
+
+    - `OCF_ArtifactLegendary_EleidonWard`
+
+    - `OCF_ArtifactLegendary_FistsRandagulf`
+
+    - `OCF_ArtifactLegendary_GaulderAmulet`
+
+    - `OCF_ArtifactLegendary_HelmOreynBearclaw`
+
+    - `OCF_ArtifactLegendary_HelmTiberSeptim`
+
+    - `OCF_ArtifactLegendary_JaggedCrown`
+
+    - `OCF_ArtifactLegendary_NecromancerAmulet`
+
+    - `OCF_ArtifactLegendary_RingMasser`
+
+    - `OCF_ArtifactLegendary_RingMentor`
+
+    - `OCF_ArtifactLegendary_RingVampiric`
+
+    - `OCF_ArtifactLegendary_RingVipereye`
+
+    - `OCF_ArtifactLegendary_RingZurinArctus`
+
+    - `OCF_ArtifactLegendary_Ysgramor`
+
+      - `OCF_ArtifactLegendary_YsgramorShield`
+
+- `OCF_Relic`
+
+  - `OCF_RelicAyleid`
+
+  - `OCF_RelicDaedric`
+
+  - `OCF_RelicDunmer`
+
+  - `OCF_RelicDwarven`
+
+  - `OCF_RelicFalmer`
+
+  - `OCF_RelicImperial`
+
+  - `OCF_RelicNordic`
+
+- `OCF_Replica`
+
+  - `OCF_ReplicaAedric`
+
+    - `OCF_ReplicaAedric_AmuletKings`
+
+    - `OCF_ReplicaAedric_AurielShield`
+
+    - `OCF_ReplicaAedric_Crusader`
+
+      - `OCF_ReplicaAedric_CrusaderHelm`
+
+      - `OCF_ReplicaAedric_CrusaderCuirass`
+
+      - `OCF_ReplicaAedric_CrusaderGauntlets`
+
+      - `OCF_ReplicaAedric_CrusaderBoots`
+
+      - `OCF_ReplicaAedric_CrusaderShield`
+
+    - `OCF_ReplicaAedric_LordMail`
+
+    - `OCF_ReplicaAedric_Morihaus`
+
+      - `OCF_ReplicaAedric_MorihausCuirass`
+
+    - `OCF_ReplicaAedric_RingPhynaster`
+
+    - `OCF_ReplicaAedric_RingWarlock`
+
+    - `OCF_ReplicaAedric_RingWind`
+
+  - `OCF_ReplicaDaedric`
+
+    - `OCF_ReplicaDaedric_EbonyMail`
+
+    - `OCF_ReplicDaedric_GrayCowlNocturnal`
+
+    - `OCF_ReplicaDaedric_MasqueClavicusVile`
+
+    - `OCF_ReplicaDaedric_Nightingale`
+
+      - `OCF_ReplicaDaedric_NightingaleHelmet`
+
+      - `OCF_ReplicaDaedric_NightingaleCuirass`
+
+      - `OCF_ReplicaDaedric_NightingaleGauntlets`
+
+      - `OCF_ReplicaDaedric_NightingaleBoots`
+
+    - `OCF_ReplicaDaedric_RingHircine`
+
+    - `OCF_ReplicaDaedric_RingKhajiit`
+
+    - `OCF_ReplicaDaedric_RingNamira`
+
+    - `OCF_ReplicaDaedric_SanctuaryAmulet`
+
+    - `OCF_ReplicaDaedric_SaviorHide`
+
+    - `OCF_ReplicaDaedric_Spellbreaker`
+
+  - `OCF_ReplicaDwarven`
+
+    - `OCF_ReplicaDwarven_AetherialCrown`
+
+    - `OCF_ReplicaDwarven_AetherialShield`
+
+    - `OCF_ReplicaDwarven_VisageMzund`
+
+    - `OCF_ReplicaDwarven_Wraithguard`
+
+  - `OCF_ReplicaLegendary`
+
+    - `OCF_ReplicaLegendary_AdamantiumHelmTohan`
+
+    - `OCF_ReplicaLegendary_BloodwormHelm`
+
+    - `OCF_ReplicaLegendary_BootsApostle`
+
+    - `OCF_ReplicaLegendary_BootsBlindingSpeed`
+
+    - `OCF_ReplicaLegendary_DragonboneCuirass`
+
+    - `OCF_ReplicaLegendary_DragonPriestMask`
+
+    - `OCF_ReplicaLegendary_EleidonWard`
+
+    - `OCF_ReplicaLegendary_FistsRandagulf`
+
+    - `OCF_ReplicaLegendary_GaulderAmulet`
+
+    - `OCF_ReplicaLegendary_HelmOreynBearclaw`
+
+    - `OCF_ReplicaLegendary_HelmTiberSeptim`
+
+    - `OCF_ReplicaLegendary_JaggedCrown`
+
+    - `OCF_ReplicaLegendary_NecromancerAmulet`
+
+    - `OCF_ReplicaLegendary_RingDenstagmer`
+
+    - `OCF_ReplicaLegendary_RingMentor`
+
+    - `OCF_ReplicaLegendary_RingVampiric`
+
+    - `OCF_ReplicaLegendary_RingVipereye`
+
+    - `OCF_ReplicaLegendary_RingZurinArctus`
+
+    - `OCF_ReplicaLegendary_Ysgramor`
+
+      - `OCF_ReplicaLegendary_YsgramorShield`
+
+### Bandages
+
+- `WAF_ClothingMedicalHealing`
+
+  - `OCF_HeadTypeBandage`
+
+  - `OCF_HandTypeBandage`
+
+### Bindings
+
+- `OCF_ArmorBindings`
+
+  - `OCF_HeadTypeGag`
+
+  - `OCF_HandTypeCuffs`
+
+### Body Parts
+
+- `OCF_ArmorBodyPart`
+
+  - `OCF_HeadTypeEarsReal`
+
+  - `OCF_HeadTypeHorns`
+
+  - `OCF_HeadTypeWig`
+
+  - `OCF_BodyTypeTailReal`
+
+  - `OCF_BodyTypeWingsReal`
+
+  - `OCF_HandTypeClaws`
+
+  - `OCF_HandTypeNails`
+
+  - `OCF_HandTypeProsthetic`
+
+  - `OCF_FeetTypeHooves`
+
+  - `OCF_FeetTypeNails`
+
+  - `OCF_FeetTypePaws`
+
+### Child Clothes
+
+- `BYOHAdoptionClothesKeyword`
+
+### Contains Gems
+
+### Contains Metals
+
+### Don't Undress
+
+- `WearWhenStripped`
+
+### Inventory Material
+
+### Inventory Style
+
+### Material A
+
+### Material B
+
+### Modesty
+
+- `OCF_ArmorMainSkimpy`
+
+### Tools
+
+- `OCF_Tool`
+
+  - `OCF_ToolAlchemy`
+
+    - `OCF_ToolExtractor`
+
+  - `OCF_ToolCompass`
+
+  - `OCF_ToolSpyglass`
+
+  - `OCF_ToolLantern`
+
+    - `OCF_MiscEmptyVessel_Jar`
+
+    - `OCF_MiscJarBug`
+
+    - `OCF_ToolLanternPaper`
+
+  - `OCF_ToolWalkingStick`
+
+### Type A
+
+- `OCF_ArmorTypeHead`
+
+  - `OCF_ArmorTypeHead_Main`
+
+    - `ArmorHelmet`
+
+      - `OCF_ArmorHelmet_Heavy`
+
+      - ~~`OCF_ArmorHelmet_Medium`~~ **UNUSED**
+
+      - `OCF_ArmorHelmet_Light`
+
+    - `ClothingHead`
+
+  - `OCF_ArmorTypeHead_Alt`
+
+    - `ClothingCirclet`
+
+- `OCF_ArmorTypeBody`
+
+  - `OCF_ArmorTypeBody_Main`
+
+    - `ArmorCuirass`
+
+      - `OCF_ArmorCuirass_Heavy`
+
+      - ~~`OCF_ArmorCuirass_Medium`~~ **UNUSED**
+
+      - `OCF_ArmorCuirass_Light`
+
+    - `ClothingBody`
+
+  - `OCF_ArmorTypeBody_Alt`
+
+    - `ClothingNecklace`
+
+- `OCF_ArmorTypeHands`
+
+  - `OCF_ArmorTypeHands_Main`
+
+    - `ArmorGauntlets`
+
+      - `OCF_ArmorGauntlets_Heavy`
+
+      - ~~`OCF_ArmorGauntlets_Medium`~~ **UNUSED**
+
+      - `OCF_ArmorGauntlets_Light`
+
+    - `ClothingHands`
+
+  - `OCF_ArmorTypeHands_Alt`
+
+    - `ClothingRing`
+
+- `OCF_ArmorTypeFeet`
+
+  - `OCF_ArmorTypeFeet_Main`
+
+    - `ArmorBoots`
+
+      - `OCF_ArmorBoots_Heavy`
+
+      - ~~`OCF_ArmorBoots_Medium`~~ **UNUSED**
+
+      - `OCF_ArmorBoots_Light`
+
+    - `ClothingFeet`
+
+  - `OCF_ArmorTypeFeet_Alt`
+
+- `OCF_ArmorTypeOther`
+
+  - `ArmorShield`
+
+    - `OCF_ArmorShield_Heavy`
+
+    - ~~`OCF_ArmorShield_Medium`~~ **UNUSED**
+
+    - `OCF_ArmorShield_Light`
+
+  - `BYOHAdoptionToyKeyword`
+
+  - `ClothingStrapOn`
+
+  - `OCF_AccessoryEffect`
+
+  - `WAF_ClothingAccessories`
+
+  - `WAF_ClothingPouch`
+
+- `OCF_MiscHorseGear`
+
+- `OCF_Placeholder_BuildingPart`
+
+- `OCF_Placeholder_Filter`
+
+- `OCF_Placeholder_Separate`
+
+### Type B
+
+- `OCF_ArmorTypeHead`
+
+  - `ClothingCrown`
+
+  - `ClothingEarCuffs`
+
+  - `ClothingEarrings`
+
+  - `OCF_HeadTypeBandage`
+
+  - `OCF_HeadTypeBandana`
+
+  - `OCF_HeadTypeBarrette`
+
+  - `OCF_HeadTypeBlindfold`
+
+  - `OCF_HeadTypeEarsReal`
+
+  - `OCF_HeadTypeEyePatch`
+
+  - `OCF_HeadTypeGag`
+
+  - `OCF_HeadTypeGlasses`
+
+  - `OCF_HeadTypeGoggles`
+
+  - `OCF_HeadTypeHalo`
+
+  - `OCF_HeadTypeHat`
+
+  - `OCF_HeadTypeHood`
+
+  - `OCF_HeadTypeHorns`
+
+    - `OCF_HeadTypeHornsAntlers`
+
+  - `OCF_HeadTypeMask`
+
+    - `OCF_HeadTypeMaskEyes`
+
+    - `OCF_HeadTypeMaskFull`
+
+    - `OCF_HeadTypeMaskHood`
+
+    - `OCF_HeadTypeMaskMouth`
+
+  - `OCF_HeadTypeWig`
+
+- `OCF_ArmorTypeBody`
+
+  - `ClothingBra`
+
+  - `ClothingChoker`
+
+  - `ClothingHighNecklace`
+
+  - `ClothingPanties`
+
+  - `OCF_BodyTypeCollar`
+
+  - `OCF_BodyTypeCorset`
+
+  - `OCF_BodyTypeDress`
+
+  - `OCF_BodyTypeLingerie`
+
+  - `OCF_BodyTypeLoincloth`
+
+  - `OCF_BodyTypeMantle`
+
+  - `OCF_BodyTypePants`
+
+  - `OCF_BodyTypePauldron`
+
+    - `OCF_BodyTypePauldronLR`
+
+    - `OCF_BodyTypePauldronL`
+
+    - `OCF_BodyTypePauldronR`
+
+  - `OCF_BodyTypeRobes`
+
+  - `OCF_BodyTypeScarf`
+
+  - `OCF_BodyTypeSkirt`
+
+  - `OCF_BodyTypeTail`
+
+    - `OCF_BodyTypeTailArmor`
+
+    - `OCF_BodyTypeTailReal`
+
+  - `OCF_BodyTypeTasset`
+
+  - `OCF_BodyTypeTorc`
+
+    - `ArmorTorc`
+
+    - `JewelryTorc`
+
+  - `OCF_BodyTypeTorso`
+
+  - `OCF_BodyTypeWings`
+
+    - `OCF_BodyTypeWingsJewelry`
+
+    - `OCF_BodyTypeWingsReal`
+
+  - `WAF_ClothingCloak`
+
+- `OCF_ArmorTypeHands`
+
+  - `ClothingBracelet`
+
+  - `OCF_HandTypeArmlet`
+
+  - `OCF_HandTypeClaws`
+
+  - `OCF_HandTypeNails`
+
+  - `WAF_FingerlessGauntletsBracers`
+
+    - `OCF_HandTypeBandage`
+
+    - `OCF_HandTypeBracer`
+
+    - `OCF_HandTypeCuffs`
+
+  - `WAF_SpikedGauntletGloves`
+
+- `OCF_ArmorTypeFeet`
+
+  - `OCF_FeetTypeFootwraps`
+
+  - `OCF_FeetTypeGreaves`
+
+  - `OCF_FeetTypeHeels`
+
+    - `OCF_FeetTypeHeelsBoots`
+
+  - `OCF_FeetTypeHooves`
+
+  - `OCF_FeetTypeNails`
+
+  - `OCF_FeetTypePaws`
+
+  - `OCF_FeetTypeSabatons`
+
+  - `OCF_FeetTypeSandals`
+
+  - `OCF_FeetTypeShoes`
+
+  - `OCF_FeetTypeStockings`
+
+- `OCF_ArmorTypeOther`
+
+  - `ArmorShield`
+
+    - `OCF_ShieldTypeBuckler`
+
+    - `OCF_ShieldTypeKite`
+
+    - `OCF_ShieldTypeTower`
+
+    - `OCF_ToolCompass`
+
+    - `OCF_ToolSpyglass`
+
+    - `OCF_ToolWalkingStick`
+
+  - `BYOHAdoptionToyKeyword`
+
+  - `ClothingStrapOn`
+
+  - `OCF_AccessoryEffect`
+
+  - `WAF_ClothingAccessories`
+
+    - `OCF_AccessoryBelt`
+
+    - `OCF_AccessoryBeltBook`
+
+    - `OCF_AccessoryJewelry`
+
+    - `OCF_AccessoryKatana`
+
+    - `OCF_AccessoryMagic`
+
+    - `OCF_AccessoryPiercing`
+
+    - `OCF_AccessoryShield`
+
+    - `OCF_AccessoryTattoo`
+
+    - `OCF_ArmorWintersun`
+
+    - `OCF_BookTextMap`
+
+    - `OCF_MiscInstrument`
+
+    - `OCF_ToolAlchemy`
+
+      - `OCF_ToolExtractor`
+
+    - `OCF_ToolLantern`
+
+      - `OCF_MiscEmptyVessel_Jar`
+
+      - `OCF_MiscJarBug`
+
+      - `OCF_ToolLanternPaper`
+
+    - `OCF_VesselFlask`
+
+      - `OCF_MiscEmptyVessel_Flask`
+
+    - `OCF_VesselWaterskin`
+
+  - `WAF_ClothingPouch`
+
+    - `OCF_BagTypeBackpack`
+
+    - `OCF_BagTypeBandolier`
+
+    - `OCF_BagTypeBelt`
+
+- `OCF_MiscHorseGear`
+
+- `OCF_Placeholder_BuildingPart`
+
+- `OCF_Placeholder_Filter`
+
+- `OCF_Placeholder_Separate`
+
+### Uniform
+
 ---
 
 ## BOOK [`BOOK`]
+
+### Artifacts
+
+- `OCF_Artifact`
+
+  - `OCF_ArtifactAedric`
+
+    - `OCF_ArtifactAedric_ElderScroll`
+
+  - `OCF_ArtifactDaedric`
+
+    - `OCF_ArtifactDaedric_BlackBook`
+
+    - `OCF_ArtifactDaedric_OghmaInfinium`
+
+- `OCF_Relic`
+
+  - `OCF_RelicDaedric`
+
+    - `OCF_RelicDaedric_EldritchPage`
+
+    - `OCF_RelicDaedric_EldritchTome`
+
+- `OCF_Replica`
+
+  - `OCF_ReplicaAedric`
+
+    - `OCF_ReplicaAedric_ElderScroll`
+
+  - `OCF_ReplicaDaedric`
+
+    - `OCF_ReplicaDaedric_BlackBook`
+
+    - `OCF_ReplicaDaedric_OghmaInfinium`
+
+### Inventory Sorting
+
+- `CraftingSmithingForge`
+
+### Model
+
+- ~~`OCF_BookBindingBook`~~ **UNUSED**
+
+- `OCF_BookBindingJournal`
+
+- ~~`OCF_BookBindingNote`~~ **UNUSED**
+
+- `OCF_BookBindingScroll`
+
+### Type
+
+- `OCF_ArtifactAedric_ElderScroll`
+
+- `OCF_ArtifactDaedric_BlackBook`
+
+- `OCF_ArtifactDaedric_OghmaInfinium`
+
+- `OCF_BookTextDocument`
+
+- `OCF_BookTextJournal`
+
+- `OCF_BookTextManual`
+
+- `OCF_BookTextMap`
+
+- `OCF_BookTextMissive`
+
+- `OCF_BookTextRansom`
+
+- `OCF_BookTextRecipe_Alchemy`
+
+- `OCF_BookTextRecipe_Cooking`
+
+- `OCF_BookTextRecipe_Crafting`
+
+- `OCF_BookTextRecipe_Daedric`
+
+- `OCF_BookTextRecipe_Spider`
+
+- `OCF_BookTextScroll`
+
+- `OCF_BookTextSkill`
+
+- `OCF_Placeholder_Craft`
+
+- `OCF_Placeholder_FireFuel`
+
+  - `OCF_Placeholder_FireFuel_Beehive`
+
+  - `OCF_Placeholder_FireFuel_Cloth`
+
+  - `OCF_Placeholder_FireFuel_DwarvenOil`
+
+  - `OCF_Placeholder_FireFuel_Fat`
+
+  - ~~`OCF_Placeholder_FireFuel_FireSalts`~~ **UNUSED**
+
+  - `OCF_Placeholder_FireFuel_LanternOil`
+
+  - `OCF_Placeholder_FireFuel_Mushroom`
+
+  - `OCF_Placeholder_FireFuel_Paper`
+
+  - `OCF_Placeholder_FireFuel_Plant`
+
+  - `OCF_Placeholder_FireFuel_Root`
+
+  - `OCF_Placeholder_FireFuel_Straw`
+
+  - `OCF_Placeholder_FireFuel_Wood`
+
+- `OCF_Placeholder_FireLight`
+
+  - `OCF_Placeholder_FireLight_Magic`
+
+  - `OCF_Placeholder_FireLight_Stone`
+
+- `OCF_RelicDaedric_EldritchPage`
+
+- `OCF_RelicDaedric_EldritchTome`
+
+- `OCF_ReplicaAedric_ElderScroll`
+
+- `OCF_ReplicaDaedric_BlackBook`
+
+- `OCF_ReplicaDaedric_OghmaInfinium`
+
+- `VendorItemSpellTome`
+
+  - `MagicSchoolAlteration`
+
+  - `MagicSchoolConjuration`
+
+  - `MagicSchoolDestruction`
+
+  - `MagicSchoolIllusion`
+
+  - `MagicSchoolRestoration`
+
+  - `OCF_BookSpellTome_Shehai`
 
 ---
 
 ## FLORA [`FLOR`]
 
+### Type
+
 ---
 
 ## FURNITURE [`FURN`]
+
+### Temperature
+
+### Type
 
 ---
 
 ## INGESTIBLE [`ALCH`]
 
+### Artifacts
+
+### Green Pact
+
+### Inventory Sorting
+
+### Model
+
+### Prepared
+
+### Type
+
 ---
 
 ## INGREDIENT [`INGR`]
+
+### Artifacts
+
+### Green Pact
+
+### Inventory Color
+
+### Inventory Rarity
+
+### Model
+
+### Type
 
 ---
 
 ## KEY [`KEYM`]
 
+### Type
+
 ---
 
 ## LOCATION [`LCTN`]
+
+### Plane
 
 ---
 
 ## MAGIC EFFECT [`MGEF`]
 
+### Class
+
+### Model
+
+### Type
+
 ---
 
 ## MISC. ITEM [`MISC`]
 
+### Artifacts
+
+### Inventory Sorting
+
+### Model
+
+### Type
+
 ---
 
 ## NON-PLAYER CHARACTER (ACTOR) [`NPC_`]
+
+### Temperature
 
 ---
 
@@ -60,13 +1156,33 @@
 
 ## SCROLL [`SCRL`]
 
+### Inventory Color
+
+### Type
+
 ---
 
 ## SOUL GEM [`SLGM`]
 
+### Artifacts
+
+### Gem Color
+
+### Gem Size
+
+### Inventory Color
+
+### Model
+
+### Soul Size
+
+### Type
+
 ---
 
 ## SPELL [`SPEL`]
+
+### Tools
 
 ---
 
@@ -75,5 +1191,25 @@
 ---
 
 ## WEAPON [`WEAP`]
+
+### Artifacts
+
+### Contains Gems
+
+### Contains Metals
+
+### Inventory Color
+
+### Inventory Material
+
+### Inventory Style
+
+### Material A
+
+### Material B
+
+### Tools
+
+### Type
 
 ---
