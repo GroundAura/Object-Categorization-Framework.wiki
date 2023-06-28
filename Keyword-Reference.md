@@ -1124,11 +1124,11 @@
 
 ## MAGIC EFFECT [`MGEF`]
 
-### Class
+### Inventory Class
 
-### Model
+### Inventory Model
 
-### Type
+### Inventory Type
 
 ---
 
