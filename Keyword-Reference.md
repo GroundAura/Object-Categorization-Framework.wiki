@@ -176,6 +176,8 @@
 
 ### Inventory Material
 
+> to document
+
 ### Inventory Rarity
 
 - `OCF_RarityAedric`
@@ -184,9 +186,17 @@
 
 ### Inventory Style
 
+> to categorize
+
 ### Material A
 
+> to categorize
+
 ### Material B
+
+- `OCF_MaterialEthereal`
+
+  - `MAG_WeapTypeBound`
 
 ### Throwable
 
@@ -540,7 +550,23 @@
 
 ### Contains Gems
 
+- `OCF_MatContainsAmethyst`
+
+- `OCF_MatContainsDiamond`
+
+- `OCF_MatContainsEmerald`
+
+- `OCF_MatContainsGarnet`
+
+- `OCF_MatContainsRuby`
+
+- `OCF_MatContainsSapphire`
+
 ### Contains Metals
+
+- ~~`OCF_MatContainsGold`~~ **UNUSED**
+
+- `OCF_MatContainsSilver`
 
 ### Don't Undress
 
@@ -548,11 +574,21 @@
 
 ### Inventory Material
 
+> to document
+
 ### Inventory Style
+
+> to categorize
 
 ### Material A
 
+> to categorize
+
 ### Material B
+
+- `OCF_MaterialEthereal`
+
+  - `MAG_WeapTypeBound`
 
 ### Modesty
 
@@ -918,6 +954,12 @@
 
 ### Uniform
 
+- `CWMission03ImperialGarb`
+
+- `CWMission03StormcloakGarb`
+
+- `MQ201ThalmorDisguise`
+
 ---
 
 ## BOOK [`BOOK`]
@@ -1068,6 +1110,52 @@
 
 ### Type
 
+- `OCF_FlorBirdNest`
+
+- `OCF_FlorCarcass`
+
+  - `OCF_FlorCarcass_Animal`
+
+  - `OCF_FlorCarcass_Crab`
+
+  - `OCF_FlorCarcass_Fish`
+
+  - `OCF_FlorCarcass_Hominid`
+
+- `OCF_FlorCoinpurse`
+
+- `OCF_FlorContainer`
+
+  - `OCF_FlorContainer_Food`
+
+  - `OCF_FlorContainer_Ingr`
+
+- `OCF_FlorEggSac`
+
+- `OCF_FlorOther`
+
+  - `OCF_FlorOther_Food`
+
+  - `OCF_FlorOther_Ingr`
+
+  - `OCF_FlorOther_Other`
+
+- `OCF_FlorOyster`
+
+- `OCF_FlorPlant`
+
+  - `OCF_FlorPlant_Food`
+
+  - `OCF_FlorPlant_Hanging`
+
+  - `OCF_FlorPlant_Ingr`
+
+  - `OCF_FlorPlant_Mushroom`
+
+  - `OCF_FlorPlant_SoulHusk`
+
+- `OCF_FlorWater`
+
 ---
 
 ## FURNITURE [`FURN`]
@@ -1102,21 +1190,35 @@
 
 ### Type
 
+> to categorize
+
 ---
 
 ## INGESTIBLE [`ALCH`]
 
 ### Artifacts
 
+> to document
+
 ### Green Pact
+
+> to document
 
 ### Inventory Sorting
 
+> to document
+
 ### Model
 
-### Prepared
+> to document
+
+### Preparation
+
+> to document
 
 ### Type
+
+> to document
 
 ---
 
@@ -1124,15 +1226,27 @@
 
 ### Artifacts
 
+> to document
+
 ### Green Pact
+
+> to document
 
 ### Inventory Color
 
+> to document
+
 ### Inventory Rarity
+
+> to document
 
 ### Model
 
+> to document
+
 ### Type
+
+> to document
 
 ---
 
@@ -1140,11 +1254,23 @@
 
 ### Type
 
+> to document
+
 ---
 
 ## LOCATION [`LCTN`]
 
 ### Plane
+
+> to document
+
+### Type A
+
+> to categorize
+
+### Type B
+
+> to categorize
 
 ---
 
@@ -1152,9 +1278,15 @@
 
 ### Inventory Class
 
+> to document
+
 ### Inventory Model
 
+> to document
+
 ### Inventory Type
+
+> to document
 
 ---
 
@@ -1162,11 +1294,19 @@
 
 ### Artifacts
 
+> to document
+
 ### Inventory Sorting
+
+> to document
 
 ### Model
 
+> to document
+
 ### Type
+
+> to document
 
 ---
 
@@ -1210,7 +1350,11 @@
 
 ### Inventory Color
 
+> to document
+
 ### Type
+
+> to document
 
 ---
 
@@ -1218,23 +1362,47 @@
 
 ### Artifacts
 
+> to document
+
 ### Gem Color
+
+> to document
 
 ### Gem Size
 
+> to document
+
 ### Inventory Color
+
+> to document
 
 ### Model
 
+> to document
+
 ### Soul Size
 
+> to document
+
 ### Type
+
+> to document
 
 ---
 
 ## SPELL [`SPEL`]
 
+### Element
+
+> to categorize
+
 ### Tools
+
+> to document
+
+### Type
+
+> to categorize
 
 ---
 
@@ -1246,22 +1414,56 @@
 
 ### Artifacts
 
+> to document
+
 ### Contains Gems
+
+- `OCF_MatContainsAmethyst`
+
+- `OCF_MatContainsDiamond`
+
+- `OCF_MatContainsEmerald`
+
+- `OCF_MatContainsGarnet`
+
+- `OCF_MatContainsRuby`
+
+- `OCF_MatContainsSapphire`
 
 ### Contains Metals
 
+- ~~`OCF_MatContainsGold`~~ **UNUSED**
+
+- `OCF_MatContainsSilver`
+
 ### Inventory Color
+
+> to document
 
 ### Inventory Material
 
+> to document
+
 ### Inventory Style
+
+> to categorize
 
 ### Material A
 
+> to categorize
+
 ### Material B
+
+- `OCF_MaterialEthereal`
+
+  - `MAG_WeapTypeBound`
 
 ### Tools
 
+> to document
+
 ### Type
+
+> to document
 
 ---
