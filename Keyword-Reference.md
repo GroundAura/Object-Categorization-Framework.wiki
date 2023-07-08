@@ -176,7 +176,9 @@
 
 ### Inventory Material
 
-> to document
+- `OCF_MaterialDisplayDarkBrotherhood`
+
+- `OCF_MaterialDisplayVampire`
 
 ### Inventory Rarity
 
@@ -574,7 +576,17 @@
 
 ### Inventory Material
 
-> to document
+- `OCF_MaterialDisplayAdamantium`
+
+- `OCF_MaterialDisplayChitin`
+
+- `OCF_MaterialDisplayDarkBrotherhood`
+
+- `OCF_MaterialDisplayLeather`
+
+- `OCF_MaterialDisplaySilver`
+
+- `OCF_MaterialDisplayVampire`
 
 ### Inventory Style
 
@@ -1343,6 +1355,218 @@
 ---
 
 ## RACE [`RACE`]
+
+### Type A
+
+> to document
+
+### Type B
+
+- ~~`OCF_RaceAnimal`~~ **UNUSED**
+
+  - `ActorTypeTroll`
+
+  - `DLC2NetchKeyword`
+
+  - ~~`OCF_RaceAnimal_Bear`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Boar`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Chaurus`~~ **UNUSED**
+
+    - ~~`OCF_RaceAnimal_ChaurusCrawler`~~ **UNUSED**
+
+    - ~~`OCF_RaceAnimal_ChaurusFlyer`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Chicken`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Cow`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Deer`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Dog`~~ **UNUSED**
+
+    - ~~`OCF_RaceAnimal_DogHound`~~ **UNUSED**
+
+    - ~~`OCF_RaceAnimal_DogHusky`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Fox`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Goat`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Horker`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Horse`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Mammoth`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Mudcrab`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Rabbit`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_SabreCat`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Scrib`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Skeever`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Slaughterfish`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Spider`~~ **UNUSED**
+
+    - ~~`OCF_RaceAnimal_SpiderAlbino`~~ **UNUSED**
+
+    - ~~`OCF_RaceAnimal_SpiderFrostbite`~~ **UNUSED**
+
+  - ~~`OCF_RaceAnimal_Wolf`~~ **UNUSED**
+
+- ~~`OCF_RaceCreature`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Dragon`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Falmer`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Giant`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Goblinken`~~ **UNUSED**
+
+    - ~~`OCF_RaceCreature_Goblin`~~ **UNUSED**
+
+    - ~~`OCF_RaceCreature_Ogre`~~ **UNUSED**
+
+    - ~~`OCF_RaceCreature_Riekling`~~ **UNUSED**
+
+    - ~~`OCF_RaceCreature_Riekr`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Hagraven`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_IceWraith`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_SpiritWolf`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Spriggan`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Werebear`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Werewolf`~~ **UNUSED**
+
+  - ~~`OCF_RaceCreature_Wisp`~~ **UNUSED**
+
+- ~~`OCF_RaceConstruct`~~ **UNUSED**
+
+  - ~~`OCF_RaceConstruct_AnimatedObject`~~ **UNUSED**
+
+    - ~~`OCF_RaceConstruct_AnimatedInstruments`~~ **UNUSED**
+
+  - ~~`OCF_RaceConstruct_Automaton`~~ **UNUSED**
+
+    - ~~`OCF_RaceConstruct_AutomatonBalista`~~ **UNUSED**
+
+    - ~~`OCF_RaceConstruct_AutomatonCenturion`~~ **UNUSED**
+
+    - ~~`OCF_RaceConstruct_AutomatonSphere`~~ **UNUSED**
+
+    - ~~`OCF_RaceConstruct_AutomatonSpider`~~ **UNUSED**
+
+  - ~~`OCF_RaceConstruct_Elemental`~~ **UNUSED**
+
+    - ~~`OCF_RaceConstruct_ElementalAsh`~~ **UNUSED**
+
+  - ~~`OCF_RaceConstruct_Gargoyle`~~ **UNUSED**
+
+- ~~`OCF_RaceDaedra`~~ **UNUSED**
+
+  - ~~`OCF_RaceDaedra_Elemental`~~ **UNUSED**
+
+    - ~~`OCF_RaceDaedra_ElementalAsh`~~ **UNUSED**
+
+    - ~~`OCF_RaceDaedra_ElementalFire`~~ **UNUSED**
+
+    - ~~`OCF_RaceDaedra_ElementalFrost`~~ **UNUSED**
+
+    - ~~`OCF_RaceDaedra_ElementalShock`~~ **UNUSED**
+
+  - ~~`OCF_RaceDaedra_Dog`~~ **UNUSED**
+
+    - ~~`OCF_RaceDaedra_DogHound`~~ **UNUSED**
+
+  - ~~`OCF_RaceDaedra_Lurker`~~ **UNUSED**
+
+- ~~`OCF_RaceHominid`~~ **UNUSED**
+
+- ~~`OCF_RaceUndead`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_DeathHound`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_Dragon`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_DragonSkeleton`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_DragonZombie`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_DragonCult`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_DragonPriest`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_Draugr`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_Ghost`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_GhostDog`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_GhostGiant`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_Horse`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_HorseSkeleton`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_HorseZombie`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_Shade`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_ShadeLich`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_ShadeSkeleton`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_Skeleton`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_SkeletonHominid`~~ **UNUSED**
+
+      - ~~`OCF_RaceUndead_SkeletonHominid_Argonian`~~ **UNUSED**
+
+      - ~~`OCF_RaceUndead_SkeletonHominid_Elf`~~ **UNUSED**
+
+        - ~~`OCF_RaceUndead_SkeletonHominid_Altmer`~~ **UNUSED**
+
+        - ~~`OCF_RaceUndead_SkeletonHominid_Ayleid`~~ **UNUSED**
+
+        - ~~`OCF_RaceUndead_SkeletonHominid_Bosmer`~~ **UNUSED**
+
+        - ~~`OCF_RaceUndead_SkeletonHominid_Dunmer`~~ **UNUSED**
+
+        - ~~`OCF_RaceUndead_SkeletonHominid_Falmer`~~ **UNUSED**
+
+      - ~~`OCF_RaceUndead_SkeletonHominid_Human`~~ **UNUSED**
+
+      - ~~`OCF_RaceUndead_SkeletonHominid_Khajiit`~~ **UNUSED**
+
+      - ~~`OCF_RaceUndead_SkeletonHominid_Orc`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_SkeletonHorse`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_SoulCairn`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_Boneman`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_Keeper`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_Mistman`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_Wrathman`~~ **UNUSED**
+
+  - ~~`OCF_RaceUndead_Vampire`~~ **UNUSED**
+
+    - ~~`OCF_RaceUndead_VampireFalmer`~~ **UNUSED**
 
 ---
 
