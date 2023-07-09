@@ -1666,43 +1666,43 @@
 
 - `OCF_LctnAetherius` - [Aetherius](https://en.uesp.net/wiki/Lore:Aetherius).
 
-  - `OCF_LctnAetherius_Sovngarde` - [Sovngarde (ruled by Shor)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde).
+  - `OCF_LctnAetherius_Sovngarde` - [Sovngarde](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde)  (ruled by Shor).
 
 - `OCF_LctnOblivion` - [Oblivion](https://en.uesp.net/wiki/Lore:Oblivion).
 
-  - `OCF_LctnOblivion_Apocrypha` - [Apocrypha (ruled by Hermaeus Mora)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha).
+  - `OCF_LctnOblivion_Apocrypha` - [Apocrypha](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha) (ruled by Hermaeus Mora). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Ashpit` - [Ashpit (ruled by Malacath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit).
+  - `OCF_LctnOblivion_Ashpit` - [Ashpit](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit) (ruled by Malacath). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_AttributionShare` - [Attribution's Share (ruled by Boethiah)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia).
+  - `OCF_LctnOblivion_AttributionShare` - [Attribution's Share](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia) (ruled by Boethiah). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Coldharbour` - [Coldharbour (ruled by Molag Bal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour).
+  - `OCF_LctnOblivion_Coldharbour` - [Coldharbour](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour) (ruled by Molag Bal). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms (ruled by Meridia)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms).
+  - `OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms) (ruled by Meridia). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Deadlands` - [The Deadlands (ruled by Mehrunes Dagon)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands).
+  - `OCF_LctnOblivion_Deadlands` - [The Deadlands](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands) (ruled by Mehrunes Dagon). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Evergloam` - [The Evergloam (ruled by Nocturnal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam).
+  - `OCF_LctnOblivion_Evergloam` - [The Evergloam](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam) (ruled by Nocturnal). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret (ruled by Clavicus Vile)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret).
+  - `OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret) (ruled by Clavicus Vile). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds (ruled by Hircine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds).
+  - `OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds) (ruled by Hircine). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Moonshadow` - [Moonshadow (ruled by Azura)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow).
+  - `OCF_LctnOblivion_Moonshadow` - [Moonshadow](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow) (ruled by Azura). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry (ruled by Sanguine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry).
+  - `OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry) (ruled by Sanguine). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Pits` - [The Pits (ruled by Peryite)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits).
+  - `OCF_LctnOblivion_Pits` - [The Pits](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits) (ruled by Peryite). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Quagmire` - [Quagmire (ruled by Vaermina)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire).
+  - `OCF_LctnOblivion_Quagmire` - [Quagmire](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire) (ruled by Vaermina). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void (ruled by Namira)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void).
+  - `OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void) (ruled by Namira). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles (ruled by Sheogorath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles).
+  - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles) (ruled by Sheogorath). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn (ruled by the Ideal Masters)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn).
+  - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn) (ruled by the Ideal Masters). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein (ruled by Mephala)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein).
+  - `OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein) (ruled by Mephala). Also used for any adjacent realms or subrealms.
 
 ### Type A
 
@@ -1710,7 +1710,7 @@
 
 ### Type B
 
-> todo
+- `OCF_LctnAyleidRuin`
 
 ---
 
