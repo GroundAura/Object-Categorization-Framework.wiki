@@ -1664,45 +1664,45 @@
 
 ### Plane
 
-- `OCF_LctnAetherius`
+- `OCF_LctnAetherius` - [Aetherius](https://en.uesp.net/wiki/Lore:Aetherius).
 
-  - `OCF_LctnAetherius_Sovngarde` - Sovngarde is the storied afterlife of the Nords, a part of Aetherius where the greatest Nord heroes go when they die to enjoy an eternity of feasting and merriment.
+  - `OCF_LctnAetherius_Sovngarde` - [Sovngarde (Shor)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde).
 
-- `OCF_LctnOblivion`
+- `OCF_LctnOblivion` - [Oblivion](https://en.uesp.net/wiki/Lore:Oblivion).
 
-  - `OCF_LctnOblivion_Apocrypha` - [Hermaeus Mora's Realm, Apocrypha](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha).
+  - `OCF_LctnOblivion_Apocrypha` - [Apocrypha (Hermaeus Mora)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha).
 
-  - `OCF_LctnOblivion_Ashpit` - Ashpit is a realm of Oblivion created and ruled over by Malacath, the Daedric Prince of Outcasts.
+  - `OCF_LctnOblivion_Ashpit` - [Ashpit (Malacath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit).
 
-  - `OCF_LctnOblivion_AttributionShare` - Attribution's Share is the plane of Oblivion created and ruled over by Boethiah, the Daedric Prince of Deceit.
+  - `OCF_LctnOblivion_AttributionShare` - [Attribution's Share (Boethiah)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia).
 
-  - `OCF_LctnOblivion_Coldharbour` - Coldharbour is a realm of Oblivion created and ruled over by Molag Bal, the Daedric Prince of Domination.
+  - `OCF_LctnOblivion_Coldharbour` - [Coldharbour (Molag Bal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour).
 
-  - `OCF_LctnOblivion_ColoredRooms` - The Colored Rooms are a many-faceted realm of Oblivion, created and ruled over by Meridia, known as the Daedric Prince of Infinite Energies.
+  - `OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms (Meridia)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms).
 
-  - `OCF_LctnOblivion_Deadlands` - The Deadlands are a Daedric realm of Oblivion created and ruled over by the Daedric Prince of Destruction, Mehrunes Dagon.
+  - `OCF_LctnOblivion_Deadlands` - [The Deadlands (Mehrunes Dagon)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands).
 
-  - `OCF_LctnOblivion_Evergloam` - The Evergloam is a realm of Oblivion, created and ruled over by Nocturnal, the Daedric Prince of Shadow.
+  - `OCF_LctnOblivion_Evergloam` - [The Evergloam (Nocturnal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam).
 
-  - `OCF_LctnOblivion_FieldsRegret` - The Fields of Regret are a realm of Oblivion, created and ruled over by Clavicus Vile, the Daedric Prince of Wishes.
+  - `OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret (Clavicus Vile)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret).
 
-  - `OCF_LctnOblivion_HuntingGrounds` - The Hunting Grounds, also known as the Great Hunt, is a realm of Oblivion created and ruled over by Hircine, the Daedric Prince of the Hunt.
+  - `OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds (Hircine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds).
 
-  - `OCF_LctnOblivion_Moonshadow` - Moonshadow is a realm of Oblivion created and ruled over by the Daedric Prince Azura, Queen of Dawn and Dusk.
+  - `OCF_LctnOblivion_Moonshadow` - [Moonshadow (Azura)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow).
 
-  - `OCF_LctnOblivion_MyriadRealmsRevelry` - The Myriad Realms of Revelry are a congeries of one hundred thousand pocket and sub-realms of Oblivion, created and ruled over by the Daedric Prince of Indulgence, Sanguine.
+  - `OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry (Sanguine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry).
 
-  - `OCF_LctnOblivion_Pits` - The Pits is a realm of Oblivion, created and ruled over by Peryite, the Daedric Prince of Pestilence.
+  - `OCF_LctnOblivion_Pits` - [The Pits (Peryite)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits).
 
-  - `OCF_LctnOblivion_Quagmire` - Quagmire, or the Dreamstride, is a realm of Oblivion, created and ruled over by the Daedric Prince of Nightmare, Vaermina.
+  - `OCF_LctnOblivion_Quagmire` - [Quagmire (Vaermina)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire).
 
-  - `OCF_LctnOblivion_ScuttlingVoid` - The Scuttling Void is a realm of Oblivion ruled over by the Daedric Prince Namira.
+  - `OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void (Namira)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void).
 
-  - `OCF_LctnOblivion_ShiveringIsles` - The Shivering Isles, also called the Madhouse or the Asylums, is the Daedric realm of Sheogorath, Prince of Madness.
+  - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles (Sheogorath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles).
 
-  - `OCF_LctnOblivion_SoulCairn` - The Soul Cairn is a realm of Oblivion filled with the trapped souls of the dead. Rather than being ruled over by any Daedric Prince, it is controlled by mysterious beings that call themselves the Ideal Masters.
+  - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn (the Ideal Masters)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn).
 
-  - `OCF_LctnOblivion_SpiralSkein` - The Spiral Skein is the realm of Oblivion created and ruled over by Mephala, the Daedric Prince of Lies.
+  - `OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein (Mephala)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein).
 
 ### Type A
 
