@@ -1656,7 +1656,7 @@
 
 ### Type
 
-> to document
+- `OCF_KeyPlayerHome`
 
 ---
 
@@ -1664,11 +1664,49 @@
 
 ### Plane
 
-> to document
+- `OCF_LctnAetherius`
+
+  - `OCF_LctnAetherius_Sovngarde` - Sovngarde is the storied afterlife of the Nords, a part of Aetherius where the greatest Nord heroes go when they die to enjoy an eternity of feasting and merriment.
+
+- `OCF_LctnOblivion`
+
+  - `OCF_LctnOblivion_Apocrypha` - Apocrypha is a realm of Oblivion created and ruled over by Hermaeus Mora, the Daedric Prince of Knowledge and Fate.
+
+  - `OCF_LctnOblivion_Ashpit` - Ashpit is a realm of Oblivion created and ruled over by Malacath, the Daedric Prince of Outcasts.
+
+  - `OCF_LctnOblivion_AttributionShare` - Attribution's Share is the plane of Oblivion created and ruled over by Boethiah, the Daedric Prince of Deceit.
+
+  - `OCF_LctnOblivion_Coldharbour` - Coldharbour is a realm of Oblivion created and ruled over by Molag Bal, the Daedric Prince of Domination.
+
+  - `OCF_LctnOblivion_ColoredRooms` - The Colored Rooms are a many-faceted realm of Oblivion, created and ruled over by Meridia, known as the Daedric Prince of Infinite Energies.
+
+  - `OCF_LctnOblivion_Deadlands` - The Deadlands are a Daedric realm of Oblivion created and ruled over by the Daedric Prince of Destruction, Mehrunes Dagon.
+
+  - `OCF_LctnOblivion_Evergloam` - The Evergloam is a realm of Oblivion, created and ruled over by Nocturnal, the Daedric Prince of Shadow.
+
+  - `OCF_LctnOblivion_FieldsRegret` - The Fields of Regret are a realm of Oblivion, created and ruled over by Clavicus Vile, the Daedric Prince of Wishes.
+
+  - `OCF_LctnOblivion_HuntingGrounds` - The Hunting Grounds, also known as the Great Hunt, is a realm of Oblivion created and ruled over by Hircine, the Daedric Prince of the Hunt.
+
+  - `OCF_LctnOblivion_Moonshadow` - Moonshadow is a realm of Oblivion created and ruled over by the Daedric Prince Azura, Queen of Dawn and Dusk.
+
+  - `OCF_LctnOblivion_MyriadRealmsRevelry` - The Myriad Realms of Revelry are a congeries of one hundred thousand pocket and sub-realms of Oblivion, created and ruled over by the Daedric Prince of Indulgence, Sanguine.
+
+  - `OCF_LctnOblivion_Pits` - The Pits is a realm of Oblivion, created and ruled over by Peryite, the Daedric Prince of Pestilence.
+
+  - `OCF_LctnOblivion_Quagmire` - Quagmire, or the Dreamstride, is a realm of Oblivion, created and ruled over by the Daedric Prince of Nightmare, Vaermina.
+
+  - `OCF_LctnOblivion_ScuttlingVoid` - The Scuttling Void is a realm of Oblivion ruled over by the Daedric Prince Namira.
+
+  - `OCF_LctnOblivion_ShiveringIsles` - The Shivering Isles, also called the Madhouse or the Asylums, is the Daedric realm of Sheogorath, Prince of Madness.
+
+  - `OCF_LctnOblivion_SoulCairn` - The Soul Cairn is a realm of Oblivion filled with the trapped souls of the dead. Rather than being ruled over by any Daedric Prince, it is controlled by mysterious beings that call themselves the Ideal Masters.
+
+  - `OCF_LctnOblivion_SpiralSkein` - The Spiral Skein is the realm of Oblivion created and ruled over by Mephala, the Daedric Prince of Lies.
 
 ### Type A
 
-> todo
+> to document
 
 ### Type B
 
