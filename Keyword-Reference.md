@@ -1666,43 +1666,43 @@
 
 - `OCF_LctnAetherius` - [Aetherius](https://en.uesp.net/wiki/Lore:Aetherius).
 
-  - `OCF_LctnAetherius_Sovngarde` - [Sovngarde (Shor)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde).
+  - `OCF_LctnAetherius_Sovngarde` - [Sovngarde (ruled by Shor)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde).
 
 - `OCF_LctnOblivion` - [Oblivion](https://en.uesp.net/wiki/Lore:Oblivion).
 
-  - `OCF_LctnOblivion_Apocrypha` - [Apocrypha (Hermaeus Mora)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha).
+  - `OCF_LctnOblivion_Apocrypha` - [Apocrypha (ruled by Hermaeus Mora)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha).
 
-  - `OCF_LctnOblivion_Ashpit` - [Ashpit (Malacath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit).
+  - `OCF_LctnOblivion_Ashpit` - [Ashpit (ruled by Malacath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit).
 
-  - `OCF_LctnOblivion_AttributionShare` - [Attribution's Share (Boethiah)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia).
+  - `OCF_LctnOblivion_AttributionShare` - [Attribution's Share (ruled by Boethiah)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia).
 
-  - `OCF_LctnOblivion_Coldharbour` - [Coldharbour (Molag Bal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour).
+  - `OCF_LctnOblivion_Coldharbour` - [Coldharbour (ruled by Molag Bal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour).
 
-  - `OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms (Meridia)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms).
+  - `OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms (ruled by Meridia)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms).
 
-  - `OCF_LctnOblivion_Deadlands` - [The Deadlands (Mehrunes Dagon)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands).
+  - `OCF_LctnOblivion_Deadlands` - [The Deadlands (ruled by Mehrunes Dagon)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands).
 
-  - `OCF_LctnOblivion_Evergloam` - [The Evergloam (Nocturnal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam).
+  - `OCF_LctnOblivion_Evergloam` - [The Evergloam (ruled by Nocturnal)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam).
 
-  - `OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret (Clavicus Vile)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret).
+  - `OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret (ruled by Clavicus Vile)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret).
 
-  - `OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds (Hircine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds).
+  - `OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds (ruled by Hircine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds).
 
-  - `OCF_LctnOblivion_Moonshadow` - [Moonshadow (Azura)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow).
+  - `OCF_LctnOblivion_Moonshadow` - [Moonshadow (ruled by Azura)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow).
 
-  - `OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry (Sanguine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry).
+  - `OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry (ruled by Sanguine)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry).
 
-  - `OCF_LctnOblivion_Pits` - [The Pits (Peryite)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits).
+  - `OCF_LctnOblivion_Pits` - [The Pits (ruled by Peryite)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits).
 
-  - `OCF_LctnOblivion_Quagmire` - [Quagmire (Vaermina)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire).
+  - `OCF_LctnOblivion_Quagmire` - [Quagmire (ruled by Vaermina)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire).
 
-  - `OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void (Namira)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void).
+  - `OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void (ruled by Namira)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void).
 
-  - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles (Sheogorath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles).
+  - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles (ruled by Sheogorath)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles).
 
-  - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn (the Ideal Masters)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn).
+  - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn (ruled by the Ideal Masters)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn).
 
-  - `OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein (Mephala)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein).
+  - `OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein (ruled by Mephala)](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein).
 
 ### Type A
 
