@@ -1670,7 +1670,7 @@
 
 - `OCF_LctnOblivion`
 
-  - `OCF_LctnOblivion_Apocrypha` - Apocrypha is a realm of Oblivion created and ruled over by Hermaeus Mora, the Daedric Prince of Knowledge and Fate.
+  - `OCF_LctnOblivion_Apocrypha` - [Hermaeus Mora's Realm, Apocrypha] (https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha).
 
   - `OCF_LctnOblivion_Ashpit` - Ashpit is a realm of Oblivion created and ruled over by Malacath, the Daedric Prince of Outcasts.
 
