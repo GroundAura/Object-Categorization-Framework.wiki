@@ -1454,6 +1454,8 @@
 
 - `WAF_WeapTypeGrenade`
 
+- `_SHSaltWaterKeyword`
+
 ---
 
 ## INGREDIENT [`INGR`]
@@ -1672,37 +1674,37 @@
 
   - `OCF_LctnOblivion_Apocrypha` - [Apocrypha](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha) (ruled by Hermaeus Mora). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_Ashpit` - [Ashpit](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit) (ruled by Malacath). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_Ashpit` - [Ashpit](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit) (ruled by Malacath). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_AttributionShare` - [Attribution's Share](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia) (ruled by Boethiah). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_AttributionShare` - [Attribution's Share](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia) (ruled by Boethiah). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_Coldharbour` - [Coldharbour](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour) (ruled by Molag Bal). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_Coldharbour` - [Coldharbour](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour) (ruled by Molag Bal). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms) (ruled by Meridia). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms) (ruled by Meridia). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_Deadlands` - [The Deadlands](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands) (ruled by Mehrunes Dagon). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_Deadlands` - [The Deadlands](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands) (ruled by Mehrunes Dagon). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_Evergloam` - [The Evergloam](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam) (ruled by Nocturnal). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_Evergloam` - [The Evergloam](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam) (ruled by Nocturnal). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret) (ruled by Clavicus Vile). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret) (ruled by Clavicus Vile). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds) (ruled by Hircine). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds) (ruled by Hircine). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
   - `OCF_LctnOblivion_Moonshadow` - [Moonshadow](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow) (ruled by Azura). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry) (ruled by Sanguine). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry) (ruled by Sanguine). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_Pits` - [The Pits](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits) (ruled by Peryite). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_Pits` - [The Pits](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits) (ruled by Peryite). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
   - `OCF_LctnOblivion_Quagmire` - [Quagmire](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire) (ruled by Vaermina). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void) (ruled by Namira). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void) (ruled by Namira). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
   - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles) (ruled by Sheogorath). Also used for any adjacent realms or subrealms.
 
   - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn) (ruled by the Ideal Masters). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein) (ruled by Mephala). Also used for any adjacent realms or subrealms.
+  - ~~`OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein) (ruled by Mephala). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
 ### Type A
 
@@ -1732,13 +1734,77 @@
 
 ## MISC. ITEM [`MISC`]
 
+### Animal Part
+
+- `OCF_AnimalPartDragon`
+
+- ~~`OCF_AnimalPartKarstaag`~~ **UNUSED**
+
+- `OCF_AnimalPartTroll`
+
 ### Artifacts
 
-> to document
+- `OCF_Artifact`
+
+  - `OCF_ArtifactDaedric`
+
+    - `OCF_ArtifactDaedric_Bittercup`
+
+    - `OCF_ArtifactDaedric_BrokenRazor`
+
+    - `OCF_ArtifactDaedric_BrokenStar`
+
+    - `OCF_ArtifactDaedric_ObsidianHusk`
+
+    - `OCF_ArtifactDaedric_SkeletonKey`
+
+  - ~~`OCF_ArtifactDwarven`~~ **UNUSED**
+
+  - `OCF_ArtifactLegendary`
+
+    - `OCF_ArtifactLegendary_BrokenWuuthrad`
+
+    - `OCF_ArtifactLegendary_WhitePhial`
+
+- `OCF_Relic`
+
+  - ~~`OCF_RelicAkaviri`~~ **UNUSED**
+
+  - `OCF_RelicAedric`
+
+    - `OCF_RelicAedric_Sapling`
+
+  - `OCF_RelicAyleid`
+
+    - `OCF_RelicAyleid_Crystal`
+
+  - `OCF_RelicDaedric`
+
+    - `OCF_RelicDaedric_SigilStone`
+
+  - `OCF_RelicDunmer`
+
+  - `OCF_RelicDwarven`
+
+  - `OCF_RelicFalmer`
+
+  - ~~`OCF_RelicImperial`~~ **UNUSED**
+
+  - `OCF_RelicNordic`
+
+    - `OCF_RelicNordic_DragonClaw`
+
+    - `OCF_RelicNordic_SkullKey`
+
+- ~~`OCF_Replica`~~ **UNUSED**
+
+### Clutter
+
+- `VendorItemClutter`
 
 ### Inventory Sorting
 
-> to document
+- `CraftingSmithingForge`
 
 ### Model
 
@@ -1746,7 +1812,173 @@
 
 ### Type
 
-> to document
+- `BYOHAdoptionToyKeyword`
+
+  - `OCF_MiscChildToy_Doll`
+
+- `OCF_BookTextRecipe`
+
+  - ~~`OCF_BookTextRecipe_Alchemy`~~ **UNUSED**
+
+  - ~~`OCF_BookTextRecipe_Cooking`~~ **UNUSED**
+
+  - `OCF_BookTextRecipe_Crafting`
+
+  - ~~`OCF_BookTextRecipe_Daedric`~~ **UNUSED**
+
+  - ~~`OCF_BookTextRecipe_Spider`~~ **UNUSED**
+
+- `OCF_MiscCampingGear`
+
+  - `OCF_MiscCampingGear_Bedding`
+
+  - `OCF_MiscCampingGear_Craft`
+
+  - `OCF_MiscCampingGear_Furniture`
+
+  - `OCF_MiscCampingGear_Shrine`
+
+  - `OCF_MiscCampingGear_Storage`
+
+  - `OCF_MiscCampingGear_Tent`
+
+- `OCF_MiscEmptyVessel_Bottle`
+
+- `OCF_MiscEmptyVessel_Flask`
+
+- `OCF_MiscEmptyVessel_Jar`
+
+- `OCF_MiscEmptyVessel_Waterskin`
+
+- `OCF_MiscMaterial`
+
+  - `OCF_MiscMaterialGeneral`
+
+    - `OCF_MiscMaterial_Metal`
+
+    - `OCF_MiscMaterial_Stone`
+
+    - `VendorItemFireword`
+
+  - `OCF_MiscMaterialSmithing`
+
+    - `OCF_MiscMaterial_Ingot`
+
+    - `OCF_MiscMaterial_Ore`
+
+    - `OCF_MiscMaterial_Scrap`
+
+      - `OCF_MiscMaterial_ScrapDwarven`
+
+- `OCF_MiscPetGear`
+
+  - `OCF_MiscPetGear_Bedding`
+
+  - `OCF_MiscPetGear_Collar`
+
+  - `OCF_MiscPetGear_Pack`
+
+- `OCF_MiscPottery`
+
+  - `OCF_MiscPottery_Dwarven`
+
+  - ~~`OCF_MiscPottery_Glazed`~~ **UNUSED**
+
+  - ~~`OCF_MiscPottery_GlazedNordic`~~ **UNUSED**
+
+  - `OCF_MiscPottery_Silver`
+
+- `OCF_Placeholder_BuildingPart`
+
+- `OCF_RelicAyleid_Crystal`
+
+- `OCF_RelicDaedric_SigilStone`
+
+- `VendorItemAnimalHide`
+
+  - `OCF_AnimalHideFurPlate`
+
+  - `OCF_AnimalHideLeather`
+
+  - `OCF_AnimalHideNetch`
+
+  - `OCF_AnimalHideStrip`
+
+- `VendorItemAnimalPart`
+
+  - `OCF_IngrRemains_Bone`
+
+    - `OCF_IngrRemains_BonePelvis`
+
+    - `OCF_IngrRemains_BoneSkull`
+
+      - `OCF_IngrRemains_BoneSkull_Animal`
+
+        - `OCF_IngrRemains_BoneSkull_Bird`
+
+        - `OCF_IngrRemains_BoneSkull_Horse`
+
+      - `OCF_IngrRemains_BoneSkull_Creature`
+
+        - `OCF_IngrRemains_BoneSkull_Dragon`
+
+        - `OCF_IngrRemains_BoneSkull_FrostGiant`
+
+        - `OCF_IngrRemains_BoneSkull_Goblin`
+
+        - `OCF_IngrRemains_BoneSkull_Troll`
+
+      - `OCF_IngrRemains_BoneSkull_Hominid`
+
+        - `OCF_IngrRemains_BoneSkull_Argonian`
+
+        - `OCF_IngrRemains_BoneSkull_Elf`
+
+        - `OCF_IngrRemains_BoneSkull_Human`
+
+        - `OCF_IngrRemains_BoneSkull_Khajiit`
+
+        - `OCF_IngrRemains_BoneSkull_Orc`
+
+  - `OCF_IngrRemains_Carcass`
+
+  - `OCF_IngrRemains_Dust`
+
+    - `OCF_IngrRemains_DustAshes`
+
+  - `OCF_IngrRemains_Fat`
+
+  - `OCF_IngrRemains_Feather`
+
+  - `OCF_IngrRemains_Gloop`
+
+  - `OCF_IngrRemains_Organ`
+
+    - `OCF_IngrRemains_OrganEye`
+
+    - `OCF_IngrRemains_OrganHeart`
+
+  - `OCF_IngrRemains_Plate`
+
+    - `OCF_IngrRemains_PlateScales`
+
+    - `WAF_MaterialChitin`
+
+  - `OCF_IngrRemains_Sharp`
+
+    - `OCF_IngrRemains_SharpAntler`
+
+    - `OCF_IngrRemains_SharpClaw`
+
+    - `OCF_IngrRemains_SharpTeeth`
+
+    - `OCF_IngrRemains_SharpHorn`
+
+    - `OCF_IngrRemains_SharpTalon`
+
+    - `OCF_IngrRemains_SharpTusk`
+
+  - `OCF_ScrlSpider`
 
 ---
 
