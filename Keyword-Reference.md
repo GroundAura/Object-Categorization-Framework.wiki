@@ -162,17 +162,25 @@
 
 ## AMMUNITION [`AMMO`]
 
-### Element
+### Inventory Color
 
-- `MagicDamageFire`
+- `OCF_InvColorAedric`
 
-- `MagicDamageFrost`
+- `OCF_InvColorBlood`
 
-- `MagicDamageShock`
+- `OCF_InvColorDaedric`
 
-- `MAG_MagicDamagePoison`
+- `OCF_InvColorFire`
 
-- `MAG_MagicDamageSun`
+- `OCF_InvColorFrost`
+
+- `OCF_InvColorPoison`
+
+- `OCF_InvColorShock`
+
+- `OCF_InvColorSun`
+
+- `OCF_InvColorWater`
 
 ### Inventory Material
 
@@ -180,19 +188,13 @@
 
 - `OCF_MaterialDisplayVampire`
 
-### Inventory Rarity
-
-- `OCF_RarityAedric`
-
-- `OCF_RarityDaedric`
-
 ### Inventory Style
 
-> to categorize
+> todo
 
 ### Material A
 
-> to categorize
+> todo
 
 ### Material B
 
@@ -574,6 +576,10 @@
 
 - `WearWhenStripped`
 
+### Inventory Color
+
+- ~~`OCF_InvColorLegendary`~~ **UNUSED**
+
 ### Inventory Material
 
 - `OCF_MaterialDisplayAdamantium`
@@ -590,11 +596,11 @@
 
 ### Inventory Style
 
-> to categorize
+> todo
 
 ### Material A
 
-> to categorize
+> todo
 
 ### Material B
 
@@ -1202,7 +1208,7 @@
 
 ### Type
 
-> to categorize
+> todo
 
 ---
 
@@ -1210,27 +1216,243 @@
 
 ### Artifacts
 
-> to document
+- `OCF_Artifact`
+
+  - `OCF_ArtifactDaedric`
+
+    - `OCF_ArtifactDaedric_Bittercup`
+
+  - `OCF_ArtifactLegendary`
+
+    - `OCF_ArtifactLegendary_WhitePhial`
+
+- `OCF_Relic`
+
+  - `OCF_RelicAyleid`
+
+    - `OCF_RelicAyleid_Crystal`
+
+### Bait
+
+- `OCF_AlchBait`
+
+### Blood
+
+- `OCF_AlchBlood`
+
+  - `OCF_AlchBlood_Creature`
+
+  - `OCF_AlchBlood_Werebeast`
+
+  - `_SHBloodDrink`
+
+### Food Condition
+
+- `OCF_AlchSpoiled`
+
+- `VendorItemFoodPrepared`
+
+  - `VendorItemFoodCooked`
+
+    - `FrostfallWarmFoodDrinkKeyword`
+
+  - `VendorItemFoodPreserved`
+
+- `VendorItemFoodUncooked`
+
+  - `VendorItemFoodRaw`
+
+    - `OCF_AlchDrink_MilkRaw`
+
+    - `OCF_AlchDrink_WaterRaw`
+
+    - `OCF_AlchFood_EggRaw`
+
+    - `OCF_AlchFood_FishRaw`
+
+      - `OCF_AlchFood_SeafoodRaw`
+
+    - `OCF_AlchFood_IngredientRaw`
+
+    - `OCF_AlchFood_MeatRaw`
+
+      - `OCF_AlchFood_SeafoodRaw`
 
 ### Green Pact
 
-> to document
+- `OCF_AlchGreenPact`
+
+### Inventory Color
+
+- `OCF_InvColorDaedric`
+
+- `OCF_InvColorLegendary`
 
 ### Inventory Sorting
 
-> to document
+- `CraftingSmithingForge`
 
 ### Model
 
-> to document
+- `OCF_VesselBag`
 
-### Preparation
+- `OCF_VesselBottle`
 
-> to document
+  - ~~`OCF_VesselBottlePoison`~~ **UNUSED**
+
+  - `OCF_VesselBottlePotion`
+
+  - `OCF_VesselBottleSkooma`
+
+  - `_SH_MeadBottleKeyword`
+
+  - `_SH_SujammaBottleKeyword`
+
+  - `_SH_WineBottleKeyword`
+
+- `OCF_VesselBowl`
+
+- `OCF_VesselCup`
+
+- ~~`OCF_VesselDrinkingHorn`~~ **UNUSED**
+
+- `OCF_VesselFlagon`
+
+- `OCF_VesselFlask`
+
+- `OCF_VesselHoneyPot`
+
+- ~~`OCF_VesselJar`~~ **UNUSED**
+
+- `OCF_VesselJug`
+
+- `OCF_VesselKettle`
+
+- `OCF_VesselPlate`
+
+- `OCF_VesselSack`
+
+- `OCF_VesselSmokingPipe`
+
+- `OCF_VesselTankard`
+
+- `OCF_VesselVial`
+
+- `OCF_VesselWaterskin`
+
+### Throwable
+
+- `OCF_WeapThrowable`
 
 ### Type
 
-> to document
+- `OCF_AlchFoodAndDrink`
+
+  - `OCF_AlchDrink`
+
+    - `OCF_AlchDrinkAlcohol`
+
+    - `OCF_AlchDrinkSoft`
+
+      - `OCF_AlchDrink_Coffee`
+
+      - `OCF_AlchDrink_Juice`
+
+      - `OCF_AlchDrink_Milk`
+
+      - `OCF_AlchDrink_Tea`
+
+      - `OCF_AlchDrink_Water`
+
+  - `OCF_AlchFood`
+
+    - `OCF_AlchFood_Baked`
+
+    - `OCF_AlchFood_Bread`
+
+    - `OCF_AlchFood_Cheese`
+
+    - `OCF_AlchFood_Egg`
+
+    - `OCF_AlchFood_Fish`
+
+      - `OCF_AlchFood_Seafood`
+
+    - `OCF_AlchFood_Fruit`
+
+    - `OCF_AlchFood_Ingredient`
+
+      - `OCF_AlchFood_IngredientDry`
+
+      - `OCF_AlchFood_IngredientWet`
+
+    - `OCF_AlchFood_Meal`
+
+    - `OCF_AlchFood_Meat`
+
+      - `OCF_AlchFood_Seafood`
+
+      - `OCF_IngrRemains_Bug`
+
+        - `OCF_IngrRemains_BugBee`
+
+        - `OCF_IngrRemains_BugDragonfly`
+
+      - `OCF_IngrRemains_Fat`
+
+      - `OCF_IngrRemains_Organ`
+
+        - `OCF_IngrRemains_OrganEye`
+
+        - `OCF_IngrRemains_OrganHeart`
+
+    - `OCF_AlchFood_Stew`
+
+    - `OCF_AlchFood_Treat`
+
+    - `OCF_AlchFood_Vegetable`
+
+      - `OCF_IngrPlant`
+
+        - `OCF_IngrPlant_Mushroom`
+
+        - `OCF_IngrPlant_Root`
+
+        - `OCF_IngrPlant_SoulHusk`
+
+  - `OCF_AlchSnow`
+
+- `OCF_AlchDrug`
+
+  - `OCF_AlchDrugSap`
+
+  - `OCF_AlchDrugSkooma`
+
+  - `OCF_AlchDrugTonic`
+
+- `OCF_AlchFood_EggMagic`
+
+- `OCF_AlchPerfume`
+
+- `OCF_MiscCampingGear`
+
+- ~~`OCF_Placeholder_Dummy`~~ **UNUSED**
+
+- `OCF_Placeholder_Learn`
+
+- `OCF_RelicAyleid_Crystal`
+
+- `VendorItemPoison`
+
+  - `CACO_MagicAlchWeaponOil`
+
+  - `OCF_AlchPoison_Food`
+
+- `VendorItemPotion`
+
+  - `OCF_AlchPotion_Misc`
+
+- `WAF_WeapTypeGrenade`
 
 ---
 
@@ -1238,27 +1460,195 @@
 
 ### Artifacts
 
-> to document
+- ~~`OCF_Relic`~~ **UNUSED**
+
+  - ~~`OCF_RelicRedguard`~~ **UNUSED**
+
+### Food Condition
+
+- `OCF_AlchSpoiled`
 
 ### Green Pact
 
-> to document
+- `OCF_AlchGreenPact`
 
 ### Inventory Color
 
-> to document
+- `OCF_InvColorBlack`
 
-### Inventory Rarity
+- `OCF_InvColorBlue`
 
-> to document
+- `OCF_InvColorDaedric`
+
+- `OCF_InvColorDwarven`
+
+- `OCF_InvColorFire`
+
+- `OCF_InvColorFrost`
+
+- `OCF_InvColorGray`
+
+- `OCF_InvColorGreen`
+
+- `OCF_InvColorLegendary`
+
+- `OCF_InvColorOrange`
+
+- `OCF_InvColorPink`
+
+- `OCF_InvColorPurple`
+
+- `OCF_InvColorRed`
+
+- `OCF_InvColorShock`
+
+- `OCF_InvColorWhite`
+
+- `OCF_InvColorYellow`
 
 ### Model
 
-> to document
+- `OCF_VesselBag`
+
+- `OCF_VesselBottle`
+
+  - `OCF_VesselBottlePotion`
+
+  - `OCF_VesselBottleWine`
+
+- `OCF_VesselBowl`
+
+- ~~`OCF_VesselJar`~~ **UNUSED**
+
+- `OCF_VesselVial`
 
 ### Type
 
-> to document
+- `OCF_IngrMisc`
+
+  - `OCF_AlchSnow`
+
+  - `OCF_IngrMisc_Beehive`
+
+  - `OCF_IngrMisc_Honeycomb`
+
+  - `OCF_IngrMisc_Mineral`
+
+  - `OCF_IngrMisc_Oil`
+
+- `OCF_IngrPlant`
+
+  - `OCF_IngrPlant_Berry`
+
+  - `OCF_IngrPlant_BriarHeart`
+
+  - `OCF_IngrPlant_Flower`
+
+    - `OCF_IngrPlant_FlowerDeathbell`
+
+  - `OCF_IngrPlant_Gloop`
+
+  - `OCF_IngrPlant_Leaf`
+
+  - `OCF_IngrPlant_MoonSugar`
+
+  - `OCF_IngrPlant_Mushroom`
+
+  - `OCF_IngrPlant_Root`
+
+  - `OCF_IngrPlant_SoulHusk`
+
+  - `OCF_IngrPlant_Wood`
+
+- `OCF_IngrRemains`
+
+  - `OCF_AlchBlood`
+
+  - `OCF_AlchPoison`
+
+  - `OCF_IngrRemains_Bone`
+
+    - ~~`OCF_IngrRemains_BoneSkull`~~ **UNUSED**
+
+  - `OCF_IngrRemains_Bug`
+
+    - `OCF_IngrRemains_BugBee`
+
+    - `OCF_IngrRemains_BugButterfly`
+
+    - `OCF_IngrRemains_BugDragonfly`
+
+    - `OCF_IngrRemains_BugFirefly`
+
+  - `OCF_IngrRemains_Crustacean`
+
+  - `OCF_IngrRemains_Dust`
+
+    - `OCF_IngrRemains_DustAshes`
+
+  - `OCF_IngrRemains_Egg`
+
+    - `OCF_IngrRemains_EggChaurus`
+
+    - `OCF_IngrRemains_EggFish`
+
+  - `OCF_IngrRemains_Fat`
+
+    - `OCF_MiscSoap`
+
+  - `OCF_IngrRemains_Feather`
+
+  - `OCF_IngrRemains_Fiber`
+
+    - `OCF_IngrRemains_FiberHair`
+
+    - `OCF_IngrRemains_FiberSilk`
+
+  - `OCF_IngrRemains_Fish`
+
+  - `OCF_IngrRemains_Flesh`
+
+    - `OCF_IngrRemains_FleshCooked`
+
+    - `OCF_IngrRemains_FleshRaw`
+
+  - `OCF_IngrRemains_Gloop`
+
+  - `OCF_IngrRemains_Misc`
+
+  - `OCF_IngrRemains_Organ`
+
+    - `OCF_IngrRemains_OrganEye`
+
+    - `OCF_IngrRemains_OrganHeart`
+
+    - `OCF_IngrRemains_OrganLiver`
+
+  - `OCF_IngrRemains_Pearl`
+
+  - `OCF_IngrRemains_Plate`
+
+    - `OCF_IngrRemains_PlateHide`
+
+    - `OCF_IngrRemains_PlateScales`
+
+  - `OCF_IngrRemains_Sharp`
+
+    - `OCF_IngrRemains_SharpAntler`
+
+    - `OCF_IngrRemains_SharpBeak`
+
+    - `OCF_IngrRemains_SharpClaw`
+
+    - `OCF_IngrRemains_SharpHoof`
+
+    - `OCF_IngrRemains_SharpHorn`
+
+    - `OCF_IngrRemains_SharpTalon`
+
+    - `OCF_IngrRemains_SharpTeeth`
+
+    - `OCF_IngrRemains_SharpTusk`
 
 ---
 
@@ -1278,11 +1668,11 @@
 
 ### Type A
 
-> to categorize
+> todo
 
 ### Type B
 
-> to categorize
+> todo
 
 ---
 
@@ -1574,11 +1964,31 @@
 
 ### Inventory Color
 
-> to document
+- `OCF_InvColorFire`
+
+- `OCF_InvColorFrost`
+
+- `OCF_InvColorPoison`
+
+- `OCF_InvColorShock`
+
+### Throwable
+
+- `OCF_WeapThrowable`
 
 ### Type
 
-> to document
+- `OCF_ScrlBasic`
+
+- `OCF_ScrlPowder`
+
+- `OCF_ScrlSpider`
+
+- `OCF_WeapTypeMelee`
+
+  - `WeapTypeDagger`
+
+    - `OCF_WeapTypeShuriken1H`
 
 ---
 
@@ -1618,7 +2028,7 @@
 
 ### Element
 
-> to categorize
+> todo
 
 ### Tools
 
@@ -1626,7 +2036,7 @@
 
 ### Type
 
-> to categorize
+> todo
 
 ---
 
@@ -1670,11 +2080,11 @@
 
 ### Inventory Style
 
-> to categorize
+> todo
 
 ### Material A
 
-> to categorize
+> todo
 
 ### Material B
 
