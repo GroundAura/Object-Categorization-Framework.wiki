@@ -1364,6 +1364,8 @@
 
       - `OCF_AlchDrink_Water`
 
+        - `_SHSaltWaterKeyword`
+
   - `OCF_AlchFood`
 
     - `OCF_AlchFood_Baked`
@@ -1453,8 +1455,6 @@
   - `OCF_AlchPotion_Misc`
 
 - `WAF_WeapTypeGrenade`
-
-- `_SHSaltWaterKeyword`
 
 ---
 
@@ -1798,9 +1798,15 @@
 
 - ~~`OCF_Replica`~~ **UNUSED**
 
-### Clutter
+### Inventory Color
 
-- `VendorItemClutter`
+- `OCF_InvColorCopper`
+
+- ~~`OCF_InvColorEldritch`~~ **UNUSED**
+
+- `OCF_InvColorGold`
+
+- `OCF_InvColorSilver`
 
 ### Inventory Sorting
 
@@ -1808,13 +1814,145 @@
 
 ### Model
 
-> to document
+- `ClothingBody`
+
+- `ClothingCrown`
+
+- `OCF_BodyTypePants`
+
+- `OCF_BookBindingBook`
+
+- `OCF_BookBindingJournal`
+
+- `OCF_BookBindingNote`
+
+- `OCF_BookBindingScroll`
+
+- `OCF_HeadTypeGlasses`
+
+- `OCF_HeadTypeMask`
+
+- `OCF_SlgmShapeCommon`
+
+- `OCF_SlgmShapeGreater`
+
+- `OCF_VesselBarrel`
+
+- `OCF_VesselBasket`
+
+- `OCF_VesselBottle`
+
+  - ~~`OCF_VesselBottleDunmer`~~ **UNUSED**
+
+  - ~~`OCF_VesselBottleMead`~~ **UNUSED**
+
+  - `OCF_VesselBottlePerfume`
+
+  - `OCF_VesselBottlePoison`
+
+  - `OCF_VesselBottlePotion`
+
+  - `OCF_VesselBottleSkooma`
+
+  - ~~`OCF_VesselBottleWine`~~ **UNUSED**
+
+  - `_SH_MeadBottleKeyword`
+
+  - `_SH_SujammaBottleKeyword`
+
+  - `_SH_WineBottleKeyword`
+
+- `OCF_VesselBowl`
+
+- `OCF_VesselBucket`
+
+- ~~`OCF_VesselCandle`~~ **UNUSED**
+
+- `OCF_VesselCloth`
+
+- `OCF_VesselCrate`
+
+- `OCF_VesselCup`
+
+- `OCF_VesselDice`
+
+- `OCF_VesselDrinkingHorn`
+
+- `OCF_VesselFlagon`
+
+- `OCF_VesselFlask`
+
+- `OCF_VesselJug`
+
+- `OCF_VesselKeg`
+
+- `OCF_VesselKettle`
+
+- `OCF_VesselPallete`
+
+- `OCF_VesselPlate`
+
+- `OCF_VesselPot`
+
+- `OCF_VesselSatchel`
+
+- ~~`OCF_VesselScrollCase`~~ **UNUSED**
+
+- `OCF_VesselTankard`
+
+- `OCF_VesselTorch`
+
+- `OCF_VesselVial`
+
+- `OCF_WeapBroken`
+
+- `OCF_WeapTypeCutlery1H`
 
 ### Type
+
+- `BYOHAdoptionClothesKeyword`
 
 - `BYOHAdoptionToyKeyword`
 
   - `OCF_MiscChildToy_Doll`
+
+- `ClothingCirclet`
+
+- `ClothingNecklace`
+
+- `ClothingRing`
+
+- `OCF_AlchDrink_Water`
+
+  - `OCF_AlchDrink_WaterRaw`
+
+  - `_SHSaltWaterKeyword`
+
+- `OCF_AlchFood_Ingredient`
+
+- `OCF_AlchPoison`
+
+- `OCF_AlchPotion`
+
+- `OCF_AlchSnow`
+
+- `OCF_AlchSpoiled`
+
+- `OCF_AmmoTypeArrow`
+
+- `OCF_BookTextAncient`
+
+- `OCF_BookTextBook`
+
+- `OCF_BookTextDocument`
+
+- `OCF_BookTextGrimoire`
+
+- `OCF_BookTextManual`
+
+- `OCF_BookTextMap`
+
+- `OCF_BookTextNote`
 
 - `OCF_BookTextRecipe`
 
@@ -1828,13 +1966,35 @@
 
   - ~~`OCF_BookTextRecipe_Spider`~~ **UNUSED**
 
+- `OCF_BookTextScroll`
+
+- `OCF_BookTextThesis`
+
 - `OCF_MiscCampingGear`
 
   - `OCF_MiscCampingGear_Bedding`
 
   - `OCF_MiscCampingGear_Craft`
 
+    - `OCF_MiscCampingGear_CraftAlchemy`
+
+    - `OCF_MiscCampingGear_CraftCook`
+
+    - `OCF_MiscCampingGear_CraftEnchant`
+
+    - `OCF_MiscCampingGear_CraftTan`
+
   - `OCF_MiscCampingGear_Furniture`
+
+    - `OCF_MiscCampingGear_FurnitureBathtub`
+
+    - `OCF_MiscCampingGear_FurnitureChair`
+
+    - `OCF_MiscCampingGear_FurnitureDecoration`
+
+    - `OCF_MiscCampingGear_FurniturePillow`
+
+    - ~~`OCF_MiscCampingGear_FurnitureTable`~~ **UNUSED**
 
   - `OCF_MiscCampingGear_Shrine`
 
@@ -1842,13 +2002,21 @@
 
   - `OCF_MiscCampingGear_Tent`
 
-- `OCF_MiscEmptyVessel_Bottle`
+- `OCF_MiscCard`
 
-- `OCF_MiscEmptyVessel_Flask`
+- `OCF_MiscDye`
 
-- `OCF_MiscEmptyVessel_Jar`
+- `OCF_MiscHorseGear`
 
-- `OCF_MiscEmptyVessel_Waterskin`
+- `OCF_MiscInstrument`
+
+- `OCF_MiscJar`
+
+- `OCF_MiscJarBug`
+
+- `OCF_MiscJarFish`
+
+- ~~`OCF_MiscJarPlant`~~ **UNUSED**
 
 - `OCF_MiscMaterial`
 
@@ -1870,6 +2038,14 @@
 
       - `OCF_MiscMaterial_ScrapDwarven`
 
+- `OCF_MiscOil`
+
+- `OCF_MiscOther`
+
+- `OCF_MiscPackage`
+
+- `OCF_MiscPainting`
+
 - `OCF_MiscPetGear`
 
   - `OCF_MiscPetGear_Bedding`
@@ -1878,21 +2054,135 @@
 
   - `OCF_MiscPetGear_Pack`
 
-- `OCF_MiscPottery`
+  - `OCF_MiscPetGear_Toy`
 
-  - `OCF_MiscPottery_Dwarven`
+- `OCF_MiscPillow`
 
-  - ~~`OCF_MiscPottery_Glazed`~~ **UNUSED**
+- `OCF_MiscSeashell`
 
-  - ~~`OCF_MiscPottery_GlazedNordic`~~ **UNUSED**
+- `OCF_MiscSoap`
 
-  - `OCF_MiscPottery_Silver`
+- `OCF_MiscTableware`
+
+  - ~~`OCF_MiscTableware_Bronze`~~ **UNUSED**
+
+  - `OCF_MiscTableware_Dwarven`
+
+  - `OCF_MiscTableware_Glazed`
+
+  - `OCF_MiscTableware_GlazedNordic`
+
+  - `OCF_MiscTableware_Gold`
+
+  - `OCF_MiscTableware_Silver`
+
+- `OCF_MiscTrap`
+
+- `OCF_MiscTreasure`
+
+  - `OCF_MiscTreasure_Coin`
+
+  - `OCF_MiscTreasure_Coinpurse`
+
+  - `OCF_MiscTreasure_Gold`
+
+  - `OCF_MiscTreasure_Silver`
+
+- `OCF_MiscWashcloth`
+
+- ~~`OCF_Placeholder`~~ **UNUSED**
 
 - `OCF_Placeholder_BuildingPart`
+
+- ~~`OCF_Placeholder_Dummy`~~ **UNUSED**
+
+- `OCF_Placeholder_Filter`
+
+- `OCF_Placeholder_Learn`
+
+- ~~`OCF_Placeholder_Select`~~ **UNUSED**
+
+- `OCF_Placeholder_Separate`
 
 - `OCF_RelicAyleid_Crystal`
 
 - `OCF_RelicDaedric_SigilStone`
+
+- ~~`OCF_ScrlBasic`~~ **UNUSED**
+
+- `OCF_ScrlTypeShalidor`
+
+- `OCF_SlgmBXX`
+
+- `OCF_SlgmGold`
+
+- `OCF_SlgmPiece`
+
+  - `OCF_SlgmPiece_Filled`
+
+- `OCF_SlgmX0X`
+
+- `OCF_SlgmX5X`
+
+- `OCF_Tool`
+
+  - `OCF_ToolAlchemy`
+
+    - `OCF_ToolAlembic`
+
+    - `OCF_ToolCauldron`
+
+    - `OCF_ToolCrucible`
+
+    - `OCF_ToolExtractor`
+
+    - `OCF_ToolMortarPestle`
+
+    - `OCF_ToolRetort`
+
+  - `OCF_ToolBroom`
+
+  - `OCF_ToolCompass`
+
+  - `OCF_ToolLantern`
+
+  - `OCF_ToolLight_Candle`
+
+  - `OCF_ToolLight_Torch`
+
+  - `OCF_ToolLockpick`
+
+  - `OCF_ToolParaglider`
+
+  - `OCF_ToolQuill`
+
+  - `OCF_ToolScissors`
+
+  - `OCF_ToolSextant`
+
+  - `OCF_ToolShovel`
+
+  - `OCF_ToolSpyglass`
+
+  - `OCF_WeapTypeFishingRod1H`
+
+  - ~~`OCF_WeapTypeHuntingKnife1H`~~ **UNUSED**
+
+  - ~~`OCF_WeapTypePickaxe1H`~~ **UNUSED**
+
+  - ~~`OCF_WeapTypePickaxe2H`~~ **UNUSED**
+
+  - ~~`OCF_WeapTypeWoodaxe1H`~~ **UNUSED**
+
+  - ~~`OCF_WeapTypeWoodaxe2H`~~ **UNUSED**
+
+  - ~~`WAF_WeapTypeScalpel`~~ **UNUSED**
+
+- `OCF_WeapTypeClub2H`
+
+- ~~`OCF_WeapTypeDagger1H`~~ **UNUSED**
+
+- ~~`OCF_WeapTypeStaff`~~ **UNUSED**
 
 - `VendorItemAnimalHide`
 
@@ -1970,15 +2260,45 @@
 
     - `OCF_IngrRemains_SharpClaw`
 
-    - `OCF_IngrRemains_SharpTeeth`
-
     - `OCF_IngrRemains_SharpHorn`
 
     - `OCF_IngrRemains_SharpTalon`
 
+    - `OCF_IngrRemains_SharpTeeth`
+
     - `OCF_IngrRemains_SharpTusk`
 
   - `OCF_ScrlSpider`
+
+- `VendorItemClutter`
+
+  - `OCF_MiscEmptyVessel_Bottle`
+  
+  - `OCF_MiscEmptyVessel_Flask`
+  
+  - `OCF_MiscEmptyVessel_Jar`
+  
+  - `OCF_MiscEmptyVessel_Waterskin`
+
+  - `OCF_MiscPottery`
+  
+    - `OCF_MiscPottery_Dwarven`
+  
+    - ~~`OCF_MiscPottery_Glazed`~~ **UNUSED**
+  
+    - ~~`OCF_MiscPottery_GlazedNordic`~~ **UNUSED**
+  
+    - `OCF_MiscPottery_Silver`
+
+- `VendorItemGem`
+
+- `VendorItemIngredient`
+
+- `VendorItemKey`
+
+- `WeapTypeDagger`
+
+- `WeapTypeStaff`
 
 ---
 
@@ -2011,6 +2331,10 @@
     - `OCF_ActiHeatSource_OtherSmall`
 
     - ~~`OCF_ActiHeatSource_OtherTiny`~~ **UNUSED**
+
+### Type
+
+> todo
 
 ---
 
@@ -2252,13 +2576,17 @@
 
 - `OCF_ScrlPowder`
 
+- ~~`OCF_ScrlTypeShalidor`~~ **UNUSED**
+
 - `OCF_ScrlSpider`
 
-- `OCF_WeapTypeMelee`
+- ~~`OCF_WeapTypeMelee`~~ **UNUSED**
 
-  - `WeapTypeDagger`
+  - ~~`WeapTypeDagger`~~ **UNUSED**
 
-    - `OCF_WeapTypeShuriken1H`
+    - ~~`OCF_WeapTypeKunai1H`~~ **UNUSED**
+
+    - ~~`OCF_WeapTypeShuriken1H`~~ **UNUSED**
 
 ---
 
@@ -2266,31 +2594,109 @@
 
 ### Artifacts
 
-> to document
+- `OCF_Artifact`
+
+  - `OCF_ArtifactDaedric`
+
+    - `OCF_ArtifactDaedric_AzuraStar`
+
+    - `OCF_ArtifactDaedric_BlackStar`
+
+- `OCF_Relic`
+
+  - `OCF_RelicAyleid`
+
+    - `OCF_RelicAyleid_Crystal`
+
+  - `OCF_RelicDaedric`
+
+    - ~~`OCF_RelicDaedric_SigilStone`~~ **UNUSED**
+
+    - `OCF_RelicDaedric_SoulTomato`
+
+- `OCF_Replica`
+
+  - `OCF_ReplicaDaedric`
+
+    - `OCF_ReplicaDaedric_AzuraStar`
+
+    - `OCF_ReplicaDaedric_BlackStar`
 
 ### Gem Color
 
-> to document
+- `OCF_SlgmColorBlack`
+
+- `OCF_SlgmColorWhite`
 
 ### Gem Size
 
-> to document
+- `OCF_SlgmGemNone`
+
+- `OCF_SlgmGemPetty`
+
+- `OCF_SlgmGemLesser`
+
+- `OCF_SlgmGemCommon`
+
+- `OCF_SlgmGemGreater`
+
+- `OCF_SlgmGemGrand`
 
 ### Inventory Color
 
-> to document
+- `OCF_SlgmBasic_Blood`
+
+- `OCF_SlgmBasic_Rose`
+
+- ~~`OCF_SlgmGold`~~ **UNUSED**
 
 ### Model
 
-> to document
+- `OCF_SlgmShapeCommon`
+
+- `OCF_SlgmShapeGreater`
+
+- `OCF_SlgmShapeStar`
 
 ### Soul Size
 
-> to document
+- `OCF_SlgmSoulNone`
+
+- `OCF_SlgmSoulPetty`
+
+- `OCF_SlgmSoulLesser`
+
+- `OCF_SlgmSoulCommon`
+
+- `OCF_SlgmSoulGreater`
+
+- `OCF_SlgmSoulGrand`
 
 ### Type
 
-> to document
+- `BYOHAdoptionToyKeyword`
+
+  - `OCF_MiscChildToy_Doll`
+
+- `OCF_AmmoTypeBullet`
+
+  - `OCF_AmmoTypeBullet1H`
+
+- `OCF_ArtifactDaedric_AzuraStar`
+
+- `OCF_ArtifactDaedric_BlackStar`
+
+- `OCF_RelicAyleid_Crystal`
+
+- ~~`OCF_RelicDaedric_SigilStone`~~ **UNUSED**
+
+- `OCF_RelicDaedric_SoulTomato`
+
+- `OCF_ReplicaDaedric_AzuraStar`
+
+- `OCF_ReplicaDaedric_BlackStar`
+
+- `OCF_SlgmBasic`
 
 ---
 
@@ -2300,9 +2706,15 @@
 
 > todo
 
-### Tools
+### Gathering
 
-> to document
+- ~~`OCF_CanChopWood`~~ **UNUSED**
+
+- `OCF_CanMineOre`
+
+  - ~~`OCF_CanMineAetherium`~~ **UNUSED**
+
+  - `OCF_CanMineStalhrim`
 
 ### Type
 
@@ -2312,13 +2724,229 @@
 
 ## TALKING ACTIVATOR [`TACT`]
 
+### Type
+
+> todo
+
 ---
 
 ## WEAPON [`WEAP`]
 
 ### Artifacts
 
-> to document
+- `OCF_ArtifactAedric`
+
+  - `OCF_ArtifactAedric`
+
+    - `OCF_ArtifactAedric_AurielBow`
+
+    - `OCF_ArtifactAedric_Crusader`
+
+      - `OCF_ArtifactAedric_CrusaderMace`
+
+      - `OCF_ArtifactAedric_CrusaderSword`
+
+    - `OCF_ArtifactAedric_StaffMagnus`
+
+    - `OCF_ArtifactAedric_StendarrHammer`
+
+  - `OCF_ArtifactDaedric`
+
+    - `OCF_ArtifactDaedric_BowShadows`
+
+    - `OCF_ArtifactDaedric_BowStagPrince`
+
+    - `OCF_ArtifactDaedric_Crescent`
+
+    - `OCF_ArtifactDaedric_Dawnbreaker`
+
+      - ~~`OCF_ArtifactDaedric_DawnbreakerSpear`~~ **UNUSED**
+
+      - ~~`OCF_ArtifactDaedric_DawnbreakerSword1H`~~ **UNUSED**
+
+      - ~~`OCF_ArtifactDaedric_DawnbreakerSword2H`~~ **UNUSED**
+
+    - `OCF_ArtifactDaedric_EbonyBlade`
+
+    - `OCF_ArtifactDaedric_Eltonbrand`
+
+    - `OCF_ArtifactDaedric_ForkHorripilation`
+
+    - `OCF_ArtifactDaedric_Goldbrand`
+
+    - `OCF_ArtifactDaedric_MaceMolagBal`
+
+    - `OCF_ArtifactDaedric_MehrunesRazor`
+
+    - `OCF_ArtifactDaedric_Nerveshatter`
+
+    - `OCF_ArtifactDaedric_Nightingale`
+
+      - `OCF_ArtifactDaedric_NightingaleBlade`
+
+      - `OCF_ArtifactDaedric_NightingaleBow`
+
+    - `OCF_ArtifactDaedric_RuefulAxe`
+
+    - `OCF_ArtifactDaedric_RuinsEdge`
+
+    - `OCF_ArtifactDaedric_SanguineRose`
+
+    - `OCF_ArtifactDaedric_Scourge`
+
+    - `OCF_ArtifactDaedric_Shadowrend`
+
+      - `OCF_ArtifactDaedric_ShadowrendAxe`
+
+      - `OCF_ArtifactDaedric_ShadowrendSword`
+
+    - `OCF_ArtifactDaedric_SkullCorruption`
+
+    - `OCF_ArtifactDaedric_SpearBitterMercy`
+
+    - `OCF_ArtifactDaedric_StaffSheogorath`
+
+    - `OCF_ArtifactDaedric_SwordJyggalag`
+
+    - `OCF_ArtifactDaedric_Torment`
+
+    - `OCF_ArtifactDaedric_Umbra`
+
+    - `OCF_ArtifactDaedric_Volendrung`
+
+    - `OCF_ArtifactDaedric_Wabbajack`
+
+  - `OCF_ArtifactDwarven`
+
+    - `OCF_ArtifactDwarven_AetherialStaff`
+
+    - `OCF_ArtifactDwarven_BlackbowFate`
+
+    - `OCF_ArtifactDwarven_Keening`
+
+    - `OCF_ArtifactDwarven_Sunder`
+
+  - `OCF_ArtifactLegendary`
+
+    - `OCF_ArtifactExternal_Mjolnir`
+
+    - `OCF_ArtifactLegendary_BlackwaterBlade`
+
+    - `OCF_ArtifactLegendary_Bloodthirst`
+
+    - `OCF_ArtifactLegendary_Boneshaver`
+
+    - `OCF_ArtifactLegendary_Chillrend`
+
+    - `OCF_ArtifactLegendary_Chrysamere`
+
+    - `OCF_ArtifactLegendary_CyrusSabre`
+
+    - `OCF_ArtifactLegendary_Dawnfang`
+
+    - `OCF_ArtifactLegendary_Dragonbane`
+
+    - `OCF_ArtifactLegendary_FangHaynekhtnamet`
+
+    - `OCF_ArtifactLegendary_Hopesfire`
+
+    - `OCF_ArtifactLegendary_IceBladeMonarch`
+
+    - `OCF_ArtifactLegendary_KahvozeinFang`
+
+    - `OCF_ArtifactLegendary_MaceAevar`
+
+    - `OCF_ArtifactLegendary_Nettlebane`
+
+    - `OCF_ArtifactLegendary_StaffHasedoki`
+
+    - `OCF_ArtifactLegendary_StaffWorms`
+
+    - `OCF_ArtifactLegendary_Trueflame`
+
+    - `OCF_ArtifactLegendary_Wuuthrad`
+
+- `OCF_Relic`
+
+  - ~~`OCF_RelicArgonian`~~ **UNUSED**
+
+  - `OCF_RelicBreton`
+
+  - `OCF_RelicDaedric`
+
+  - `OCF_RelicDwarven`
+
+  - ~~`OCF_RelicImperial`~~ **UNUSED**
+
+  - ~~`OCF_RelicLegendary`~~ **UNUSED**
+
+    - ~~`OCF_RelicLegendary_ArmChaosMoon`~~ **UNUSED**
+
+    - ~~`OCF_RelicLegendary_ArmChaosSun`~~ **UNUSED**
+
+  - `OCF_RelicNordic`
+
+- `OCF_Replica`
+
+  - `OCF_ReplicaAedric`
+
+    - `OCF_ReplicaAedric_AurielBow`
+
+  - `OCF_ReplicaDaedric`
+
+    - `OCF_ReplicaDaedric_Crescent`
+
+    - `OCF_ReplicaDaedric_Dawnbreaker`
+
+      - ~~`OCF_ReplicaDaedric_DawnbreakerSpear`~~ **UNUSED**
+
+      - ~~`OCF_ReplicaDaedric_DawnbreakerSword1H`~~ **UNUSED**
+
+      - ~~`OCF_ReplicaDaedric_DawnbreakerSword2H`~~ **UNUSED**
+
+    - `OCF_ReplicaDaedric_EbonyBlade`
+
+    - `OCF_ReplicaDaedric_MaceMolagBal`
+
+    - `OCF_ReplicaDaedric_MehrunesRazor`
+
+    - `OCF_ReplicaDaedric_Nightingale`
+
+      - `OCF_ReplicaDaedric_NightingaleBlade`
+
+      - `OCF_ReplicaDaedric_NightingaleBow`
+
+    - `OCF_ReplicaDaedric_RuefulAxe`
+
+    - `OCF_ReplicaDaedric_Scourge`
+
+    - `OCF_ReplicaDaedric_Shadowrend`
+
+      - `OCF_ReplicaDaedric_ShadowrendAxe`
+
+      - `OCF_ReplicaDaedric_ShadowrendSword`
+
+    - `OCF_ReplicaDaedric_Torment`
+
+    - `OCF_ReplicaDaedric_Volendrung`
+
+  - `OCF_ReplicaDwarven`
+
+    - `OCF_ReplicaDwarven_Keening`
+
+    - `OCF_ReplicaDwarven_Sunder`
+
+  - `OCF_ReplicaLegendary`
+
+    - `OCF_ReplicaLegendary_BlackwaterBlade`
+
+    - `OCF_ReplicaLegendary_Chillrend`
+
+    - `OCF_ReplicaLegendary_CyrusSabre`
+
+    - `OCF_ReplicaLegendary_Nettlebane`
+
+    - `OCF_ReplicaLegendary_Wuuthrad`
 
 ### Contains Gems
 
@@ -2340,9 +2968,35 @@
 
 - `OCF_MatContainsSilver`
 
+### Gathering
+
+- `OCF_CanChopWood`
+
+- `OCF_CanMineOre`
+
+  - `OCF_CanMineAetherium`
+
+  - `OCF_CanMineStalhrim`
+
+### Grip
+
+- `OCF_WeapReverseGrip`
+
 ### Inventory Color
 
-> to document
+- ~~`OCF_InvColorBlood`~~ **UNUSED**
+
+- `OCF_InvColorFire`
+
+- `OCF_InvColorFrost`
+
+- `OCF_InvColorPoison`
+
+- `OCF_InvColorShock`
+
+- ~~`OCF_InvColorSun`~~ **UNUSED**
+
+- ~~`OCF_InvColorWater`~~ **UNUSED**
 
 ### Inventory Material
 
@@ -2362,12 +3016,300 @@
 
   - `MAG_WeapTypeBound`
 
+### Throwable
+
+- `OCF_WeapThrowable`
+
 ### Tools
 
-> to document
+- `OCF_Tool`
 
-### Type
+  - `OCF_WeapTypeFishingRod1H`
 
-> to document
+  - `OCF_WeapTypePickaxe1H`
+
+  - `OCF_WeapTypePickaxe2H`
+
+  - `OCF_WeapTypeToolKnife1H`
+
+  - `OCF_WeapTypeWoodaxe1H`
+
+  - `OCF_WeapTypeWoodaxe2H`
+
+### Type A
+
+- `OCF_WeapTypeMelee`
+
+  - `WeapTypeDagger`
+
+    - `OCF_WeapTypeChakram1H`
+
+    - `OCF_WeapTypeClaw1H`
+
+    - `OCF_WeapTypeCutlery1H`
+
+    - `OCF_WeapTypeDagger1H`
+
+    - `OCF_WeapTypeKunai1H`
+
+    - `OCF_WeapTypeRevDagger1H`
+
+    - `OCF_WeapTypeSai1H`
+
+    - `OCF_WeapTypeShiv1H`
+
+    - `OCF_WeapTypeShuriken1H`
+
+    - `OCF_WeapTypeTanto1H`
+
+    - `OCF_WeapTypeToolKnife1H`
+
+      - `OCF_WeapTypeHuntingKnife1H`
+
+      - `WAF_WeapTypeScalpel`
+
+  - `WeapTypeSword`
+
+    - `OCF_WeapTypeKatana1H`
+
+    - ~~`OCF_WeapTypeLightsaber1H`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeLightsaber1H_1Blade`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeLightsaber1H_2Blade`~~ **UNUSED**
+
+    - `OCF_WeapTypeRapier1H`
+
+    - `OCF_WeapTypeSaber1H`
+
+    - `OCF_WeapTypeScimitar1H`
+
+    - `OCF_WeapTypeSword1H`
+
+    - `OCF_WeapTypeTwinblade1H`
+
+  - `WeapTypeWarAxe`
+
+    - `OCF_WeapTypeCleaver1H`
+
+    - `OCF_WeapTypeCrescent1H`
+
+    - `OCF_WeapTypeHandBlade1H`
+
+    - `OCF_WeapTypeHatchet1H`
+
+    - `OCF_WeapTypePickaxe1H`
+
+    - `OCF_WeapTypeSickle1H`
+
+    - `OCF_WeapTypeWarAxe1H`
+
+    - `OCF_WeapTypeWarpick1H`
+
+    - `OCF_WeapTypeWoodaxe1H`
+
+    - `OCF_WeapTypeWoodHatchet1H`
+
+  - `WeapTypeMace`
+
+    - `OCF_WeapTypeBoomerang1H`
+
+    - `OCF_WeapTypeCestus1H`
+
+    - `OCF_WeapTypeClub1H`
+
+    - `OCF_WeapTypeFishingRod1H`
+
+    - `OCF_WeapTypeHammer1H`
+
+    - `OCF_WeapTypeMace1H`
+
+    - `OCF_WeapTypeQuarterstaff1H`
+
+    - `OCF_WeapTypeWhip1H`
+
+  - `OCF_WeapTypePole1H`
+
+    - `OCF_WeapTypeJavelin1H`
+
+    - `OCF_WeapTypePole1H_Swing`
+
+      - `OCF_WeapTypeGlaive1H`
+
+      - `OCF_WeapTypeHalberd1H`
+
+      - `OCF_WeapTypeWarscythe1H`
+
+    - `OCF_WeapTypePole1H_Thrust`
+
+      - `OCF_WeapTypeLance1H`
+
+      - `OCF_WeapTypePike1H`
+
+      - `OCF_WeapTypeSpear1H`
+
+      - `OCF_WeapTypeTrident1H`
+
+  - `OCF_WeapTypeUnarmed`
+
+  - `WeapTypeGreatsword`
+
+    - `OCF_WeapTypeKatana2H`
+
+    - ~~`OCF_WeapTypeLightsaber2H`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeLightsaber2H_1Blade`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeLightsaber2H_2Blade`~~ **UNUSED**
+
+    - ~~`OCF_WeapTypeLongsword2H`~~ **UNUSED**
+
+    - `OCF_WeapTypeMassiveSword2H`
+
+    - `OCF_WeapTypeRapier2H`
+
+    - `OCF_WeapTypeSaber2H`
+
+    - `OCF_WeapTypeScimitar2H`
+
+    - `OCF_WeapTypeTwinblade2H`
+
+  - `WeapTypeBattleaxe`
+
+    - `OCF_WeapTypeBattleaxe2H`
+
+    - `OCF_WeapTypeCleaver2H`
+
+    - `OCF_WeapTypeCrescent2H`
+
+    - `OCF_WeapTypePickaxe2H`
+
+    - `OCF_WeapTypeScythe2H`
+
+    - `OCF_WeapTypeWarpick2H`
+
+    - `OCF_WeapTypeWoodaxe2H`
+
+  - `WeapTypeWarhammer`
+
+    - ~~`OCF_WeapTypeBladestaff2H`~~ **UNUSED**
+
+    - `OCF_WeapTypeClub2H`
+
+    - `OCF_WeapTypeMace2H`
+
+    - `OCF_WeapTypeQuarterstaff2H`
+
+    - `OCF_WeapTypeWarhammer2H`
+
+  - `OCF_WeapTypePole2H`
+
+    - `OCF_WeapTypePole2H_Swing`
+
+      - `OCF_WeapTypeGlaive2H`
+
+      - `OCF_WeapTypeHalberd2H`
+
+      - `OCF_WeapTypeWarscythe2H`
+
+    - `OCF_WeapTypePole2H_Thrust`
+
+      - `OCF_WeapTypeLance2H`
+
+      - `OCF_WeapTypePike2H`
+
+      - `OCF_WeapTypeSpear2H`
+
+      - `OCF_WeapTypeTrident2H`
+
+- `WAF_WeapTypeGrenade`
+
+- `WeapTypeBow`
+
+  - `OCF_WeapTypeBlowgun2H`
+
+  - `OCF_WeapTypeBow`
+
+    - `OCF_WeapTypeBow2H`
+
+    - `OCF_WeapTypeBowblade2H`
+
+    - `OCF_WeapTypeGreatbow2H`
+
+    - ~~`OCF_WeapTypeLongbow2H`~~ **UNUSED**
+
+    - `OCF_WeapTypeShortbow2H`
+
+  - `OCF_WeapTypeCrossbow`
+
+    - `OCF_WeapTypeCrossbow1H`
+
+    - `OCF_WeapTypeCrossbow2H`
+
+  - `OCF_WeapTypeGun`
+
+    - `OCF_WeapTypeGun1H`
+
+      - `OCF_WeapTypeGun1H_Axe`
+
+      - `OCF_WeapTypeGun1H_Basic`
+
+        - ~~`OCF_WeapTypeGun1H_BasicAxe`~~ **UNUSED**
+
+        - ~~`OCF_WeapTypeGun1H_BasicSword`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeGun1H_Energy`~~ **UNUSED**
+
+      - `OCF_WeapTypeGun1H_Launcher`
+
+      - `OCF_WeapTypeGun1H_Gravity`
+
+      - `OCF_WeapTypeGun1H_Shotgun`
+
+        - ~~`OCF_WeapTypeGun1H_ShotgunAxe`~~ **UNUSED**
+
+        - ~~`OCF_WeapTypeGun1H_ShotgunSword`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeGun1H_Special`~~ **UNUSED**
+
+      - `OCF_WeapTypeGun1H_Sword`
+
+    - `OCF_WeapTypeGun2H`
+
+      - `OCF_WeapTypeGun2H_Basic`
+
+        - ~~`OCF_WeapTypeGun2H_BasicSpear`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeGun2H_Energy`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeGun2H_Flamethrower`~~ **UNUSED**
+
+      - ~~`OCF_WeapTypeGun2H_Frostthrower`~~ **UNUSED**
+
+      - `OCF_WeapTypeGun2H_Launcher`
+
+      - `OCF_WeapTypeGun2H_Shotgun`
+
+        - ~~`OCF_WeapTypeGun2H_ShotgunSpear`~~ **UNUSED**
+
+      - `OCF_WeapTypeGun2H_Spear`
+
+      - ~~`OCF_WeapTypeGun2H_Special`~~ **UNUSED**
+
+  - `OCF_WeapTypeSlingshot2H`
+
+- `WeapTypeStaff`
+
+  - `OCF_WeapTypeBlankStaff`
+
+  - `OCF_WeapTypeStaff`
+
+### Type B
+
+- ~~`OCF_WeapTypeCurvedSword1H` - Any 1H blade that's curved. Includes all weapons with the keywords 'OCF_WeapTypeSaber1H' or 'OCF_WeapTypeScimitar1H', and any weapons with the keyword 'OCF_WeapTypeSword1H' that also fit the description.~~ **UNUSED**
+
+- ~~`OCF_WeapTypeCurvedSword2H` - Any 2H blade that's curved. Includes all weapons with the keywords 'OCF_WeapTypeSaber2H' or 'OCF_WeapTypeScimitar2H', and any weapons with the keyword 'OCF_WeapTypeGreatsword2H' that also fit the description.~~ **UNUSED**
+
+- ~~`OCF_WeapTypeWakizashi1H` - Any 1H blade with the name "Wakizashi". Includes any weapons with the keywords 'OCF_WeapTypeTanto1H' or 'OCF_WeapTypeKatana1H' that fit the description.~~ **UNUSED**
 
 ---
