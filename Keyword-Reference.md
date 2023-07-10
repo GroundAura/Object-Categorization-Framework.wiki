@@ -1708,7 +1708,7 @@
 
 ### Type A
 
-> to document
+> todo
 
 ### Type B
 
@@ -1720,15 +1720,15 @@
 
 ### Inventory Class
 
-> to document
+> todo
 
 ### Inventory Model
 
-> to document
+> todo
 
 ### Inventory Type
 
-> to document
+> todo
 
 ---
 
@@ -2342,7 +2342,7 @@
 
 ### Type A
 
-> to document
+> todo
 
 ### Type B
 
@@ -3000,7 +3000,9 @@
 
 ### Inventory Material
 
-> to document
+- `OCF_MaterialDisplayDarkBrotherhood`
+
+- `OCF_MaterialDisplayVampire`
 
 ### Inventory Style
 
