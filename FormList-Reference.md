@@ -450,7 +450,7 @@
 
     - `OCF_FL_STAT_HeatSource_FireSmall`
 
-    - `OCF_FL_STAT_HeatSource_FireTiny`
+    - ~~`OCF_FL_STAT_HeatSource_FireTiny`~~ **UNUSED**
 
   - `OCF_FL_STAT_HeatSource_Other`
 
@@ -462,7 +462,7 @@
 
     - `OCF_FL_STAT_HeatSource_OtherSmall`
 
-    - `OCF_FL_STAT_HeatSource_OtherTiny`
+    - ~~`OCF_FL_STAT_HeatSource_OtherTiny`~~ **UNUSED**
 
 ### Trap
 
