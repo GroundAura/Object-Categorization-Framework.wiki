@@ -62,8 +62,6 @@
 
 ### Type
 
-> todo
-
 - `OCF_FL_CONT_Barrel`
 
   - ~~`OCF_FL_CONT_Barrel_Closed`~~ **UNUSED**
@@ -94,13 +92,9 @@
 
 ### Trap
 
-> todo
-
 - `OCF_FL_DOOR_Trap`
 
 ### Type
-
-> todo
 
 - ~~`OCF_FL_DOOR_Portal`~~ **UNUSED**
 
@@ -109,8 +103,6 @@
 ## EXPLOSION [`EXPL`]
 
 ### Element
-
-> todo
 
 - `OCF_FL_EXPL_ElementAsh`
 
@@ -150,8 +142,6 @@
 
 ### Hostility
 
-> todo
-
 - ~~`OCF_FL_FACT_Hostile`~~ **UNUSED**
 
 ---
@@ -159,8 +149,6 @@
 ## HAZARD [`HAZD`]
 
 ### Element
-
-> todo
 
 - `OCF_FL_HAZD_ElementAstral`
 
@@ -183,8 +171,6 @@
 - `OCF_FL_HAZD_ElementShock`
 
 ### Temperature
-
-> todo
 
 - `OCF_FL_HAZD_HeatSource`
 
@@ -218,8 +204,6 @@
 
 ### Element
 
-> todo
-
 - ~~`OCF_FL_LIGH_HeldElementBlood`~~ **UNUSED**
 
 - `OCF_FL_LIGH_HeldElementColdfire`
@@ -235,8 +219,6 @@
 - `OCF_FL_LIGH_HeldElementSun`
 
 ### Item
-
-> todo
 
 - `OCF_FL_LIGH_Held`
 
@@ -255,8 +237,6 @@
   - `OCF_FL_LIGH_HeldTorch`
 
 ### Temperature
-
-> todo
 
 - `OCF_FL_LIGH_HeatSource`
 
@@ -290,8 +270,6 @@
 
 ### Temperature
 
-> todo
-
 - `OCF_FL_MSTT_HeatSource`
 
   - `OCF_FL_MSTT_HeatSource_Fire`
@@ -323,8 +301,6 @@
 ## PROJECTILE [`PROJ`]
 
 ### Element
-
-> todo
 
 - `OCF_FL_PROJ_ElementAsh`
 
@@ -360,8 +336,6 @@
 
 ### Temperature
 
-> todo
-
 - ~~`OCF_FL_PROJ_HeatSource`~~ **UNUSED**
 
   - ~~`OCF_FL_PROJ_HeatSource_Fire`~~ **UNUSED**
@@ -390,13 +364,9 @@
 
 ### Trap
 
-> todo
-
 - `OCF_FL_PROJ_Trap`
 
 ### Type
-
-> todo
 
 - `OCF_FL_PROJ_Ammo`
 
@@ -420,8 +390,6 @@
 
 ### Resources
 
-> todo
-
 - `OCF_FL_SOUN_Waterfall`
 
 ---
@@ -430,13 +398,9 @@
 
 ### Resources
 
-> todo
-
 - `OCF_FL_STAT_WoodSource`
 
 ### Temperature
-
-> todo
 
 - `OCF_FL_STAT_HeatSource`
 
@@ -466,8 +430,6 @@
 
 ### Trap
 
-> todo
-
 - `OCF_FL_STAT_Trap`
 
 ---
@@ -475,8 +437,6 @@
 ## TREE [`TREE`]
 
 ### Harvestable
-
-> todo
 
 - `OCF_FL_TREE_Flor`
 
@@ -498,8 +458,6 @@
 
 ### Resources
 
-> todo
-
 - `OCF_FL_TREE_WoodSource`
 
 ---
@@ -507,8 +465,6 @@
 ## WORLDSPACE [`WRLD`]
 
 ### Plane
-
-> todo
 
 - `OCF_FL_WRLD_ExtraPlanar`
 
@@ -534,13 +490,9 @@
 
 ### Size
 
-> todo
-
 - ~~`OCF_FL_WRLD_Cramped`~~ **UNUSED**
 
 ### Temperature
-
-> todo
 
 - ~~`OCF_FL_WRLD_Cold`~~ **UNUSED**
 
@@ -551,8 +503,6 @@
 ## WEATHER [`WTHR`]
 
 ### Type
-
-> todo
 
 - ~~`OCF_FL_WTHR_Ash`~~ **UNUSED**
 
