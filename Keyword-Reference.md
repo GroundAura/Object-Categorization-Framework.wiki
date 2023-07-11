@@ -1232,6 +1232,10 @@
 
     - `OCF_RelicAyleid_Crystal`
 
+  - `OCF_RelicDwarven`
+
+    - `OCF_RelicDwarven_Fairy`
+
 ### Bait
 
 - `OCF_AlchBait`
@@ -1448,11 +1452,25 @@
 
 - `OCF_MiscCampingGear`
 
+  - ~~`OCF_MiscCampingGear_Bedding`~~ **UNUSED**
+
+  - ~~`OCF_MiscCampingGear_Craft`~~ **UNUSED**
+
+  - ~~`OCF_MiscCampingGear_Furniture`~~ **UNUSED**
+
+  - ~~`OCF_MiscCampingGear_Shrine`~~ **UNUSED**
+
+  - ~~`OCF_MiscCampingGear_Storage`~~ **UNUSED**
+
+  - ~~`OCF_MiscCampingGear_Tent`~~ **UNUSED**
+
 - ~~`OCF_Placeholder_Dummy`~~ **UNUSED**
 
 - `OCF_Placeholder_Learn`
 
 - `OCF_RelicAyleid_Crystal`
+
+- `OCF_RelicDwarven_Fairy`
 
 - `VendorItemPoison`
 
@@ -1485,6 +1503,8 @@
 - `OCF_AlchGreenPact`
 
 ### Inventory Color
+
+- ~~`OCF_InvColorAedric`~~ **UNUSED**
 
 - `OCF_InvColorBlack`
 
@@ -2585,6 +2605,10 @@
 - `OCF_WeapThrowable`
 
 ### Type
+
+- ~~`BYOHAdoptionToyKeyword`~~ **UNUSED**
+
+  - ~~`OCF_MiscChildToy_Doll`~~ **UNUSED**
 
 - `OCF_ScrlBasic`
 
