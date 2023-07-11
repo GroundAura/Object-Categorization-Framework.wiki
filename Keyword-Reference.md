@@ -1242,6 +1242,8 @@
 
   - `OCF_AlchBlood_Creature`
 
+  - ~~`OCF_AlchBlood_Humanoid`~~ **UNUSED**
+
   - `OCF_AlchBlood_Werebeast`
 
   - `_SHBloodDrink`
@@ -1298,11 +1300,17 @@
 
 - `OCF_VesselBottle`
 
+  - ~~`OCF_VesselBottleDunmer`~~ **UNUSED**
+
+  - ~~`OCF_VesselBottleMead`~~ **UNUSED**
+
   - ~~`OCF_VesselBottlePoison`~~ **UNUSED**
 
   - `OCF_VesselBottlePotion`
 
   - `OCF_VesselBottleSkooma`
+
+  - ~~`OCF_VesselBottleWine`~~ **UNUSED**
 
   - `_SH_MeadBottleKeyword`
 
@@ -1415,6 +1423,8 @@
     - `OCF_AlchFood_Vegetable`
 
       - `OCF_IngrPlant`
+
+        - ~~`OCF_IngrPlant_Flower`~~ **UNUSED**
 
         - `OCF_IngrPlant_Mushroom`
 
@@ -1882,6 +1892,8 @@
 
 - `OCF_VesselFlask`
 
+- ~~`OCF_VesselHoneyPot`~~ **UNUSED**
+
 - `OCF_VesselJug`
 
 - `OCF_VesselKeg`
@@ -1925,6 +1937,8 @@
 - `OCF_AlchDrink_Water`
 
   - `OCF_AlchDrink_WaterRaw`
+
+  - ~~`OCF_AlchDrink_WaterSalt`~~ **UNUSED**
 
   - `_SHSaltWaterKeyword`
 
