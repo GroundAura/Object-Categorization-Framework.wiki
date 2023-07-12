@@ -1838,6 +1838,8 @@
 
 - `OCF_InvColorGold`
 
+- ~~`OCF_InvColorLegendary`~~ **UNUSED**
+
 - `OCF_InvColorSilver`
 
 ### Inventory Sorting
