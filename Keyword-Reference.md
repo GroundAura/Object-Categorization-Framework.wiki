@@ -2214,11 +2214,11 @@
 
   - ~~`OCF_WeapTypeHuntingKnife1H`~~ **UNUSED**
 
-  - ~~`OCF_WeapTypePickaxe1H`~~ **UNUSED**
+  - `OCF_WeapTypePickaxe1H`
 
   - ~~`OCF_WeapTypePickaxe2H`~~ **UNUSED**
 
-  - ~~`OCF_WeapTypeWoodaxe1H`~~ **UNUSED**
+  - `OCF_WeapTypeWoodaxe1H`
 
   - ~~`OCF_WeapTypeWoodaxe2H`~~ **UNUSED**
 
