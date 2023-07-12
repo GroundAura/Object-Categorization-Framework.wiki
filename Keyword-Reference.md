@@ -1832,6 +1832,8 @@
 
 - `OCF_InvColorCopper`
 
+- ~~`OCF_InvColorDaedric`~~ **UNUSED**
+
 - ~~`OCF_InvColorEldritch`~~ **UNUSED**
 
 - `OCF_InvColorGold`
@@ -2178,6 +2180,8 @@
 
   - `OCF_ToolCompass`
 
+  - ~~`OCF_ToolHourglass`~~ **UNUSED**
+
   - `OCF_ToolLantern`
 
   - `OCF_ToolLight_Candle`
@@ -2186,9 +2190,15 @@
 
   - `OCF_ToolLockpick`
 
+  - ~~`OCF_ToolMirror`~~ **UNUSED**
+
   - `OCF_ToolParaglider`
 
   - `OCF_ToolQuill`
+
+  - ~~`OCF_ToolSaw`~~ **UNUSED**
+
+  - ~~`OCF_ToolScales`~~ **UNUSED**
 
   - `OCF_ToolScissors`
 
@@ -2682,6 +2692,14 @@
 
 ### Inventory Color
 
+- `OCF_InvColorBlood`
+
+- ~~`OCF_InvColorDaedric`~~ **UNUSED**
+
+- ~~`OCF_InvColorGold`~~ **UNUSED**
+
+- `OCF_InvColorPink`
+
 - `OCF_SlgmBasic_Blood`
 
 - `OCF_SlgmBasic_Rose`
@@ -2690,9 +2708,17 @@
 
 ### Model
 
+- ~~`OCF_SlgmShapePetty`~~ **UNUSED**
+
+- ~~`OCF_SlgmShapeLesser`~~ **UNUSED**
+
 - `OCF_SlgmShapeCommon`
 
 - `OCF_SlgmShapeGreater`
+
+- ~~`OCF_SlgmShapeGrand`~~ **UNUSED**
+
+- ~~`OCF_SlgmShapeBlack`~~ **UNUSED**
 
 - `OCF_SlgmShapeStar`
 
@@ -3022,7 +3048,13 @@
 
 ### Inventory Color
 
+- ~~`OCF_InvColorAedric`~~ **UNUSED**
+
 - ~~`OCF_InvColorBlood`~~ **UNUSED**
+
+- ~~`OCF_InvColorDaedric`~~ **UNUSED**
+
+- ~~`OCF_InvColorDwarven`~~ **UNUSED**
 
 - `OCF_InvColorFire`
 
@@ -3055,6 +3087,18 @@
 - `OCF_MaterialEthereal`
 
   - `MAG_WeapTypeBound`
+
+### Model
+
+- `OCF_MiscInstrument`
+
+- ~~`OCF_VesselBag`~~ **UNUSED**
+
+- ~~`OCF_VesselBottle`~~ **UNUSED**
+
+  - ~~`OCF_VesselBottlePoison`~~ **UNUSED**
+
+  - ~~`OCF_VesselBottlePotion`~~ **UNUSED**
 
 ### Throwable
 
