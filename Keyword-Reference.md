@@ -3164,6 +3164,8 @@
 
       - ~~`OCF_WeapTypeLightsaber1H_2Blade`~~ **UNUSED**
 
+    - ~~`OCF_WeapTypeMassiveSword1H`~~ **UNUSED**
+
     - `OCF_WeapTypeRapier1H`
 
     - `OCF_WeapTypeSaber1H`
