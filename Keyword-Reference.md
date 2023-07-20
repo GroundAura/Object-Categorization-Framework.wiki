@@ -3152,6 +3152,8 @@
 
       - `OCF_WeapTypeHuntingKnife1H`
 
+    - ~~`OCF_WeapTypeTwinDagger1H`~~ **UNUSED**
+
       - `WAF_WeapTypeScalpel`
 
   - `WeapTypeSword`
