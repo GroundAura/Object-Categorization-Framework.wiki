@@ -1558,6 +1558,8 @@
 
 - `OCF_IngrMisc`
 
+  - `OCF_AlchFood_Treat`
+
   - `OCF_AlchSnow`
 
   - `OCF_IngrMisc_Beehive`
@@ -1580,11 +1582,17 @@
 
   - `OCF_IngrPlant_Gloop`
 
+  - ~~`OCF_IngrPlant_Grain`~~ **UNUSED**
+
   - `OCF_IngrPlant_Leaf`
 
   - `OCF_IngrPlant_MoonSugar`
 
+  - ~~`OCF_IngrPlant_Moss`~~ **UNUSED**
+
   - `OCF_IngrPlant_Mushroom`
+
+  - ~~`OCF_IngrPlant_Nut`~~ **UNUSED**
 
   - `OCF_IngrPlant_Root`
 
@@ -1681,6 +1689,8 @@
     - `OCF_IngrRemains_SharpTeeth`
 
     - `OCF_IngrRemains_SharpTusk`
+
+- `OCF_Placeholder_Dummy`
 
 ---
 

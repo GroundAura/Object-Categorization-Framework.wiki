@@ -78,6 +78,8 @@
 
 - ~~`OCF_FL_CONT_Hidden` - A container that's not visible, such as a merchant inventory.~~ **UNUSED**
 
+- ~~`OCF_FL_CONT_Barrel`~~ **UNUSED**
+
 - ~~`OCF_FL_CONT_Sack`~~ **UNUSED**
 
 - ~~`OCF_FL_CONT_Safe`~~ **UNUSED**
@@ -444,6 +446,12 @@
 
     - `OCF_FL_TREE_FlorOther_Ingr`
 
+      - ~~`OCF_FL_TREE_FlorBirdNest`~~ **UNUSED**
+
+      - ~~`OCF_FL_TREE_FlorEggSac`~~ **UNUSED**
+
+    - `OCF_FL_TREE_FlorOther_Other`
+
   - `OCF_FL_TREE_FlorPlant`
 
     - `OCF_FL_TREE_FlorPlant_Food`
@@ -455,6 +463,8 @@
     - `OCF_FL_TREE_FlorPlant_Nirnroot`
 
     - `OCF_FL_TREE_FlorPlant_Other`
+
+    - `OCF_FL_TREE_FlorPlant_SoulHusk`
 
 ### Resources
 
