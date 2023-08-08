@@ -70,11 +70,15 @@
 
 - ~~`OCF_FL_CONT_Box`~~ **UNUSED**
 
+- ~~`OCF_FL_CONT_Carcass`~~ **UNUSED**
+
 - ~~`OCF_FL_CONT_Chest`~~ **UNUSED**
 
 - ~~`OCF_FL_CONT_Corpse`~~ **UNUSED**
 
 - ~~`OCF_FL_CONT_Crate`~~ **UNUSED**
+
+- ~~`OCF_FL_CONT_Desk`~~ **UNUSED**
 
 - ~~`OCF_FL_CONT_Hidden` - A container that's not visible, such as a merchant inventory.~~ **UNUSED**
 
@@ -400,9 +404,23 @@
 
 ### Resources
 
+- ~~`OCF_FL_STAT_StoneSource`~~ **UNUSED**
+
 - `OCF_FL_STAT_WoodSource`
 
+  - ~~`OCF_FL_STAT_WoodSource_Driftwood`~~ **UNUSED**
+
+  - ~~`OCF_FL_STAT_WoodSource_FallenTree`~~ **UNUSED**
+
+  - ~~`OCF_FL_STAT_WoodSource_FirewoodPile`~~ **UNUSED**
+
+  - ~~`OCF_FL_STAT_WoodSource_StickPile`~~ **UNUSED**
+
+  - ~~`OCF_FL_STAT_WoodSource_Stump`~~ **UNUSED**
+
 ### Temperature
+
+- ~~`OCF_FL_STAT_Cold`~~ **UNUSED**
 
 - `OCF_FL_STAT_HeatSource`
 
@@ -469,6 +487,12 @@
 ### Resources
 
 - `OCF_FL_TREE_WoodSource`
+
+  - ~~`OCF_FL_TREE_WoodSource_Sapling`~~ **UNUSED**
+
+  - ~~`OCF_FL_TREE_WoodSource_StickPile`~~ **UNUSED**
+
+  - ~~`OCF_FL_TREE_WoodSource_Tree`~~ **UNUSED**
 
 ---
 
