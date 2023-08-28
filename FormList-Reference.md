@@ -62,6 +62,8 @@
 
 ### Type
 
+- ~~`OCF_FL_CONT_Apiary`~~ **UNUSED**
+
 - `OCF_FL_CONT_Barrel`
 
   - ~~`OCF_FL_CONT_Barrel_Closed`~~ **UNUSED**

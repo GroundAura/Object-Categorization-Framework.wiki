@@ -232,6 +232,8 @@
 
     - `OCF_AmmoTypeBullet2H_Basic`
 
+    - ~~`OCF_AmmoTypeBullet2H_Energy`~~ **UNUSED**
+
     - `OCF_AmmoTypeBullet2H_Shotgun`
 
     - `OCF_AmmoTypeBullet2H_Launcher`
@@ -1076,7 +1078,7 @@
 
   - `OCF_Placeholder_FireFuel_Fat` - An item that's a placeholder for the action of adding animal fat to a fire.
 
-  - ~~`OCF_Placeholder_FireFuel_FireSalts` - An item that's a placeholder for the action of adding fire salts to a fire.~~ **UNUSED**
+  - `OCF_Placeholder_FireFuel_FireSalts` - An item that's a placeholder for the action of adding fire salts to a fire.
 
   - `OCF_Placeholder_FireFuel_LanternOil` - An item that's a placeholder for the action of adding lantern oil to a fire.
 
@@ -1439,6 +1441,8 @@
         - `OCF_IngrRemains_OrganEye`
 
         - `OCF_IngrRemains_OrganHeart`
+
+    - `OCF_AlchFood_Sandwich`
 
     - `OCF_AlchFood_Stew`
 
@@ -1826,9 +1830,15 @@
 
 - `OCF_MgefClassRace_Dunmer`
 
+- `OCF_MgefClassRace_Dwemer`
+
+- `OCF_MgefClassRace_Falmer`
+
 - `OCF_MgefClassRace_Imperial`
 
 - `OCF_MgefClassRace_Khajiit`
+
+- `OCF_MgefClassRace_Lich`
 
 - `OCF_MgefClassRace_Nord`
 
@@ -1848,6 +1858,10 @@
 
 - `OCF_MgefClassSurvival`
 
+  - `OCF_MgefClassSurvival_Needs`
+
+  - `OCF_MgefClassSurvival_Wilderness`
+
 - `OCF_MgefClassUtility`
 
 - `OCF_MgefClassWater`
@@ -1856,7 +1870,19 @@
 
 - `OCF_MgefClassWitcher`
 
+### Delivery
+
+- `MagicCloak`
+
+- `MagicRune`
+
+- ~~`OCF_MgefDeliverHazard`~~ **UNUSED**
+
+- `OCF_MgefDeliverTouch`
+
 ### Inventory Color
+
+- ~~`OCF_InvColorAlteration`~~ **UNUSED**
 
 - `OCF_InvColorArcane`
 
@@ -1866,13 +1892,19 @@
 
 - ~~`OCF_InvColorBlue`~~ **UNUSED**
 
+- ~~`OCF_InvColorConjuration`~~ **UNUSED**
+
 - `OCF_InvColorDaedric`
 
 - `OCF_InvColorDefault`
 
+- ~~`OCF_InvColorDestruction`~~ **UNUSED**
+
 - `OCF_InvColorDruid`
 
 - ~~`OCF_InvColorDwarven`~~ **UNUSED**
+
+- `OCF_InvColorEldritch`
 
 - `OCF_InvColorFire`
 
@@ -1884,6 +1916,8 @@
 
 - `OCF_InvColorHoly`
 
+- ~~`OCF_InvColorIllusion`~~ **UNUSED**
+
 - `OCF_InvColorMagenta`
 
 - ~~`OCF_InvColorOrange`~~ **UNUSED**
@@ -1894,9 +1928,13 @@
 
 - ~~`OCF_InvColorRed`~~ **UNUSED**
 
+- ~~`OCF_InvColorRestoration`~~ **UNUSED**
+
+- `OCF_InvColorShadow`
+
 - `OCF_InvColorShock`
 
-- `OCF_InvColorShockOrange`
+- `OCF_InvColorShockArc`
 
 - `OCF_InvColorWhite`
 
@@ -2018,7 +2056,59 @@
 
 - `OCF_MgefPowerAction`
 
-- ~~`OCF_MgefPowerAlteration`~~
+  - `OCF_MgefPowerAction_Bag`
+
+  - `OCF_MgefPowerAction_Bard`
+
+  - `OCF_MgefPowerAction_Bathe`
+
+  - `OCF_MgefPowerAction_Bless`
+
+  - `OCF_MgefPowerAction_BuryCorpse`
+
+  - `OCF_MgefPowerAction_Campfire`
+
+  - `OCF_MgefPowerAction_Coin`
+
+  - `OCF_MgefPowerAction_CommandFollower`
+
+  - `OCF_MgefPowerAction_Craft`
+
+  - `OCF_MgefPowerAction_FillWater`
+
+  - `OCF_MgefPowerAction_HarvestCorpse`
+
+  - `OCF_MgefPowerAction_HarvestGather`
+
+  - `OCF_MgefPowerAction_HarvestWood`
+
+  - `OCF_MgefPowerAction_Instincts`
+
+  - `OCF_MgefPowerAction_Lantern`
+
+  - `OCF_MgefPowerAction_PeekKeyhole`
+
+  - `OCF_MgefPowerAction_PitchTent`
+
+  - `OCF_MgefPowerAction_Potion`
+
+  - `OCF_MgefPowerAction_Pray`
+
+  - `OCF_MgefPowerAction_Relax`
+
+  - `OCF_MgefPowerAction_Speech`
+
+  - `OCF_MgefPowerAction_StatusSunhelm`
+
+  - `OCF_MgefPowerAction_TameAnimal`
+
+  - `OCF_MgefPowerAction_WeaponGrip`
+
+- `OCF_MgefPowerAction_Influence`
+
+- `OCF_MgefPowerAction_InfluenceEngage`
+
+- ~~`OCF_MgefPowerAlteration`~~ **UNUSED**
 
 - `OCF_MgefPowerCheat`
 
@@ -2038,6 +2128,10 @@
 
 - `OCF_MgefSpellAssist`
 
+- `OCF_MgefSpellAssist_DamageDruid`
+
+- `OCF_MgefSpellAssist_MovementSpeedDruid`
+
 - `OCF_MgefSpellBound`
 
   - `OCF_MgefSpellBound_Ammo`
@@ -2048,11 +2142,23 @@
 
   - `OCF_MgefSpellBound_Weapon`
 
+- `OCF_MgefSpellCounter_Astral`
+
+- `OCF_MgefSpellCounter_BloodDruid`
+
+- `OCF_MgefSpellCounter_Druid`
+
+- `OCF_MgefSpellCounter_DruidHeal`
+
+- `OCF_MgefSpellCounter_Fire`
+
 - `OCF_MgefSpellCure`
 
 - `OCF_MgefSpellCurse`
 
 - `OCF_MgefSpellCurse_Deconstruct`
+
+- `OCF_MgefSpellCurse_DruidRoot`
 
 - `OCF_MgefSpellCurse_Shadow`
 
@@ -2100,6 +2206,8 @@
 
 - `OCF_MgefSpellDamage_FireCloak`
 
+  - `OCF_MgefSpellDamage_FireCloakDunmer`
+
 - `OCF_MgefSpellDamage_FireShock`
 
 - `OCF_MgefSpellDamage_FireShockCloak`
@@ -2144,9 +2252,17 @@
 
 - `OCF_MgefSpellDamage_NecroticFireCloak`
 
+- `OCF_MgefSpellDamage_Shadow`
+
+- `OCF_MgefSpellDamage_ShadowCloak`
+
 - `OCF_MgefSpellDamage_Shock`
 
 - `OCF_MgefSpellDamage_ShockCloak`
+
+- `OCF_MgefSpellDamage_ShockArc`
+
+- `OCF_MgefSpellDamage_ShockArcCloak`
 
 - `OCF_MgefSpellDamage_ShockStorm`
 
@@ -2158,15 +2274,17 @@
 
 - `OCF_MgefSpellDamage_Poison`
 
+  - `OCF_MgefSpellDamage_PoisonBug`
+
+  - `OCF_MgefSpellDamage_PoisonDoomstone`
+
+  - `OCF_MgefSpellDamage_PoisonEldritch`
+
 - `OCF_MgefSpellDamage_PoisonCloak`
 
-- `OCF_MgefSpellDamage_PoisonBug`
+  - `OCF_MgefSpellDamage_PoisonBugCloak`
 
-- `OCF_MgefSpellDamage_PoisonBugCloak`
-
-- `OCF_MgefSpellDamage_PoisonEldritch`
-
-- `OCF_MgefSpellDamage_PoisonEldritchCloak`
+  - `OCF_MgefSpellDamage_PoisonEldritchCloak`
 
 - `OCF_MgefSpellDamage_Steam`
 
@@ -2186,23 +2304,73 @@
 
 - `OCF_MgefSpellEnchant`
 
-- `OCF_MgefSpellEnhance_Blood`
+- `OCF_MgefSpellEnhance_Attack`
+
+  - `OCF_MgefSpellEnhance_AttackEldritch`
 
 - `OCF_MgefSpellEnhance_CarryWeight`
 
-- `OCF_MgefSpellEnhance_Eldritch`
+- `OCF_MgefSpellEnhance_Casting`
+
+  - `OCF_MgefSpellEnhance_CastingDruid`
+
+  - `OCF_MgefSpellEnhance_CastingEldritch`
+
+- `OCF_MgefSpellEnhance_CritShadowInvis`
+
+- `OCF_MgefSpellEnhance_Damage`
+
+- `OCF_MgefSpellEnhance_DamageArcane`
+
+- `OCF_MgefSpellEnhance_DamageAshFire`
+
+- `OCF_MgefSpellEnhance_DamageBlood`
+
+- `OCF_MgefSpellEnhance_DamageBloodDruid`
+
+- `OCF_MgefSpellEnhance_DamageDruidHunter`
+
+- `OCF_MgefSpellEnhance_DamageFire`
+
+- `OCF_MgefSpellEnhance_DamageFrost`
+
+- `OCF_MgefSpellEnhance_DamageHolyAstral`
+
+- `OCF_MgefSpellEnhance_DamageHolyLunar`
+
+- `OCF_MgefSpellEnhance_DamagePoison`
+
+- `OCF_MgefSpellEnhance_DamagePoisonEldritch`
+
+- `OCF_MgefSpellEnhance_DamageShadow`
+
+- `OCF_MgefSpellEnhance_DamageShock`
+
+- `OCF_MgefSpellEnhance_DamageShockArc`
+
+- `OCF_MgefSpellEnhance_EldritchTome`
 
 - `OCF_MgefSpellEnhance_Evasion`
 
+- `OCF_MgefSpellEnhance_EvasionDruid`
+
 - `OCF_MgefSpellEnhance_Fall`
+
+- `OCF_MgefSpellEnhance_Health`
 
 - `OCF_MgefSpellEnhance_Jump`
 
 - `OCF_MgefSpellEnhance_MovementSpeed`
 
+- `OCF_MgefSpellEnhance_MovementSpeedDruid`
+
+- `OCF_MgefSpellEnhance_Regen`
+
+- `OCF_MgefSpellEnhance_RegenShadowInvis`
+
 - `OCF_MgefSpellEnhance_Sight`
 
-- `OCF_MgefSpellEnhance_SpellCost`
+- `OCF_MgefSpellEnhance_StaminaDruid`
 
 - `OCF_MgefSpellEnhance_Swim`
 
@@ -2222,6 +2390,8 @@
 
 - `OCF_MgefSpellHeal_Living`
 
+  - `OCF_MgefSpellHeal_LivingWater`
+
 - `OCF_MgefSpellHeal_LivingCircle`
 
 - `OCF_MgefSpellHeal_Self`
@@ -2236,11 +2406,21 @@
 
 - `OCF_MgefSpellMind_Charm`
 
+  - `OCF_MgefSpellMind_CharmImperial`
+
 - `OCF_MgefSpellMind_Control`
+
+- `OCF_MgefSpellMind_ControlBosmer`
+
+- `OCF_MgefSpellMind_ControlVampire`
 
 - `OCF_MgefSpellMind_Fear`
 
+- `OCF_MgefSpellMind_FearNord`
+
 - `OCF_MgefSpellMind_Frenzy`
+
+- `OCF_MgefSpellMind_FrenzyShadow`
 
 - `OCF_MgefSpellMind_Paralysis`
 
@@ -2248,9 +2428,13 @@
 
 - `OCF_MgefSpellParalysis`
 
+- `OCF_MgefSpellParalysis_Druid`
+
 - `OCF_MgefSpellProject`
 
 - `OCF_MgefSpellProtect_Damage`
+
+  - `OCF_MgefSpellProtect_DamageEldritch`
 
 - `OCF_MgefSpellProtect_Element`
 
@@ -2262,9 +2446,15 @@
   
   - `OCF_MgefSpellProtect_ElementShock`
 
+- `OCF_MgefSpellProtect_Magic`
+
 - `OCF_MgefSpellProtect_Warmth`
 
 - `OCF_MgefSpellReanimate`
+
+- `OCF_MgefSpellReanimateDoomstone`
+
+- `OCF_MgefSpellReflect_Druid`
 
 - `OCF_MgefSpellRestore_Exposure`
 
@@ -2272,9 +2462,13 @@
 
 - `OCF_MgefSpellRestore_MagickaCircle`
 
+- `OCF_MgefSpellRestore_MagickaWater`
+
 - `OCF_MgefSpellRestore_Stamina`
 
 - `OCF_MgefSpellRestore_StaminaCircle`
+
+- `OCF_MgefSpellRestore_StaminaDruid`
 
 - `OCF_MgefSpellRestore_Warmth`
 
@@ -2283,6 +2477,12 @@
 - `OCF_MgefSpellSacrifice_Blood`
 
 - `OCF_MgefSpellShapechange`
+
+  - `OCF_MgefSpellShapechange_Creature`
+
+  - `OCF_MgefSpellShapechange_Vampire`
+
+  - `OCF_MgefSpellShapechange_Werebeast`
 
 - `OCF_MgefSpellSilence`
 
@@ -2298,17 +2498,55 @@
 
 - `OCF_MgefSpellStealth`
 
+- `OCF_MgefSpellStealth_Invisibility`
+
+  - `OCF_MgefSpellStealth_InvisibilityDoomstone`
+
+- `OCF_MgefSpellStealth_InvisibilityDruid`
+
 - `OCF_MgefSpellSummon_Construct`
+
+  - ~~`OCF_MgefSpellSummon_ConstructAsh`~~ **UNUSED**
+
+  - ~~`OCF_MgefSpellSummon_ConstructDwemer`~~ **UNUSED**
 
 - `OCF_MgefSpellSummon_Creature`
 
+  - ~~`OCF_MgefSpellSummon_CreatureDruid`~~ **UNUSED**
+
+    - ~~`OCF_MgefSpellSummon_CreatureDruidFire`~~ **UNUSED**
+
+    - ~~`OCF_MgefSpellSummon_CreatureDruidFrost`~~ **UNUSED**
+
+    - ~~`OCF_MgefSpellSummon_CreatureDruidShock`~~ **UNUSED**
+
+    - ~~`OCF_MgefSpellSummon_CreatureDruidWater`~~ **UNUSED**
+
 - `OCF_MgefSpellSummon_Daedra`
+
+  - `OCF_MgefSpellSummon_DaedraEldritch`
+
+  - ~~`OCF_MgefSpellSummon_DaedraFire`~~ **UNUSED**
+
+  - ~~`OCF_MgefSpellSummon_DaedraFrost`~~ **UNUSED**
+
+  - ~~`OCF_MgefSpellSummon_DaedraShock`~~ **UNUSED**
 
 - `OCF_MgefSpellSummon_Object`
 
 - `OCF_MgefSpellSummon_Spirit`
 
+  - ~~`OCF_MgefSpellSummon_SpiritFire`~~ **UNUSED**
+
+  - `OCF_MgefSpellSummon_SpiritFrost`
+
+  - `OCF_MgefSpellSummon_SpiritShadow`
+
 - `OCF_MgefSpellSummon_Undead`
+
+  - ~~`OCF_MgefSpellSummon_UndeadAsh`~~ **UNUSED**
+
+  - ~~`OCF_MgefSpellSummon_UndeadBlood`~~ **UNUSED**
 
 - `OCF_MgefSpellTime`
 
@@ -3178,11 +3416,21 @@
 
 ### Inventory Color
 
+- ~~`OCF_InvColorAlteration`~~ **UNUSED**
+
+- ~~`OCF_InvColorConjuration`~~ **UNUSED**
+
+- ~~`OCF_InvColorDestruction`~~ **UNUSED**
+
 - `OCF_InvColorFire`
 
 - `OCF_InvColorFrost`
 
+- ~~`OCF_InvColorIllusion`~~ **UNUSED**
+
 - `OCF_InvColorPoison`
+
+- ~~`OCF_InvColorRestoration`~~ **UNUSED**
 
 - `OCF_InvColorShock`
 
@@ -3408,6 +3656,10 @@
 
     - `OCF_ArtifactDaedric_EbonyBlade`
 
+      - `OCF_ArtifactDaedric_EbonyBlade1H`
+
+      - `OCF_ArtifactDaedric_EbonyBlade2H`
+
     - `OCF_ArtifactDaedric_Eltonbrand`
 
     - `OCF_ArtifactDaedric_ForkHorripilation`
@@ -3417,6 +3669,10 @@
     - `OCF_ArtifactDaedric_MaceMolagBal`
 
     - `OCF_ArtifactDaedric_MehrunesRazor`
+
+    - `OCF_ArtifactDaedric_MiraakStaff`
+
+    - `OCF_ArtifactDaedric_MiraakSword`
 
     - `OCF_ArtifactDaedric_Nerveshatter`
 
@@ -3472,9 +3728,19 @@
 
   - `OCF_ArtifactLegendary`
 
+    - `OCF_ArtifactExternal_LeviathanAxe`
+
     - `OCF_ArtifactExternal_Mjolnir`
 
+      - `OCF_ArtifactExternal_MjolnirMarvel`
+
+      - `OCF_ArtifactExternal_MjolnirNorse`
+
+    - `OCF_ArtifactExternal_Stormbreaker`
+
     - `OCF_ArtifactLegendary_BlackwaterBlade`
+
+    - `OCF_ArtifactLegendary_BloodskalBlade`
 
     - `OCF_ArtifactLegendary_Bloodthirst`
 
@@ -3487,6 +3753,12 @@
     - `OCF_ArtifactLegendary_CyrusSabre`
 
     - `OCF_ArtifactLegendary_Dawnfang`
+
+    - `OCF_ArtifactLegendary_Dawnguard`
+
+      - `OCF_ArtifactLegendary_DawnguardRuneAxe`
+
+      - `OCF_ArtifactLegendary_DawnguardRuneHammer`
 
     - `OCF_ArtifactLegendary_Dragonbane`
 
@@ -3630,9 +3902,17 @@
 
 - ~~`OCF_InvColorAedric`~~ **UNUSED**
 
+- ~~`OCF_InvColorAlteration`~~ **UNUSED**
+
+- ~~`OCF_InvColorArcane`~~ **UNUSED**
+
 - ~~`OCF_InvColorBlood`~~ **UNUSED**
 
+- ~~`OCF_InvColorConjuration`~~ **UNUSED**
+
 - ~~`OCF_InvColorDaedric`~~ **UNUSED**
+
+- ~~`OCF_InvColorDestruction`~~ **UNUSED**
 
 - ~~`OCF_InvColorDwarven`~~ **UNUSED**
 
@@ -3640,7 +3920,13 @@
 
 - `OCF_InvColorFrost`
 
+- ~~`OCF_InvColorIllusion`~~ **UNUSED**
+
+- ~~`OCF_InvColorNecromancy`~~ **UNUSED**
+
 - `OCF_InvColorPoison`
+
+- ~~`OCF_InvColorRestoration`~~ **UNUSED**
 
 - `OCF_InvColorShock`
 
@@ -3746,11 +4032,11 @@
 
     - `OCF_WeapTypeKatana1H`
 
-    - ~~`OCF_WeapTypeLightsaber1H`~~ **UNUSED**
+    - `OCF_WeapTypeLightsaber1H`
 
-      - ~~`OCF_WeapTypeLightsaber1H_1Blade`~~ **UNUSED**
+      - `OCF_WeapTypeLightsaber1H_1Blade`
 
-      - ~~`OCF_WeapTypeLightsaber1H_2Blade`~~ **UNUSED**
+      - `OCF_WeapTypeLightsaber1H_2Blade`
 
     - ~~`OCF_WeapTypeMassiveSword1H`~~ **UNUSED**
 
@@ -3868,7 +4154,7 @@
 
   - `WeapTypeWarhammer`
 
-    - ~~`OCF_WeapTypeBladestaff2H`~~ **UNUSED**
+    - `OCF_WeapTypeBladestaff2H`
 
     - `OCF_WeapTypeClub2H`
 
@@ -3934,11 +4220,17 @@
 
         - ~~`OCF_WeapTypeGun1H_BasicSword`~~ **UNUSED**
 
-      - ~~`OCF_WeapTypeGun1H_Energy`~~ **UNUSED**
+      - `OCF_WeapTypeGun1H_Energy`
+
+      - `OCF_WeapTypeGun1H_Flamethrower`
+
+      - ~~`OCF_WeapTypeGun1H_Frostthrower`~~ **UNUSED**
 
       - `OCF_WeapTypeGun1H_Launcher`
 
       - `OCF_WeapTypeGun1H_Gravity`
+
+      - `OCF_WeapTypeGun1H_Shockthrower`
 
       - `OCF_WeapTypeGun1H_Shotgun`
 
@@ -3956,7 +4248,7 @@
 
         - ~~`OCF_WeapTypeGun2H_BasicSpear`~~ **UNUSED**
 
-      - ~~`OCF_WeapTypeGun2H_Energy`~~ **UNUSED**
+      - `OCF_WeapTypeGun2H_Energy`
 
       - ~~`OCF_WeapTypeGun2H_Flamethrower`~~ **UNUSED**
 
