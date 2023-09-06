@@ -788,23 +788,15 @@
 
 - `OCF_ArmorTypeBody`
 
-  - `ClothingBra`
-
   - `ClothingChoker`
 
   - `ClothingHighNecklace`
-
-  - `ClothingPanties`
 
   - `OCF_BodyTypeCollar`
 
   - `OCF_BodyTypeCorset`
 
   - `OCF_BodyTypeDress`
-
-  - `OCF_BodyTypeLingerie`
-
-  - `OCF_BodyTypeLoincloth`
 
   - `OCF_BodyTypeMantle`
 
@@ -839,6 +831,22 @@
     - `JewelryTorc`
 
   - `OCF_BodyTypeTorso`
+
+  - `OCF_BodyTypeUnderwear`
+
+    - `OCF_BodyTypeUnderwearF`
+
+      - `ClothingBra`
+
+      - `ClothingPanties`
+
+      - `OCF_BodyTypeUnderwearF_Full`
+
+        - `OCF_BodyTypeUnderwearF_Full1P`
+
+        - `OCF_BodyTypeUnderwearF_Full2P`
+
+    - `OCF_BodyTypeUnderwearM`
 
   - `OCF_BodyTypeWings`
 
@@ -1065,6 +1073,8 @@
 - `OCF_BookTextScroll` - A simple, readable scroll.
 
 - `OCF_BookTextSkill` - A book that advances a skill.
+
+- `OCF_BookTextSong` - A book of music for bards.
 
 - `OCF_Placeholder_Craft` - An item that's a placeholder for the action of crafting.
 
@@ -1548,6 +1558,8 @@
 
 - `OCF_InvColorLegendary`
 
+- `OCF_InvColorMagenta`
+
 - `OCF_InvColorOrange`
 
 - `OCF_InvColorPink`
@@ -1980,6 +1992,8 @@
 
 - `OCF_WeapTypeKatana2H`
 
+- `OCF_WeapTypeKunai1H`
+
 - `OCF_WeapTypeMace1H`
 
 - `OCF_WeapTypePickaxe1H`
@@ -1993,6 +2007,8 @@
 - `OCF_WeapTypeScimitar1H`
 
 - `OCF_WeapTypeScythe2H`
+
+- `OCF_WeapTypeShuriken1H`
 
 - `OCF_WeapTypeSpear1H`
 
@@ -2076,11 +2092,21 @@
 
   - `OCF_MgefPowerAction_FillWater`
 
+  - `OCF_MgefPowerAction_Goggles`
+
+  - `OCF_MgefPowerAction_GogglesSight`
+
   - `OCF_MgefPowerAction_HarvestCorpse`
 
   - `OCF_MgefPowerAction_HarvestGather`
 
   - `OCF_MgefPowerAction_HarvestWood`
+
+  - `OCF_MgefPowerAction_Horse`
+
+    - `OCF_MgefPowerAction_HorseHorn`
+
+    - `OCF_MgefPowerAction_HorseWhistle`
 
   - `OCF_MgefPowerAction_Instincts`
 
@@ -2185,6 +2211,8 @@
 - `OCF_MgefSpellDamage_Blood`
 
 - `OCF_MgefSpellDamage_BloodCloak`
+
+  - `OCF_MgefSpellDamage_BloodCloakVampire`
 
 - `OCF_MgefSpellDamage_BloodShock`
 
@@ -2356,6 +2384,8 @@
 
 - `OCF_MgefSpellEnhance_Fall`
 
+- `OCF_MgefSpellEnhance_Flight`
+
 - `OCF_MgefSpellEnhance_Health`
 
 - `OCF_MgefSpellEnhance_Jump`
@@ -2369,6 +2399,12 @@
 - `OCF_MgefSpellEnhance_RegenShadowInvis`
 
 - `OCF_MgefSpellEnhance_Sight`
+
+- `OCF_MgefSpellEnhance_SightKhajiit`
+
+- `OCF_MgefSpellEnhance_SightVampire`
+
+- `OCF_MgefSpellEnhance_SightWerebeast`
 
 - `OCF_MgefSpellEnhance_StaminaDruid`
 
@@ -2418,6 +2454,8 @@
 
 - `OCF_MgefSpellMind_FearNord`
 
+- `OCF_MgefSpellMind_FearVampire`
+
 - `OCF_MgefSpellMind_Frenzy`
 
 - `OCF_MgefSpellMind_FrenzyShadow`
@@ -2427,6 +2465,10 @@
 - `OCF_MgefSpellMind_Rally`
 
 - `OCF_MgefSpellParalysis`
+
+- ~~`OCF_MgefSpellParalysis_Ash`~~ **UNUSED**
+
+- `OCF_MgefSpellParalysis_AshCloak`
 
 - `OCF_MgefSpellParalysis_Druid`
 
@@ -2501,6 +2543,8 @@
 - `OCF_MgefSpellStealth_Invisibility`
 
   - `OCF_MgefSpellStealth_InvisibilityDoomstone`
+
+  - `OCF_MgefSpellStealth_InvisibilityVampire`
 
 - `OCF_MgefSpellStealth_InvisibilityDruid`
 
@@ -3434,6 +3478,12 @@
 
 - `OCF_InvColorShock`
 
+### Material B
+
+- `OCF_MaterialEthereal`
+
+  - `MAG_WeapTypeBound`
+
 ### Throwable
 
 - `OCF_WeapThrowable`
@@ -3444,6 +3494,10 @@
 
   - ~~`OCF_MiscChildToy_Doll`~~ **UNUSED**
 
+- `OCF_MiscPetGear`
+
+  - `OCF_MiscPetGear_Toy`
+
 - `OCF_ScrlBasic`
 
 - `OCF_ScrlPowder`
@@ -3452,13 +3506,15 @@
 
 - `OCF_ScrlSpider`
 
-- ~~`OCF_WeapTypeMelee`~~ **UNUSED**
+- `OCF_WeapTypeMelee`
 
-  - ~~`WeapTypeDagger`~~ **UNUSED**
+  - `WeapTypeDagger`
 
-    - ~~`OCF_WeapTypeKunai1H`~~ **UNUSED**
+    - `OCF_WeapTypeDart1H`
 
-    - ~~`OCF_WeapTypeShuriken1H`~~ **UNUSED**
+    - `OCF_WeapTypeKunai1H`
+
+    - `OCF_WeapTypeShuriken1H`
 
 ---
 
@@ -4024,9 +4080,9 @@
 
       - `OCF_WeapTypeHuntingKnife1H`
 
-    - ~~`OCF_WeapTypeTwinDagger1H`~~ **UNUSED**
-
       - `WAF_WeapTypeScalpel`
+
+    - ~~`OCF_WeapTypeTwinDagger1H`~~ **UNUSED**
 
   - `WeapTypeSword`
 
