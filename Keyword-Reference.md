@@ -4174,11 +4174,11 @@
 
     - `OCF_WeapTypeKatana2H`
 
-    - ~~`OCF_WeapTypeLightsaber2H`~~ **UNUSED**
+    - `OCF_WeapTypeLightsaber2H`
 
-      - ~~`OCF_WeapTypeLightsaber2H_1Blade`~~ **UNUSED**
+      - `OCF_WeapTypeLightsaber2H_1Blade`
 
-      - ~~`OCF_WeapTypeLightsaber2H_2Blade`~~ **UNUSED**
+      - `OCF_WeapTypeLightsaber2H_2Blade`
 
     - ~~`OCF_WeapTypeLongsword2H`~~ **UNUSED**
 
