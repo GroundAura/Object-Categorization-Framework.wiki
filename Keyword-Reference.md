@@ -924,6 +924,8 @@
 
   - `WAF_ClothingAccessories`
 
+    - `OCF_AccessoryBanner`
+
     - `OCF_AccessoryBelt`
 
     - `OCF_AccessoryBeltBook`
