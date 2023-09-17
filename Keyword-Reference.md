@@ -1368,7 +1368,7 @@
 
 - `OCF_VesselHoneyPot`
 
-- ~~`OCF_VesselJar`~~ **UNUSED**
+- `OCF_VesselJar`
 
 - `OCF_VesselJug`
 
@@ -1385,6 +1385,20 @@
 - `OCF_VesselVial`
 
 - `OCF_VesselWaterskin`
+
+  - `OCF_VesselWaterskin_100`
+
+  - `OCF_VesselWaterskin_075`
+
+  - `OCF_VesselWaterskin_066`
+
+  - `OCF_VesselWaterskin_050`
+
+  - `OCF_VesselWaterskin_033`
+
+  - `OCF_VesselWaterskin_025`
+
+  - `OCF_VesselWaterskin_000`
 
 ### Throwable
 
@@ -1472,6 +1486,8 @@
 
         - `OCF_IngrPlant_SoulHusk`
 
+  - `OCF_AlchPowder_Frost`
+
   - `OCF_AlchSnow`
 
 - `OCF_AlchDrug`
@@ -1500,6 +1516,10 @@
 
   - ~~`OCF_MiscCampingGear_Tent`~~ **UNUSED**
 
+- `OCF_MiscEmptyVessel_Bottle`
+
+- `OCF_MiscEmptyVessel_Jar`
+
 - `OCF_Placeholder_Dummy`
 
 - `OCF_Placeholder_Learn`
@@ -1507,6 +1527,8 @@
 - `OCF_RelicAyleid_Crystal`
 
 - `OCF_RelicDwarven_Fairy`
+
+- `OCF_VesselWaterskin_000`
 
 - `VendorItemPoison`
 
@@ -2126,6 +2148,10 @@
 
   - `OCF_MgefPowerAction_Speech`
 
+  - `OCF_MgefPowerAction_StatusFrostfall`
+
+  - `OCF_MgefPowerAction_StatusLastSeed`
+
   - `OCF_MgefPowerAction_StatusSunhelm`
 
   - `OCF_MgefPowerAction_TameAnimal`
@@ -2141,6 +2167,8 @@
 - `OCF_MgefPowerCheat`
 
 - `OCF_MgefPowerConfig`
+
+- `OCF_MgefPowerConfigWeatherChanger`
 
 - `OCF_MgefSpellAbsorb_Magicka`
 
@@ -2788,6 +2816,22 @@
 
 - `OCF_VesselVial`
 
+- `OCF_VesselWaterskin`
+
+  - `OCF_VesselWaterskin_100`
+
+  - ~~`OCF_VesselWaterskin_075`~~ **UNUSED**
+
+  - ~~`OCF_VesselWaterskin_066`~~ **UNUSED**
+
+  - ~~`OCF_VesselWaterskin_050`~~ **UNUSED**
+
+  - ~~`OCF_VesselWaterskin_033`~~ **UNUSED**
+
+  - ~~`OCF_VesselWaterskin_025`~~ **UNUSED**
+
+  - `OCF_VesselWaterskin_000`
+
 - `OCF_WeapBroken`
 
 - `OCF_WeapTypeCutlery1H`
@@ -2855,6 +2899,8 @@
 - `OCF_BookTextScroll`
 
 - `OCF_BookTextThesis`
+
+- `OCF_IngrMisc_Mineral`
 
 - `OCF_MiscCampingGear`
 
@@ -3175,8 +3221,6 @@
   - `OCF_MiscEmptyVessel_Flask`
   
   - `OCF_MiscEmptyVessel_Jar`
-  
-  - `OCF_MiscEmptyVessel_Waterskin`
 
   - `OCF_MiscPottery`
   
@@ -3187,6 +3231,8 @@
     - ~~`OCF_MiscPottery_GlazedNordic`~~ **UNUSED**
   
     - `OCF_MiscPottery_Silver`
+
+  - `OCF_VesselWaterskin_000`
 
 - `VendorItemGem`
 
@@ -3648,6 +3694,90 @@
 
 ## SPELL [`SPEL`]
 
+### Class
+
+- ~~`OCF_SpelClassArcane`~~ **UNUSED**
+
+- ~~`OCF_SpelClassArtificer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassAsh`~~ **UNUSED**
+
+- ~~`OCF_SpelClassAstral`~~ **UNUSED**
+
+- ~~`OCF_SpelClassBard`~~ **UNUSED**
+
+- ~~`OCF_SpelClassBlood`~~ **UNUSED**
+
+- ~~`OCF_SpelClassDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelClassEarth`~~ **UNUSED**
+
+- ~~`OCF_SpelClassEldritch`~~ **UNUSED**
+
+- ~~`OCF_SpelClassFire`~~ **UNUSED**
+
+- ~~`OCF_SpelClassFrost`~~ **UNUSED**
+
+- ~~`OCF_SpelClassGeneral`~~ **UNUSED**
+
+- ~~`OCF_SpelClassHoly`~~ **UNUSED**
+
+- ~~`OCF_SpelClassMind`~~ **UNUSED**
+
+- ~~`OCF_SpelClassNecromancy`~~ **UNUSED**
+
+- ~~`OCF_SpelClassPoison`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Altmer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Argonian`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Bosmer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Breton`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Dunmer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Dwemer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Falmer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Imperial`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Khajiit`~~ **UNUSED**
+
+- `OCF_SpelClassRace_Lich`
+
+- ~~`OCF_SpelClassRace_Nord`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Orsimer`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Other`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Redguard`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Vampire`~~ **UNUSED**
+
+- ~~`OCF_SpelClassRace_Werebeast`~~ **UNUSED**
+
+- ~~`OCF_SpelClassShadow`~~ **UNUSED**
+
+- ~~`OCF_SpelClassShock`~~ **UNUSED**
+
+- ~~`OCF_SpelClassSurvival`~~ **UNUSED**
+
+  - `OCF_SpelClassSurvival_Needs`
+
+  - ~~`OCF_SpelClassSurvival_Wilderness`~~ **UNUSED**
+
+- ~~`OCF_SpelClassUtility`~~ **UNUSED**
+
+- ~~`OCF_SpelClassWater`~~ **UNUSED**
+
+- ~~`OCF_SpelClassWind`~~ **UNUSED**
+
+- ~~`OCF_SpelClassWitcher`~~ **UNUSED**
+
 ### Element
 
 > todo
@@ -3664,7 +3794,543 @@
 
 ### Type
 
-> todo
+- ~~`OCF_SpelPowerAction`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Bag`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Bard`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Bathe`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Bless`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_BuryCorpse`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Campfire`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Coin`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_CommandFollower`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Craft`~~ **UNUSED**
+
+  - `OCF_SpelPowerAction_FillWater`
+
+  - ~~`OCF_SpelPowerAction_Goggles`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_GogglesSight`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_HarvestCorpse`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_HarvestGather`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_HarvestWood`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Horse`~~ **UNUSED**
+
+    - ~~`OCF_SpelPowerAction_HorseHorn`~~ **UNUSED**
+
+    - ~~`OCF_SpelPowerAction_HorseWhistle`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Instincts`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Lantern`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_PeekKeyhole`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_PitchTent`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Potion`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Pray`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Relax`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_Speech`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_StatusFrostfall`~~ **UNUSED**
+
+  - `OCF_SpelPowerAction_StatusLastSeed`
+
+  - ~~`OCF_SpelPowerAction_StatusSunhelm`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_TameAnimal`~~ **UNUSED**
+
+  - ~~`OCF_SpelPowerAction_WeaponGrip`~~ **UNUSED**
+
+- ~~`OCF_SpelPowerAction_Influence`~~ **UNUSED**
+
+- ~~`OCF_SpelPowerAction_InfluenceEngage`~~ **UNUSED**
+
+- ~~`OCF_SpelPowerAlteration`~~ **UNUSED**
+
+- ~~`OCF_SpelPowerCheat`~~ **UNUSED**
+
+- `OCF_SpelPowerConfig`
+
+- ~~`OCF_SpelSpellAbsorb_Magicka`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAbsorb_MagickaCircle`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAbsorb_MagickaCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAbsorb_Stamina`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAbsorb_StaminaCircle`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAbsorb_StaminaCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAssist`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAssist_DamageDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellAssist_MovementSpeedDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellBound`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellBound_Ammo`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellBound_Armor`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellBound_MiscItem`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellBound_Weapon`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCounter_Astral`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCounter_BloodDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCounter_Druid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCounter_DruidHeal`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCounter_Fire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCure`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCurse`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCurse_Deconstruct`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCurse_DruidRoot`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellCurse_Shadow`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Arcane`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ArcaneCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ArcaneFire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ArcaneFireCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Ash`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_AshCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_AshFire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_AshFireCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Astral`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_AstralCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Blood`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_BloodCloak`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_BloodCloakVampire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_BloodShock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_BloodShockCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Deconstruct`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_DeconstructCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Disease`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_DiseaseCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Earth`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_EarthCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Fire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FireCloak`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_FireCloakDunmer`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FireShock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FireShockCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FireShockFrost`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FireShockFrostCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Force`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ForceCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Frost`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FrostCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FrostFire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_FrostFireCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Holy`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_HolyCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_HolyAstral`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_HolyAstralCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_HolyLunar`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_HolyLunarCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Light`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_LightCloak`~~ **UNUSED**
+
+- `OCF_SpelSpellDamage_Necrotic`
+
+- ~~`OCF_SpelSpellDamage_NecroticCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_NecroticFire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_NecroticFireCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Shadow`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ShadowCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Shock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ShockCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ShockArc`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ShockArcCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ShockStorm`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_ShockStormCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Sonic`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_SonicCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Poison`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_PoisonBug`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_PoisonDoomstone`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_PoisonEldritch`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_PoisonCloak`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_PoisonBugCloak`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellDamage_PoisonEldritchCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Steam`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_SteamCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Water`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_WaterCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_Wind`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDamage_WindCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDispel`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellDivination`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnchant`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Attack`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellEnhance_AttackEldritch`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_CarryWeight`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Casting`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellEnhance_CastingDruid`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellEnhance_CastingEldritch`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_CritShadowInvis`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Damage`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageArcane`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageAshFire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageBlood`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageBloodDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageDruidHunter`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageFire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageFrost`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageHolyAstral`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageHolyLunar`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamagePoison`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamagePoisonEldritch`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageShadow`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageShock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_DamageShockArc`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_EldritchTome`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Evasion`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_EvasionDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Fall`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Flight`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Health`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Jump`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_MovementSpeed`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_MovementSpeedDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Regen`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_RegenShadowInvis`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Sight`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_SightKhajiit`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_SightVampire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_SightWerebeast`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_StaminaDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_Swim`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_WaterBreath`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEnhance_WaterWalk`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellEthereal`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellForce`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHarvest`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_Construct`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_Daedra`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_Living`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellHeal_LivingWater`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_LivingCircle`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_Self`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_SelfCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellHeal_Undead`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellInvisibility`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellLight`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_Charm`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellMind_CharmImperial`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_Control`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_ControlBosmer`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_ControlVampire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_Fear`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_FearNord`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_FearVampire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_Frenzy`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_FrenzyShadow`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_Paralysis`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellMind_Rally`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellParalysis`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellParalysis_Ash`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellParalysis_AshCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellParalysis_Druid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellProject`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellProtect_Damage`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellProtect_DamageEldritch`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellProtect_Element`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellProtect_ElementFire`~~ **UNUSED**
+  
+  - ~~`OCF_SpelSpellProtect_ElementFrost`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellProtect_ElementPoison`~~ **UNUSED**
+  
+  - ~~`OCF_SpelSpellProtect_ElementShock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellProtect_Magic`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellProtect_Warmth`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellReanimate`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellReanimateDoomstone`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellReflect_Druid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_Exposure`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_Magicka`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_MagickaCircle`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_MagickaWater`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_Stamina`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_StaminaCircle`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_StaminaDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellRestore_Warmth`~~ **UNUSED**
+
+- `OCF_SpelSpellSacrifice`
+
+- ~~`OCF_SpelSpellSacrifice_Blood`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellShapechange`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellShapechange_Creature`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellShapechange_Vampire`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellShapechange_Werebeast`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSilence`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSoulTrap`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSoulTrapCloak`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSpace`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSpace_Banish`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSpace_Teleport`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellStealth`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellStealth_Invisibility`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellStealth_InvisibilityDoomstone`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellStealth_InvisibilityVampire`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellStealth_InvisibilityDruid`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSummon_Construct`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_ConstructAsh`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_ConstructDwemer`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSummon_Creature`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_CreatureDruid`~~ **UNUSED**
+
+    - ~~`OCF_SpelSpellSummon_CreatureDruidFire`~~ **UNUSED**
+
+    - ~~`OCF_SpelSpellSummon_CreatureDruidFrost`~~ **UNUSED**
+
+    - ~~`OCF_SpelSpellSummon_CreatureDruidShock`~~ **UNUSED**
+
+    - ~~`OCF_SpelSpellSummon_CreatureDruidWater`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSummon_Daedra`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_DaedraEldritch`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_DaedraFire`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_DaedraFrost`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_DaedraShock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSummon_Object`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSummon_Spirit`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_SpiritFire`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_SpiritFrost`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_SpiritShadow`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellSummon_Undead`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_UndeadAsh`~~ **UNUSED**
+
+  - ~~`OCF_SpelSpellSummon_UndeadBlood`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellTime`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellTransmute`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellTurnUndead`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellTurnUndeadCircle`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellUnlock`~~ **UNUSED**
+
+- ~~`OCF_SpelSpellWard`~~ **UNUSED**
 
 ---
 
