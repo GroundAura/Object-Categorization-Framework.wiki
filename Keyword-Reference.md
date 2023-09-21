@@ -38,125 +38,125 @@
 
 ### Type
 
-- `OCF_ActiAllMakerStone` - An All-Maker stone.
+- `OCF_ActiAllMakerStone` – An All-Maker stone.
 
-- `OCF_ActiAshPile` - A pile of remains like ash or goo.
+- `OCF_ActiAshPile` – A pile of remains like ash or goo.
 
-- `OCF_ActiBird` - A bird like a Hawk or Felstaad Tern.
+- `OCF_ActiBird` – A bird like a Hawk or Felstaad Tern.
 
-- `OCF_ActiBlackBook` - A Black Book. Specifically only the ones that send you from Apocrypha back to Nirn.
+- `OCF_ActiBlackBook` – A Black Book. Specifically only the ones that send you from Apocrypha back to Nirn.
 
-- `OCF_ActiCritter` - A critter like a bug or fish.
+- `OCF_ActiCritter` – A critter like a bug or fish.
 
-  - `OCF_ActiCritter_Bug` - A bug like a bee or butterfly.
+  - `OCF_ActiCritter_Bug` – A bug like a bee or butterfly.
 
-    - `OCF_ActiCritter_BugBee` - A bee.
+    - `OCF_ActiCritter_BugBee` – A bee.
 
-    - `OCF_ActiCritter_BugButterfly` - A butterfly or moth.
+    - `OCF_ActiCritter_BugButterfly` – A butterfly or moth.
 
-    - `OCF_ActiCritter_BugDragonfly` - A dragonfly or dartwing.
+    - `OCF_ActiCritter_BugDragonfly` – A dragonfly or dartwing.
 
-    - `OCF_ActiCritter_BugFirefly` - A firefly or torchbug.
+    - `OCF_ActiCritter_BugFirefly` – A firefly or torchbug.
 
-  - `OCF_ActiCritter_Crab` - A crab.
+  - `OCF_ActiCritter_Crab` – A crab.
 
-  - `OCF_ActiCritter_Fish` - A fish.
+  - `OCF_ActiCritter_Fish` – A fish.
 
-    - `OCF_ActiCritter_FishFood` - A fish that gives you food, like a salmon.
+    - `OCF_ActiCritter_FishFood` – A fish that gives you food, like a salmon.
 
-    - `OCF_ActiCritter_FishIngr` - A fish that gives you an ingredient, like a River Betty.
+    - `OCF_ActiCritter_FishIngr` – A fish that gives you an ingredient, like a River Betty.
 
-- `OCF_ActiDisplay` - A decorative activator used to display items.
+- `OCF_ActiDisplay` – A decorative activator used to display items.
 
-  - `OCF_ActiDisplay_Bookshelf` - A bookshelf.
+  - `OCF_ActiDisplay_Bookshelf` – A bookshelf.
 
-  - `OCF_ActiDisplay_Bust` - A bust of a head.
+  - `OCF_ActiDisplay_Bust` – A bust of a head.
 
-  - ~~`OCF_ActiDisplay_Case` - A display case.~~ **UNUSED**
+  - ~~`OCF_ActiDisplay_Case` – A display case.~~ **UNUSED**
 
-  - `OCF_ActiDisplay_Mannequin` - A mannequin.
+  - `OCF_ActiDisplay_Mannequin` – A mannequin.
 
-  - `OCF_ActiDisplay_Rack` - A weapon or shield rack.
+  - `OCF_ActiDisplay_Rack` – A weapon or shield rack.
 
-- `OCF_ActiDoomstone` - A standing stone.
+- `OCF_ActiDoomstone` – A standing stone.
 
-- ~~`OCF_ActiItem` - An activator that gives you an item upon activating.~~ **UNUSED**
+- ~~`OCF_ActiItem` – An activator that gives you an item upon activating.~~ **UNUSED**
 
-- `OCF_ActiLava` - Lava.
+- `OCF_ActiLava` – Lava.
 
-- `OCF_ActiMapMarker` - An activator that adds a map marker to your map upon activating.
+- `OCF_ActiMapMarker` – An activator that adds a map marker to your map upon activating.
 
 - ~~`OCF_ActiShelter`~~ **UNUSED**
 
   - ~~`OCF_ActiShelter_Tent`~~ **UNUSED**
 
-- `OCF_ActiShrine` - A shrine to a deity or other figure.
+- `OCF_ActiShrine` – A shrine to a deity or other figure.
 
 - ~~`OCF_ActiSpider`~~ **UNUSED**
 
-- `OCF_ActiSoil` - Soil used for planting.
+- `OCF_ActiSoil` – Soil used for planting.
 
-- `OCF_ActiTorchSconce` - A sconce for holding a torch.
+- `OCF_ActiTorchSconce` – A sconce for holding a torch.
 
-- `OCF_ActiThrallCattle` - A vampire's thrall used as cattle.
+- `OCF_ActiThrallCattle` – A vampire's thrall used as cattle.
 
-- `OCF_ActiTrigger` - An activator that triggers something upon activating.
+- `OCF_ActiTrigger` – An activator that triggers something upon activating.
 
-  - `OCF_ActiTrigger_Button` - A pressable button.
+  - `OCF_ActiTrigger_Button` – A pressable button.
 
-  - `OCF_ActiTrigger_ClawDoorRing` - A turnable puzzle ring on a dragon claw door.
+  - `OCF_ActiTrigger_ClawDoorRing` – A turnable puzzle ring on a dragon claw door.
 
-    - `OCF_ActiTrigger_ClawDoorRing_Small` - A small/inner turnable puzzle ring on a dragon claw door.
+    - `OCF_ActiTrigger_ClawDoorRing_Small` – A small/inner turnable puzzle ring on a dragon claw door.
 
-    - `OCF_ActiTrigger_ClawDoorRing_Medium` - A medium/middle turnable puzzle ring on a dragon claw door.
+    - `OCF_ActiTrigger_ClawDoorRing_Medium` – A medium/middle turnable puzzle ring on a dragon claw door.
 
-    - `OCF_ActiTrigger_ClawDoorRing_Large` - A large/outer turnable puzzle ring on a dragon claw door.
+    - `OCF_ActiTrigger_ClawDoorRing_Large` – A large/outer turnable puzzle ring on a dragon claw door.
 
-  - `OCF_ActiTrigger_ClawKeyhole` - A keyhole for a dragon claw.
+  - `OCF_ActiTrigger_ClawKeyhole` – A keyhole for a dragon claw.
 
-  - `OCF_ActiTrigger_DoorBar` - A lowerable bar that blocks opening a door from one side.
+  - `OCF_ActiTrigger_DoorBar` – A lowerable bar that blocks opening a door from one side.
 
-  - `OCF_ActiTrigger_Lever` - A pullable lever.
+  - `OCF_ActiTrigger_Lever` – A pullable lever.
 
-  - `OCF_ActiTrigger_Pillar` - A turnable Nordic puzzle pillar.
+  - `OCF_ActiTrigger_Pillar` – A turnable Nordic puzzle pillar.
 
-  - `OCF_ActiTrigger_PullBar` - A pullable bar.
+  - `OCF_ActiTrigger_PullBar` – A pullable bar.
 
-  - `OCF_ActiTrigger_PullChain` - A pullable ring on a chain.
+  - `OCF_ActiTrigger_PullChain` – A pullable ring on a chain.
 
-  - `OCF_ActiTrigger_Valve` - A turnable Dwemer valve.
+  - `OCF_ActiTrigger_Valve` – A turnable Dwemer valve.
 
-- `OCF_ActiVein` - A minable deposit of resources.
+- `OCF_ActiVein` – A minable deposit of resources.
 
-  - `OCF_ActiVein_Chitin` - A minable deposit of chitin, such as a Shellbug.
+  - `OCF_ActiVein_Chitin` – A minable deposit of chitin, such as a Shellbug.
 
-  - `OCF_ActiVein_Mineral` - A minable deposit of minerals, such as ore, gems, or stone.
+  - `OCF_ActiVein_Mineral` – A minable deposit of minerals, such as ore, gems, or stone.
 
-- ~~`OCF_ActiWater` - Water.~~ **UNUSED**
+- ~~`OCF_ActiWater` – Water.~~ **UNUSED**
 
-- `OCF_FlorCoinpile` - A harvestable pile of coins.
+- `OCF_FlorCoinpile` – A harvestable pile of coins.
 
-- `OCF_FlorOther` - A miscellaneous harvestable.
+- `OCF_FlorOther` – A miscellaneous harvestable.
 
-  - ~~`OCF_FlorOther_Food` - A miscellaneous harvestable that gives you food.~~ **UNUSED**
+  - ~~`OCF_FlorOther_Food` – A miscellaneous harvestable that gives you food.~~ **UNUSED**
 
-  - `OCF_FlorOther_Ingr` - A miscellaneous harvestable that gives you an ingredient.
+  - `OCF_FlorOther_Ingr` – A miscellaneous harvestable that gives you an ingredient.
 
-  - `OCF_FlorOther_Other` - A miscellaneous harvestable that gives you some other item.
+  - `OCF_FlorOther_Other` – A miscellaneous harvestable that gives you some other item.
 
-- `OCF_FlorPlant` - A harvestable plant.
+- `OCF_FlorPlant` – A harvestable plant.
 
-  - ~~`OCF_FlorPlant_Food` - A harvestable plant that gives you food.~~ **UNUSED**
+  - ~~`OCF_FlorPlant_Food` – A harvestable plant that gives you food.~~ **UNUSED**
 
-  - ~~`OCF_FlorPlant_Hanging` - A harvestable plant that has already been picked and is hanging to dry.~~ **UNUSED**
+  - ~~`OCF_FlorPlant_Hanging` – A harvestable plant that has already been picked and is hanging to dry.~~ **UNUSED**
 
-  - `OCF_FlorPlant_Ingr` - A harvestable plant that gives you an ingredient.
+  - `OCF_FlorPlant_Ingr` – A harvestable plant that gives you an ingredient.
 
-  - ~~`OCF_FlorPlant_Mushroom` - A harvestable plant that gives you an mushroom.~~ **UNUSED**
+  - ~~`OCF_FlorPlant_Mushroom` – A harvestable plant that gives you an mushroom.~~ **UNUSED**
 
-  - `OCF_FlorPlant_Nirnroot` - A harvestable plant that gives you nirnroot.
+  - `OCF_FlorPlant_Nirnroot` – A harvestable plant that gives you nirnroot.
 
-  - ~~`OCF_FlorPlant_SoulHusk` - A harvestable plant that gives you a soul husk.~~ **UNUSED**
+  - ~~`OCF_FlorPlant_SoulHusk` – A harvestable plant that gives you a soul husk.~~ **UNUSED**
 
 ---
 
@@ -200,11 +200,11 @@
 
 - `OCF_MaterialEthereal`
 
-  - `MAG_WeapTypeBound`
+  - `MAG_WeapTypeBound` \[`0xADA117~Update.esm`\]
 
 ### Throwable
 
-- `OCF_WeapThrowable`
+- `OCF_WeapThrowable` \[`0x86C~OCF.esp`\]
 
 ### Type
 
@@ -242,19 +242,19 @@
 
 - `OCF_AmmoTypeSlingshot`
 
-- `OCF_WeapTypeMelee`
+- `OCF_WeapTypeMelee` \[`0x866~OCF.esp`\]
 
-  - `WeapTypeDagger`
+  - `WeapTypeDagger` \[`0x1E713~Skyrim.esm`\]
 
-  - `WeapTypeWarAxe`
+  - `WeapTypeWarAxe` \[`0x1E712~Skyrim.esm`\]
 
-    - `OCF_WeapTypeHatchet1H`
+    - `OCF_WeapTypeHatchet1H` \[`0x815~OCF.esp`\]
 
-  - `OCF_WeapTypePole1H`
+  - `OCF_WeapTypePole1H` \[`0x824~OCF.esp`\]
 
-    - `OCF_WeapTypeJavelin1H`
+    - `OCF_WeapTypeJavelin1H` \[`0x777771~Update.esm`\]
 
-- `WAF_WeapTypeGrenade`
+- `WAF_WeapTypeGrenade` \[`0xAF0237~Update.esm`\]
 
 ---
 
@@ -262,177 +262,177 @@
 
 ### Artifacts
 
-- `OCF_Artifact` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
+- `OCF_Artifact` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
 
-  - `OCF_ArtifactAedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
+  - `OCF_ArtifactAedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
 
-    - `OCF_ArtifactAedric_AmuletKings` - The [Amulet of Kings](https://en.uesp.net/wiki/Lore:Amulet_of_Kings).
+    - `OCF_ArtifactAedric_AmuletKings` – The [Amulet of Kings](https://en.uesp.net/wiki/Lore:Amulet_of_Kings).
 
-    - `OCF_ArtifactAedric_AurielShield` - [Auriel's Shield](https://en.uesp.net/wiki/Lore:Auriel%27s_Shield).
+    - `OCF_ArtifactAedric_AurielShield` – [Auriel's Shield](https://en.uesp.net/wiki/Lore:Auriel%27s_Shield).
 
-    - `OCF_ArtifactAedric_Crusader` - The [Crusader's Relics](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+    - `OCF_ArtifactAedric_Crusader` – The [Crusader's Relics](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ArtifactAedric_CrusaderHelm` - The [Helm of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ArtifactAedric_CrusaderHelm` – The [Helm of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ArtifactAedric_CrusaderCuirass` - The [Cuirass of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ArtifactAedric_CrusaderCuirass` – The [Cuirass of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ArtifactAedric_CrusaderGauntlets` - The [Gauntlets of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ArtifactAedric_CrusaderGauntlets` – The [Gauntlets of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ArtifactAedric_CrusaderBoots` - The [Boots of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ArtifactAedric_CrusaderBoots` – The [Boots of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ArtifactAedric_CrusaderShield` - The [Shield of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ArtifactAedric_CrusaderShield` – The [Shield of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-    - `OCF_ArtifactAedric_LordMail` - The [Lord's Mail](https://en.uesp.net/wiki/Lore:Lord%27s_Mail).
+    - `OCF_ArtifactAedric_LordMail` – The [Lord's Mail](https://en.uesp.net/wiki/Lore:Lord%27s_Mail).
 
     - `OCF_ArtifactAedric_Morihaus`
 
       - `OCF_ArtifactAedric_MorihausCuirass`
 
-    - `OCF_ArtifactAedric_RingPhynaster` - The [Ring of Phynaster](https://en.uesp.net/wiki/Lore:Ring_of_Phynaster).
+    - `OCF_ArtifactAedric_RingPhynaster` – The [Ring of Phynaster](https://en.uesp.net/wiki/Lore:Ring_of_Phynaster).
 
-    - `OCF_ArtifactAedric_RingWarlock` - The [Warlock's Ring](https://en.uesp.net/wiki/Lore:Warlock%27s_Ring).
+    - `OCF_ArtifactAedric_RingWarlock` – The [Warlock's Ring](https://en.uesp.net/wiki/Lore:Warlock%27s_Ring).
 
-    - `OCF_ArtifactAedric_RingWind` - The [Ring of the Wind](https://en.uesp.net/wiki/Lore:Ring_of_the_Wind).
+    - `OCF_ArtifactAedric_RingWind` – The [Ring of the Wind](https://en.uesp.net/wiki/Lore:Ring_of_the_Wind).
 
-  - `OCF_ArtifactDaedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ArtifactDaedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-    - `OCF_ArtifactDaedric_EbonyMail` - The [Ebony Mail](https://en.uesp.net/wiki/Lore:Ebony_Mail).
+    - `OCF_ArtifactDaedric_EbonyMail` – The [Ebony Mail](https://en.uesp.net/wiki/Lore:Ebony_Mail).
 
-    - `OCF_ArtifactDaedric_GrayCowlNocturnal` - The [Gray Cowl of Nocturnal](https://en.uesp.net/wiki/Lore:Gray_Cowl_of_Nocturnal).
+    - `OCF_ArtifactDaedric_GrayCowlNocturnal` – The [Gray Cowl of Nocturnal](https://en.uesp.net/wiki/Lore:Gray_Cowl_of_Nocturnal).
 
-    - `OCF_ArtifactDaedric_MasqueClavicusVile` - The [Mask of Clavicus Vile](https://en.uesp.net/wiki/Lore:Masque_of_Clavicus_Vile).
+    - `OCF_ArtifactDaedric_MasqueClavicusVile` – The [Mask of Clavicus Vile](https://en.uesp.net/wiki/Lore:Masque_of_Clavicus_Vile).
 
-    - `OCF_ArtifactDaedric_Nightingale` - Equipment of the [Nightingales](https://en.uesp.net/wiki/Lore:Nightingale_Trinity).
+    - `OCF_ArtifactDaedric_Nightingale` – Equipment of the [Nightingales](https://en.uesp.net/wiki/Lore:Nightingale_Trinity).
 
-      - `OCF_ArtifactDaedric_NightingaleHelmet` - A [Nightingale Hood](https://en.uesp.net/wiki/Skyrim:Nightingale_Hood).
+      - `OCF_ArtifactDaedric_NightingaleHelmet` – A [Nightingale Hood](https://en.uesp.net/wiki/Skyrim:Nightingale_Hood).
 
-      - `OCF_ArtifactDaedric_NightingaleCuirass` - [Nightingale Armor](https://en.uesp.net/wiki/Skyrim:Nightingale_Armor).
+      - `OCF_ArtifactDaedric_NightingaleCuirass` – [Nightingale Armor](https://en.uesp.net/wiki/Skyrim:Nightingale_Armor).
 
-      - `OCF_ArtifactDaedric_NightingaleGauntlets` - [Nightingale Gloves](https://en.uesp.net/wiki/Skyrim:Nightingale_Gloves).
+      - `OCF_ArtifactDaedric_NightingaleGauntlets` – [Nightingale Gloves](https://en.uesp.net/wiki/Skyrim:Nightingale_Gloves).
 
-      - `OCF_ArtifactDaedric_NightingaleBoots` - [Nightingale Boots](https://en.uesp.net/wiki/Skyrim:Nightingale_Boots).
+      - `OCF_ArtifactDaedric_NightingaleBoots` – [Nightingale Boots](https://en.uesp.net/wiki/Skyrim:Nightingale_Boots).
 
-    - `OCF_ArtifactDaedric_RingMoonStar` - [Moon-and-Star](https://en.uesp.net/wiki/Lore:Moon-and-Star).
+    - `OCF_ArtifactDaedric_RingMoonStar` – [Moon-and-Star](https://en.uesp.net/wiki/Lore:Moon-and-Star).
 
-    - `OCF_ArtifactDaedric_RingHircine` - The [Ring of Hircine](https://en.uesp.net/wiki/Lore:Ring_of_Hircine).
+    - `OCF_ArtifactDaedric_RingHircine` – The [Ring of Hircine](https://en.uesp.net/wiki/Lore:Ring_of_Hircine).
 
-    - `OCF_ArtifactDaedric_RingKhajiit` - The [Ring of Khajiiti](https://en.uesp.net/wiki/Lore:Ring_of_Khajiiti).
+    - `OCF_ArtifactDaedric_RingKhajiit` – The [Ring of Khajiiti](https://en.uesp.net/wiki/Lore:Ring_of_Khajiiti).
 
-    - `OCF_ArtifactDaedric_RingNamira` - The [Ring of Namira](https://en.uesp.net/wiki/Lore:Ring_of_Namira).
+    - `OCF_ArtifactDaedric_RingNamira` – The [Ring of Namira](https://en.uesp.net/wiki/Lore:Ring_of_Namira).
 
-    - `OCF_ArtifactDaedric_SanctuaryAmulet` - A/the [Daedric Sanctuary Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Daedric_Sanctuary_Amulet).
+    - `OCF_ArtifactDaedric_SanctuaryAmulet` – A/the [Daedric Sanctuary Amulet](https://legacy-of-the-dragonborn.fandom.com/wiki/Daedric_Sanctuary_Amulet).
 
-    - `OCF_ArtifactDaedric_SaviorHide` - The [Savior's Hide](https://en.uesp.net/wiki/Lore:Savior%27s_Hide).
+    - `OCF_ArtifactDaedric_SaviorHide` – The [Savior's Hide](https://en.uesp.net/wiki/Lore:Savior%27s_Hide).
 
-    - `OCF_ArtifactDaedric_Spellbreaker` - [Spellbreaker](https://en.uesp.net/wiki/Lore:Spellbreaker).
+    - `OCF_ArtifactDaedric_Spellbreaker` – [Spellbreaker](https://en.uesp.net/wiki/Lore:Spellbreaker).
 
-  - `OCF_ArtifactDwarven` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_ArtifactDwarven` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
-    - `OCF_ArtifactDwarven_AetherialCrown` - An [Aetherial Crown](https://en.uesp.net/wiki/Skyrim:Aetherial_Crown) made out of [Aetherium](https://en.uesp.net/wiki/Lore:Aetherium).
+    - `OCF_ArtifactDwarven_AetherialCrown` – An [Aetherial Crown](https://en.uesp.net/wiki/Skyrim:Aetherial_Crown) made out of [Aetherium](https://en.uesp.net/wiki/Lore:Aetherium).
 
-    - `OCF_ArtifactDwarven_AetherialShield` - An [Aetherial Shield](https://en.uesp.net/wiki/Skyrim:Aetherial_Shield) made out of [Aetherium](https://en.uesp.net/wiki/Lore:Aetherium).
+    - `OCF_ArtifactDwarven_AetherialShield` – An [Aetherial Shield](https://en.uesp.net/wiki/Skyrim:Aetherial_Shield) made out of [Aetherium](https://en.uesp.net/wiki/Lore:Aetherium).
 
-    - `OCF_ArtifactDwarven_VisageMzund` - The [Visage of Mzund](https://en.uesp.net/wiki/Skyrim:Visage_of_Mzund).
+    - `OCF_ArtifactDwarven_VisageMzund` – The [Visage of Mzund](https://en.uesp.net/wiki/Skyrim:Visage_of_Mzund).
 
-    - `OCF_ArtifactDwarven_Wraithguard` - [Wraithguard](https://en.uesp.net/wiki/Lore:Kagrenac%27s_Tools#Wraithguard).
+    - `OCF_ArtifactDwarven_Wraithguard` – [Wraithguard](https://en.uesp.net/wiki/Lore:Kagrenac%27s_Tools#Wraithguard).
 
-  - `OCF_ArtifactLegendary` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with mortal or other origins and/or associations.
+  - `OCF_ArtifactLegendary` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with mortal or other origins and/or associations.
 
-    - `OCF_ArtifactLegendary_AdamantiumHelmTohan` - The [Adamantium Helm of Tonah](https://en.uesp.net/wiki/Lore:Adamantium_Helm_of_Tohan).
+    - `OCF_ArtifactLegendary_AdamantiumHelmTohan` – The [Adamantium Helm of Tonah](https://en.uesp.net/wiki/Lore:Adamantium_Helm_of_Tohan).
 
-    - `OCF_ArtifactLegendary_BloodwormHelm` - The [Bloodworm Helm](https://en.uesp.net/wiki/Lore:Bloodworm_Helm).
+    - `OCF_ArtifactLegendary_BloodwormHelm` – The [Bloodworm Helm](https://en.uesp.net/wiki/Lore:Bloodworm_Helm).
 
-    - `OCF_ArtifactLegendary_BootsApostle` - The [Boots of the Apostle](https://en.uesp.net/wiki/Lore:Boots_of_the_Apostle).
+    - `OCF_ArtifactLegendary_BootsApostle` – The [Boots of the Apostle](https://en.uesp.net/wiki/Lore:Boots_of_the_Apostle).
 
-    - `OCF_ArtifactLegendary_BootsBlindingSpeed` - The [Boots of Blinding Speed](https://en.uesp.net/wiki/Lore:Boots_of_Blinding_Speed).
+    - `OCF_ArtifactLegendary_BootsBlindingSpeed` – The [Boots of Blinding Speed](https://en.uesp.net/wiki/Lore:Boots_of_Blinding_Speed).
 
-    - `OCF_ArtifactLegendary_DragonboneCuirass` - The [Dragonbone Mail](https://en.uesp.net/wiki/Lore:Dragonbone_Mail).
+    - `OCF_ArtifactLegendary_DragonboneCuirass` – The [Dragonbone Mail](https://en.uesp.net/wiki/Lore:Dragonbone_Mail).
 
-    - `OCF_ArtifactLegendary_DragonPriestMask` - A [Dragon Priest Mask](https://en.uesp.net/wiki/Lore:Dragon_Priest_Masks).
+    - `OCF_ArtifactLegendary_DragonPriestMask` – A [Dragon Priest Mask](https://en.uesp.net/wiki/Lore:Dragon_Priest_Masks).
 
-    - `OCF_ArtifactLegendary_EleidonWard` - [Eleidon's Ward](https://en.uesp.net/wiki/Lore:Eleidon%27s_Ward).
+    - `OCF_ArtifactLegendary_EleidonWard` – [Eleidon's Ward](https://en.uesp.net/wiki/Lore:Eleidon%27s_Ward).
 
-    - `OCF_ArtifactLegendary_FistsRandagulf` - The [Fists of Randagulf](https://en.uesp.net/wiki/Lore:Fists_of_Randagulf).
+    - `OCF_ArtifactLegendary_FistsRandagulf` – The [Fists of Randagulf](https://en.uesp.net/wiki/Lore:Fists_of_Randagulf).
 
-    - `OCF_ArtifactLegendary_GaulderAmulet` - The [Gaulder Amulet](https://en.uesp.net/wiki/Lore:Gauldur_Amulet).
+    - `OCF_ArtifactLegendary_GaulderAmulet` – The [Gaulder Amulet](https://en.uesp.net/wiki/Lore:Gauldur_Amulet).
 
-    - `OCF_ArtifactLegendary_HelmOreynBearclaw` - The [Helm of Oreyn Bearclaw](https://en.uesp.net/wiki/Lore:Helm_of_Oreyn_Bearclaw).
+    - `OCF_ArtifactLegendary_HelmOreynBearclaw` – The [Helm of Oreyn Bearclaw](https://en.uesp.net/wiki/Lore:Helm_of_Oreyn_Bearclaw).
 
     - `OCF_ArtifactLegendary_HelmTiberSeptim`
 
-    - `OCF_ArtifactLegendary_JaggedCrown` - The [Jagged Crown](https://en.uesp.net/wiki/Lore:Jagged_Crown).
+    - `OCF_ArtifactLegendary_JaggedCrown` – The [Jagged Crown](https://en.uesp.net/wiki/Lore:Jagged_Crown).
 
-    - `OCF_ArtifactLegendary_NecromancerAmulet` - The [Necromancer's Amulet](https://en.uesp.net/wiki/Lore:Necromancer%27s_Amulet).
+    - `OCF_ArtifactLegendary_NecromancerAmulet` – The [Necromancer's Amulet](https://en.uesp.net/wiki/Lore:Necromancer%27s_Amulet).
 
-    - `OCF_ArtifactLegendary_RingMasser` - The [Ring of Masser](https://en.uesp.net/wiki/Skyrim:Ring_of_Masser).
+    - `OCF_ArtifactLegendary_RingMasser` – The [Ring of Masser](https://en.uesp.net/wiki/Skyrim:Ring_of_Masser).
 
-    - `OCF_ArtifactLegendary_RingMentor` - The [Mentor's Ring](https://en.uesp.net/wiki/Lore:Mentor%27s_Ring).
+    - `OCF_ArtifactLegendary_RingMentor` – The [Mentor's Ring](https://en.uesp.net/wiki/Lore:Mentor%27s_Ring).
 
-    - `OCF_ArtifactLegendary_RingVampiric` - The [Vampiric Ring](https://en.uesp.net/wiki/Lore:Vampiric_Ring).
+    - `OCF_ArtifactLegendary_RingVampiric` – The [Vampiric Ring](https://en.uesp.net/wiki/Lore:Vampiric_Ring).
 
-    - `OCF_ArtifactLegendary_RingVipereye` - The [Ring of the Vipereye](https://en.uesp.net/wiki/Oblivion:Ring_of_the_Vipereye).
+    - `OCF_ArtifactLegendary_RingVipereye` – The [Ring of the Vipereye](https://en.uesp.net/wiki/Oblivion:Ring_of_the_Vipereye).
 
     - `OCF_ArtifactLegendary_RingZurinArctus`
 
-    - `OCF_ArtifactLegendary_Ysgramor` - Equipment of [Ysgramor](https://en.uesp.net/wiki/Lore:Ysgramor).
+    - `OCF_ArtifactLegendary_Ysgramor` – Equipment of [Ysgramor](https://en.uesp.net/wiki/Lore:Ysgramor).
 
-      - `OCF_ArtifactLegendary_YsgramorShield` - The [Shield of Ysgramor](https://en.uesp.net/wiki/Lore:Shield_of_Ysgramor).
+      - `OCF_ArtifactLegendary_YsgramorShield` – The [Shield of Ysgramor](https://en.uesp.net/wiki/Lore:Shield_of_Ysgramor).
 
-- `OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).
+- `OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).
 
-  - `OCF_RelicAyleid` - A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
+  - `OCF_RelicAyleid` – A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
 
-  - `OCF_RelicDaedric` - A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_RelicDaedric` – A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-  - `OCF_RelicDunmer` - A relic with [Dunmer](https://en.uesp.net/wiki/Lore:Dunmer) (or [Chimer](https://en.uesp.net/wiki/Lore:Chimer)) origins and/or associations.
+  - `OCF_RelicDunmer` – A relic with [Dunmer](https://en.uesp.net/wiki/Lore:Dunmer) (or [Chimer](https://en.uesp.net/wiki/Lore:Chimer)) origins and/or associations.
 
-  - `OCF_RelicDwarven` - A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_RelicDwarven` – A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
-  - `OCF_RelicFalmer` - A relic with [Falmer](https://en.uesp.net/wiki/Lore:Snow_Elf) (Snow Elf) origins and/or associations.
+  - `OCF_RelicFalmer` – A relic with [Falmer](https://en.uesp.net/wiki/Lore:Snow_Elf) (Snow Elf) origins and/or associations.
 
-  - `OCF_RelicImperial` - A relic with [Imperial](https://en.uesp.net/wiki/Lore:Imperial) origins and/or associations.
+  - `OCF_RelicImperial` – A relic with [Imperial](https://en.uesp.net/wiki/Lore:Imperial) origins and/or associations.
 
-  - `OCF_RelicNordic` - A relic with [Nord](https://en.uesp.net/wiki/Lore:Nord) origins and/or associations.
+  - `OCF_RelicNordic` – A relic with [Nord](https://en.uesp.net/wiki/Lore:Nord) origins and/or associations.
 
-- `OCF_Replica` - An imitation or replica of an artifact, relic, or other item.
+- `OCF_Replica` – An imitation or replica of an artifact, relic, or other item.
 
-  - `OCF_ReplicaAedric` - An imitation or replica of an artifact or relic with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
+  - `OCF_ReplicaAedric` – An imitation or replica of an artifact or relic with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
 
-    - `OCF_ReplicaAedric_AmuletKings` - An imitation or replica of the [Amulet of Kings](https://en.uesp.net/wiki/Lore:Amulet_of_Kings).
+    - `OCF_ReplicaAedric_AmuletKings` – An imitation or replica of the [Amulet of Kings](https://en.uesp.net/wiki/Lore:Amulet_of_Kings).
 
-    - `OCF_ReplicaAedric_AurielShield` - An imitation or replica of [Auriel's Shield](https://en.uesp.net/wiki/Lore:Auriel%27s_Shield).
+    - `OCF_ReplicaAedric_AurielShield` – An imitation or replica of [Auriel's Shield](https://en.uesp.net/wiki/Lore:Auriel%27s_Shield).
 
-    - `OCF_ReplicaAedric_Crusader` - An imitation or replica of the [Crusader's Relics](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+    - `OCF_ReplicaAedric_Crusader` – An imitation or replica of the [Crusader's Relics](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ReplicaAedric_CrusaderHelm` - An imitation or replica of the [Helm of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ReplicaAedric_CrusaderHelm` – An imitation or replica of the [Helm of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ReplicaAedric_CrusaderCuirass` - An imitation or replica of the [Cuirass of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ReplicaAedric_CrusaderCuirass` – An imitation or replica of the [Cuirass of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ReplicaAedric_CrusaderGauntlets` - An imitation or replica of the [Gauntlets of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ReplicaAedric_CrusaderGauntlets` – An imitation or replica of the [Gauntlets of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ReplicaAedric_CrusaderBoots` - An imitation or replica of the [Boots of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ReplicaAedric_CrusaderBoots` – An imitation or replica of the [Boots of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-      - `OCF_ReplicaAedric_CrusaderShield` - An imitation or replica of the [Shield of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
+      - `OCF_ReplicaAedric_CrusaderShield` – An imitation or replica of the [Shield of the Crusader](https://en.uesp.net/wiki/Lore:Crusader%27s_Relics).
 
-    - `OCF_ReplicaAedric_LordMail` - An imitation or replica of the [Lord's Mail](https://en.uesp.net/wiki/Lore:Lord%27s_Mail).
+    - `OCF_ReplicaAedric_LordMail` – An imitation or replica of the [Lord's Mail](https://en.uesp.net/wiki/Lore:Lord%27s_Mail).
 
     - `OCF_ReplicaAedric_Morihaus`
 
       - `OCF_ReplicaAedric_MorihausCuirass`
 
-    - `OCF_ReplicaAedric_RingPhynaster` - An imitation or replica of the [Ring of Phynaster](https://en.uesp.net/wiki/Lore:Ring_of_Phynaster).
+    - `OCF_ReplicaAedric_RingPhynaster` – An imitation or replica of the [Ring of Phynaster](https://en.uesp.net/wiki/Lore:Ring_of_Phynaster).
 
-    - `OCF_ReplicaAedric_RingWarlock` - An imitation or replica of the [Warlock's Ring](https://en.uesp.net/wiki/Lore:Warlock%27s_Ring).
+    - `OCF_ReplicaAedric_RingWarlock` – An imitation or replica of the [Warlock's Ring](https://en.uesp.net/wiki/Lore:Warlock%27s_Ring).
 
-    - `OCF_ReplicaAedric_RingWind` - An imitation or replica of the [Ring of the Wind](https://en.uesp.net/wiki/Lore:Ring_of_the_Wind).
+    - `OCF_ReplicaAedric_RingWind` – An imitation or replica of the [Ring of the Wind](https://en.uesp.net/wiki/Lore:Ring_of_the_Wind).
 
-  - `OCF_ReplicaDaedric` - An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ReplicaDaedric` – An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-    - `OCF_ReplicaDaedric_EbonyMail` - An imitation or replica of the [Ebony Mail](https://en.uesp.net/wiki/Lore:Ebony_Mail).
+    - `OCF_ReplicaDaedric_EbonyMail` – An imitation or replica of the [Ebony Mail](https://en.uesp.net/wiki/Lore:Ebony_Mail).
 
-    - `OCF_ReplicDaedric_GrayCowlNocturnal` - An imitation or replica of the [Gray Cowl of Nocturnal](https://en.uesp.net/wiki/Lore:Gray_Cowl_of_Nocturnal).
+    - `OCF_ReplicDaedric_GrayCowlNocturnal` – An imitation or replica of the [Gray Cowl of Nocturnal](https://en.uesp.net/wiki/Lore:Gray_Cowl_of_Nocturnal).
 
-    - `OCF_ReplicaDaedric_MasqueClavicusVile` - An imitation or replica of the [Mask of Clavicus Vile](https://en.uesp.net/wiki/Lore:Masque_of_Clavicus_Vile).
+    - `OCF_ReplicaDaedric_MasqueClavicusVile` – An imitation or replica of the [Mask of Clavicus Vile](https://en.uesp.net/wiki/Lore:Masque_of_Clavicus_Vile).
 
     - `OCF_ReplicaDaedric_Nightingale`
 
@@ -444,11 +444,11 @@
 
       - `OCF_ReplicaDaedric_NightingaleBoots`
 
-    - `OCF_ReplicaDaedric_RingHircine` - An imitation or replica of the [Ring of Hircine](https://en.uesp.net/wiki/Lore:Ring_of_Hircine).
+    - `OCF_ReplicaDaedric_RingHircine` – An imitation or replica of the [Ring of Hircine](https://en.uesp.net/wiki/Lore:Ring_of_Hircine).
 
-    - `OCF_ReplicaDaedric_RingKhajiit` - An imitation or replica of the [Ring of Khajiiti](https://en.uesp.net/wiki/Lore:Ring_of_Khajiiti).
+    - `OCF_ReplicaDaedric_RingKhajiit` – An imitation or replica of the [Ring of Khajiiti](https://en.uesp.net/wiki/Lore:Ring_of_Khajiiti).
 
-    - `OCF_ReplicaDaedric_RingNamira` - An imitation or replica of the [Ring of Namira](https://en.uesp.net/wiki/Lore:Ring_of_Namira).
+    - `OCF_ReplicaDaedric_RingNamira` – An imitation or replica of the [Ring of Namira](https://en.uesp.net/wiki/Lore:Ring_of_Namira).
 
     - `OCF_ReplicaDaedric_SanctuaryAmulet`
 
@@ -456,7 +456,7 @@
 
     - `OCF_ReplicaDaedric_Spellbreaker`
 
-  - `OCF_ReplicaDwarven` - An imitation or replica of an artifact or relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_ReplicaDwarven` – An imitation or replica of an artifact or relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
     - `OCF_ReplicaDwarven_AetherialCrown`
 
@@ -466,7 +466,7 @@
 
     - `OCF_ReplicaDwarven_Wraithguard`
 
-  - `OCF_ReplicaLegendary` - An imitation or replica of an artifact with mortal or other origins and/or associations.
+  - `OCF_ReplicaLegendary` – An imitation or replica of an artifact with mortal or other origins and/or associations.
 
     - `OCF_ReplicaLegendary_AdamantiumHelmTohan`
 
@@ -510,7 +510,7 @@
 
 ### Bandages
 
-- `WAF_ClothingMedicalHealing`
+- `WAF_ClothingMedicalHealing` \[`0xAF0123~Update.esm`\]
 
   - `OCF_HeadTypeBandage`
 
@@ -552,7 +552,7 @@
 
 ### Child Clothes
 
-- `BYOHAdoptionClothesKeyword`
+- `BYOHAdoptionClothesKeyword` \[`0xD823~HearthFires.esm`\]
 
 ### Contains Gems
 
@@ -576,7 +576,7 @@
 
 ### Don't Undress
 
-- `WearWhenStripped`
+- `WearWhenStripped` \[`0xAF0509~Update.esm`\]
 
 ### Inventory Color
 
@@ -608,7 +608,7 @@
 
 - `OCF_MaterialEthereal`
 
-  - `MAG_WeapTypeBound`
+  - `MAG_WeapTypeBound` \[`0xADA117~Update.esm`\]
 
 ### Modesty
 
@@ -642,7 +642,7 @@
 
   - `OCF_ArmorTypeHead_Main`
 
-    - `ArmorHelmet`
+    - `ArmorHelmet` \[`0x6C0EE~Skyrim.esm`\]
 
       - `OCF_ArmorHelmet_Heavy`
 
@@ -650,17 +650,17 @@
 
       - `OCF_ArmorHelmet_Light`
 
-    - `ClothingHead`
+    - `ClothingHead` \[`0x10CD11~Skyrim.esm`\]
 
   - `OCF_ArmorTypeHead_Alt`
 
-    - `ClothingCirclet`
+    - `ClothingCirclet` \[`0x10CD08~Skyrim.esm`\]
 
 - `OCF_ArmorTypeBody`
 
   - `OCF_ArmorTypeBody_Main`
 
-    - `ArmorCuirass`
+    - `ArmorCuirass` \[`0x6C0EC~Skyrim.esm`\]
 
       - `OCF_ArmorCuirass_Heavy`
 
@@ -668,17 +668,17 @@
 
       - `OCF_ArmorCuirass_Light`
 
-    - `ClothingBody`
+    - `ClothingBody` \[`0xA8657~Skyrim.esm`\]
 
   - `OCF_ArmorTypeBody_Alt`
 
-    - `ClothingNecklace`
+    - `ClothingNecklace` \[`0x10CD0A~Skyrim.esm`\]
 
 - `OCF_ArmorTypeHands`
 
   - `OCF_ArmorTypeHands_Main`
 
-    - `ArmorGauntlets`
+    - `ArmorGauntlets` \[`0x6C0EF~Skyrim.esm`\]
 
       - `OCF_ArmorGauntlets_Heavy`
 
@@ -686,17 +686,17 @@
 
       - `OCF_ArmorGauntlets_Light`
 
-    - `ClothingHands`
+    - `ClothingHands` \[`0x10CD13~Skyrim.esm`\]
 
   - `OCF_ArmorTypeHands_Alt`
 
-    - `ClothingRing`
+    - `ClothingRing` \[`0x10CD09~Skyrim.esm`\]
 
 - `OCF_ArmorTypeFeet`
 
   - `OCF_ArmorTypeFeet_Main`
 
-    - `ArmorBoots`
+    - `ArmorBoots` \[`0x6C0ED~Skyrim.esm`\]
 
       - `OCF_ArmorBoots_Heavy`
 
@@ -704,13 +704,13 @@
 
       - `OCF_ArmorBoots_Light`
 
-    - `ClothingFeet`
+    - `ClothingFeet` \[`0x10CD12~Skyrim.esm`\]
 
   - `OCF_ArmorTypeFeet_Alt`
 
 - `OCF_ArmorTypeOther`
 
-  - `ArmorShield`
+  - `ArmorShield` \[`0x965B2~Skyrim.esm`\]
 
     - `OCF_ArmorShield_Heavy`
 
@@ -718,15 +718,15 @@
 
     - `OCF_ArmorShield_Light`
 
-  - `BYOHAdoptionToyKeyword`
+  - `BYOHAdoptionToyKeyword` \[`0xD824~HearthFires.esm`\]
 
-  - `ClothingStrapOn`
+  - `ClothingStrapOn` \[`0xAF0502~Update.esm`\]
 
   - `OCF_AccessoryEffect`
 
-  - `WAF_ClothingAccessories`
+  - `WAF_ClothingAccessories` \[`0xAF0136~Update.esm`\]
 
-  - `WAF_ClothingPouch`
+  - `WAF_ClothingPouch` \[`0xAF0129~Update.esm`\]
 
 - `OCF_MiscHorseGear`
 
@@ -740,11 +740,11 @@
 
 - `OCF_ArmorTypeHead`
 
-  - `ClothingCrown`
+  - `ClothingCrown` \[`0x10AB46~Update.esm`\]
 
-  - `ClothingEarCuffs`
+  - `ClothingEarCuffs` \[`0xEC4C8~Update.esm`\]
 
-  - `ClothingEarrings`
+  - `ClothingEarrings` \[`0xDE3FD2~Update.esm`\]
 
   - `OCF_HeadTypeBandage`
 
@@ -788,9 +788,9 @@
 
 - `OCF_ArmorTypeBody`
 
-  - `ClothingChoker`
+  - `ClothingChoker` \[`0xDD103~Update.esm`\]
 
-  - `ClothingHighNecklace`
+  - `ClothingHighNecklace` \[`0xFB81E~Update.esm`\]
 
   - `OCF_BodyTypeCollar`
 
@@ -826,9 +826,9 @@
 
   - `OCF_BodyTypeTorc`
 
-    - `ArmorTorc`
+    - `ArmorTorc` \[`0xDE33A9~Update.esm`\]
 
-    - `JewelryTorc`
+    - `JewelryTorc` \[`0xDE3399~Update.esm`\]
 
   - `OCF_BodyTypeTorso`
 
@@ -836,9 +836,9 @@
 
     - `OCF_BodyTypeUnderwearF`
 
-      - `ClothingBra`
+      - `ClothingBra` \[`0xAF0500~Update.esm`\]
 
-      - `ClothingPanties`
+      - `ClothingPanties` \[`0xAF0501~Update.esm`\]
 
       - `OCF_BodyTypeUnderwearF_Full`
 
@@ -854,11 +854,11 @@
 
     - `OCF_BodyTypeWingsReal`
 
-  - `WAF_ClothingCloak`
+  - `WAF_ClothingCloak` \[`0xAF0128~Update.esm`\]
 
 - `OCF_ArmorTypeHands`
 
-  - `ClothingBracelet`
+  - `ClothingBracelet` \[`0xE814F1~Update.esm`\]
 
   - `OCF_HandTypeArmlet`
 
@@ -866,7 +866,7 @@
 
   - `OCF_HandTypeNails`
 
-  - `WAF_FingerlessGauntletsBracers`
+  - `WAF_FingerlessGauntletsBracers` \[`0xAF0122~Update.esm`\]
 
     - `OCF_HandTypeBandage`
 
@@ -874,7 +874,7 @@
 
     - `OCF_HandTypeCuffs`
 
-  - `WAF_SpikedGauntletGloves`
+  - `WAF_SpikedGauntletGloves` \[`0xAF0226~Update.esm`\]
 
 - `OCF_ArmorTypeFeet`
 
@@ -902,7 +902,7 @@
 
 - `OCF_ArmorTypeOther`
 
-  - `ArmorShield`
+  - `ArmorShield` \[`0x965B2~Skyrim.esm`\]
 
     - `OCF_ShieldTypeBuckler`
 
@@ -916,13 +916,13 @@
 
     - `OCF_ToolWalkingStick`
 
-  - `BYOHAdoptionToyKeyword`
+  - `BYOHAdoptionToyKeyword` \[`0xD824~HearthFires.esm`\]
 
-  - `ClothingStrapOn`
+  - `ClothingStrapOn` \[`0xAF0502~Update.esm`\]
 
   - `OCF_AccessoryEffect`
 
-  - `WAF_ClothingAccessories`
+  - `WAF_ClothingAccessories` \[`0xAF0136~Update.esm`\]
 
     - `OCF_AccessoryBanner`
 
@@ -966,7 +966,7 @@
 
     - `OCF_VesselWaterskin`
 
-  - `WAF_ClothingPouch`
+  - `WAF_ClothingPouch` \[`0xAF0129~Update.esm`\]
 
     - `OCF_BagTypeBackpack`
 
@@ -984,11 +984,11 @@
 
 ### Uniform
 
-- `CWMission03ImperialGarb`
+- `CWMission03ImperialGarb` \[`0x107604~Skyrim.esm`\]
 
-- `CWMission03StormcloakGarb`
+- `CWMission03StormcloakGarb` \[`0x107603~Skyrim.esm`\]
 
-- `MQ201ThalmorDisguise`
+- `MQ201ThalmorDisguise` \[`0x10F5E2~Skyrim.esm`\]
 
 ---
 
@@ -996,41 +996,41 @@
 
 ### Artifacts
 
-- `OCF_Artifact` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
+- `OCF_Artifact` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
 
-  - `OCF_ArtifactAedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
+  - `OCF_ArtifactAedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
 
-    - `OCF_ArtifactAedric_ElderScroll` - An [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
+    - `OCF_ArtifactAedric_ElderScroll` – An [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
 
-  - `OCF_ArtifactDaedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ArtifactDaedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-    - `OCF_ArtifactDaedric_BlackBook` - A [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
+    - `OCF_ArtifactDaedric_BlackBook` – A [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
 
-    - `OCF_ArtifactDaedric_OghmaInfinium` - The [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
+    - `OCF_ArtifactDaedric_OghmaInfinium` – The [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
 
-- `OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).
+- `OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).
 
-  - `OCF_RelicDaedric` - A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_RelicDaedric` – A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-    - `OCF_RelicDaedric_EldritchPage` - An eldritch note or page, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
+    - `OCF_RelicDaedric_EldritchPage` – An eldritch note or page, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
 
-    - `OCF_RelicDaedric_EldritchTome` - An eldritch book or tome, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
+    - `OCF_RelicDaedric_EldritchTome` – An eldritch book or tome, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
 
-- `OCF_Replica` - An imitation or replica of an artifact, relic, or other item.
+- `OCF_Replica` – An imitation or replica of an artifact, relic, or other item.
 
-  - `OCF_ReplicaAedric` - An imitation or replica of an artifact or relic with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
+  - `OCF_ReplicaAedric` – An imitation or replica of an artifact or relic with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
 
-    - `OCF_ReplicaAedric_ElderScroll` - An imitation or replica of an [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
+    - `OCF_ReplicaAedric_ElderScroll` – An imitation or replica of an [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
 
-  - `OCF_ReplicaDaedric` - An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ReplicaDaedric` – An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-    - `OCF_ReplicaDaedric_BlackBook` - An imitation or replica of a [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
+    - `OCF_ReplicaDaedric_BlackBook` – An imitation or replica of a [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
 
-    - `OCF_ReplicaDaedric_OghmaInfinium` - An imitation or replica of the [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
+    - `OCF_ReplicaDaedric_OghmaInfinium` – An imitation or replica of the [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
 
 ### Inventory Sorting
 
-- `CraftingSmithingForge`
+- `CraftingSmithingForge` \[`0x88105~Skyrim.esm`\]
 
 ### Model
 
@@ -1044,99 +1044,99 @@
 
 ### Type
 
-- `OCF_ArtifactAedric_ElderScroll` - An [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
+- `OCF_ArtifactAedric_ElderScroll` – An [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
 
-- `OCF_ArtifactDaedric_BlackBook` - A [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
+- `OCF_ArtifactDaedric_BlackBook` – A [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
 
-- `OCF_ArtifactDaedric_OghmaInfinium` - The [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
+- `OCF_ArtifactDaedric_OghmaInfinium` – The [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
 
-- `OCF_BookTextDocument` - An official document, such as a deed, bill of sale, certificate, or will.
+- `OCF_BookTextDocument` – An official document, such as a deed, bill of sale, certificate, or will.
 
-- `OCF_BookTextJournal` - A journal or diary.
+- `OCF_BookTextJournal` – A journal or diary.
 
-- `OCF_BookTextManual` - A manual, guide, or config book.
+- `OCF_BookTextManual` – A manual, guide, or config book.
 
-- `OCF_BookTextMap` - A map.
+- `OCF_BookTextMap` – A map.
 
-- `OCF_BookTextMissive` - A bounty, missive, contract, or request.
+- `OCF_BookTextMissive` – A bounty, missive, contract, or request.
 
-- `OCF_BookTextRansom` - A ransom note.
+- `OCF_BookTextRansom` – A ransom note.
 
-- `OCF_BookTextRecipe_Alchemy` - An alchemy recipe.
+- `OCF_BookTextRecipe_Alchemy` – An alchemy recipe.
 
-- `OCF_BookTextRecipe_Cooking` - A cooking recipe.
+- `OCF_BookTextRecipe_Cooking` – A cooking recipe.
 
-- `OCF_BookTextRecipe_Crafting` - A smithing or other crafting recipe.
+- `OCF_BookTextRecipe_Crafting` – A smithing or other crafting recipe.
 
-- `OCF_BookTextRecipe_Daedric` - An [Atronach Forge](https://en.uesp.net/wiki/Skyrim:Atronach_Forge) or other Daedric crafting recipe.
+- `OCF_BookTextRecipe_Daedric` – An [Atronach Forge](https://en.uesp.net/wiki/Skyrim:Atronach_Forge) or other Daedric crafting recipe.
 
-- `OCF_BookTextRecipe_Spider` - An [Imbuing Chamber](https://en.uesp.net/wiki/Skyrim:White_Ridge_Barrow#Imbuing_Chamber) [spider scroll](https://en.uesp.net/wiki/Skyrim:Spider_Scrolls) recipe.
+- `OCF_BookTextRecipe_Spider` – An [Imbuing Chamber](https://en.uesp.net/wiki/Skyrim:White_Ridge_Barrow#Imbuing_Chamber) [spider scroll](https://en.uesp.net/wiki/Skyrim:Spider_Scrolls) recipe.
 
-- `OCF_BookTextScroll` - A simple, readable scroll.
+- `OCF_BookTextScroll` – A simple, readable scroll.
 
-- `OCF_BookTextSkill` - A book that advances a skill.
+- `OCF_BookTextSkill` – A book that advances a skill.
 
-- `OCF_BookTextSong` - A book of music for bards.
+- `OCF_BookTextSong` – A book of music for bards.
 
-- `OCF_Placeholder_Craft` - An item that's a placeholder for the action of crafting.
+- `OCF_Placeholder_Craft` – An item that's a placeholder for the action of crafting.
 
-- `OCF_Placeholder_FireFuel` - An item that's a placeholder for the action of adding fuel to a fire.
+- `OCF_Placeholder_FireFuel` – An item that's a placeholder for the action of adding fuel to a fire.
 
-  - `OCF_Placeholder_FireFuel_Beehive` - An item that's a placeholder for the action of adding beehive husks to a fire.
+  - `OCF_Placeholder_FireFuel_Beehive` – An item that's a placeholder for the action of adding beehive husks to a fire.
 
-  - `OCF_Placeholder_FireFuel_Cloth` - An item that's a placeholder for the action of adding cloth to a fire.
+  - `OCF_Placeholder_FireFuel_Cloth` – An item that's a placeholder for the action of adding cloth to a fire.
 
-  - `OCF_Placeholder_FireFuel_DwarvenOil` - An item that's a placeholder for the action of adding dwarven oil to a fire.
+  - `OCF_Placeholder_FireFuel_DwarvenOil` – An item that's a placeholder for the action of adding dwarven oil to a fire.
 
-  - `OCF_Placeholder_FireFuel_Fat` - An item that's a placeholder for the action of adding animal fat to a fire.
+  - `OCF_Placeholder_FireFuel_Fat` – An item that's a placeholder for the action of adding animal fat to a fire.
 
-  - `OCF_Placeholder_FireFuel_FireSalts` - An item that's a placeholder for the action of adding fire salts to a fire.
+  - `OCF_Placeholder_FireFuel_FireSalts` – An item that's a placeholder for the action of adding fire salts to a fire.
 
-  - `OCF_Placeholder_FireFuel_LanternOil` - An item that's a placeholder for the action of adding lantern oil to a fire.
+  - `OCF_Placeholder_FireFuel_LanternOil` – An item that's a placeholder for the action of adding lantern oil to a fire.
 
-  - `OCF_Placeholder_FireFuel_Mushroom` - An item that's a placeholder for the action of adding mushrooms to a fire.
+  - `OCF_Placeholder_FireFuel_Mushroom` – An item that's a placeholder for the action of adding mushrooms to a fire.
 
-  - `OCF_Placeholder_FireFuel_Paper` - An item that's a placeholder for the action of adding paper to a fire.
+  - `OCF_Placeholder_FireFuel_Paper` – An item that's a placeholder for the action of adding paper to a fire.
 
-  - `OCF_Placeholder_FireFuel_Plant` - An item that's a placeholder for the action of adding plants to a fire.
+  - `OCF_Placeholder_FireFuel_Plant` – An item that's a placeholder for the action of adding plants to a fire.
 
-  - `OCF_Placeholder_FireFuel_Root` - An item that's a placeholder for the action of adding roots to a fire.
+  - `OCF_Placeholder_FireFuel_Root` – An item that's a placeholder for the action of adding roots to a fire.
 
-  - `OCF_Placeholder_FireFuel_Straw` - An item that's a placeholder for the action of adding straw to a fire.
+  - `OCF_Placeholder_FireFuel_Straw` – An item that's a placeholder for the action of adding straw to a fire.
 
-  - `OCF_Placeholder_FireFuel_Wood` - An item that's a placeholder for the action of adding wood to a fire.
+  - `OCF_Placeholder_FireFuel_Wood` – An item that's a placeholder for the action of adding wood to a fire.
 
-- `OCF_Placeholder_FireLight` - An item that's a placeholder for the action of lighting a fire.
+- `OCF_Placeholder_FireLight` – An item that's a placeholder for the action of lighting a fire.
 
-  - `OCF_Placeholder_FireLight_Magic` - An item that's a placeholder for the action of lighting a fire with magic.
+  - `OCF_Placeholder_FireLight_Magic` – An item that's a placeholder for the action of lighting a fire with magic.
 
-  - `OCF_Placeholder_FireLight_Stone` - An item that's a placeholder for the action of lighting a fire with rocks.
+  - `OCF_Placeholder_FireLight_Stone` – An item that's a placeholder for the action of lighting a fire with rocks.
 
-- `OCF_RelicDaedric_EldritchPage` - An eldritch note or page, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
+- `OCF_RelicDaedric_EldritchPage` – An eldritch note or page, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
 
-- `OCF_RelicDaedric_EldritchTome` - An eldritch book or tome, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
+- `OCF_RelicDaedric_EldritchTome` – An eldritch book or tome, such as those in [Wintersun](https://www.nexusmods.com/skyrimspecialedition/mods/22506).
 
-- `OCF_ReplicaAedric_ElderScroll` - An imitation or replica of an [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
+- `OCF_ReplicaAedric_ElderScroll` – An imitation or replica of an [Elder Scroll](https://en.uesp.net/wiki/Lore:Elder_Scrolls).
 
-- `OCF_ReplicaDaedric_BlackBook` - An imitation or replica of a [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
+- `OCF_ReplicaDaedric_BlackBook` – An imitation or replica of a [Black Book](https://en.uesp.net/wiki/Lore:Black_Books).
 
-- `OCF_ReplicaDaedric_OghmaInfinium` - An imitation or replica of the [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
+- `OCF_ReplicaDaedric_OghmaInfinium` – An imitation or replica of the [Oghma Infinium](https://en.uesp.net/wiki/Lore:Oghma_Infinium).
 
-- `VendorItemSpellTome` - A book/tome/item that teaches/adds a [spell](https://en.uesp.net/wiki/Skyrim:Spells), [lesser power](https://en.uesp.net/wiki/Skyrim:Powers#Lesser_Powers), [greater power](https://en.uesp.net/wiki/Skyrim:Powers#Greater_Powers), or [ability](https://en.uesp.net/wiki/Skyrim:Powers#Abilities).
+- `VendorItemSpellTome` \[`0x937A5~Skyrim.esm`\] – A book/tome/item that teaches/adds a [spell](https://en.uesp.net/wiki/Skyrim:Spells), [lesser power](https://en.uesp.net/wiki/Skyrim:Powers#Lesser_Powers), [greater power](https://en.uesp.net/wiki/Skyrim:Powers#Greater_Powers), or [ability](https://en.uesp.net/wiki/Skyrim:Powers#Abilities).
 
-  - `OCF_BookSpellTome_Alteration` - A tome that teaches/adds an [Alteration spell](https://en.uesp.net/wiki/Skyrim:Spells#Alteration_Spells).
+  - `OCF_BookSpellTome_Alteration` – A tome that teaches/adds an [Alteration spell](https://en.uesp.net/wiki/Skyrim:Spells#Alteration_Spells).
 
-  - `OCF_BookSpellTome_Conjuration` - A tome that teaches/adds a [Conjuration spell](https://en.uesp.net/wiki/Skyrim:Spells#Conjuration_Spells).
+  - `OCF_BookSpellTome_Conjuration` – A tome that teaches/adds a [Conjuration spell](https://en.uesp.net/wiki/Skyrim:Spells#Conjuration_Spells).
 
-  - `OCF_BookSpellTome_Destruction` - A tome that teaches/adds a [Destruction spell](https://en.uesp.net/wiki/Skyrim:Spells#Destruction_Spells).
+  - `OCF_BookSpellTome_Destruction` – A tome that teaches/adds a [Destruction spell](https://en.uesp.net/wiki/Skyrim:Spells#Destruction_Spells).
 
-  - `OCF_BookSpellTome_Illusion` - A tome that teaches/adds an [Illusion spell](https://en.uesp.net/wiki/Skyrim:Spells#Illusion_Spells).
+  - `OCF_BookSpellTome_Illusion` – A tome that teaches/adds an [Illusion spell](https://en.uesp.net/wiki/Skyrim:Spells#Illusion_Spells).
 
-  - `OCF_BookSpellTome_Restoration` - A tome that teaches/adds a [Restoration spell](https://en.uesp.net/wiki/Skyrim:Spells#Restoration_Spells).
+  - `OCF_BookSpellTome_Restoration` – A tome that teaches/adds a [Restoration spell](https://en.uesp.net/wiki/Skyrim:Spells#Restoration_Spells).
 
-  - `OCF_BookSpellTome_Other` - A tome that teaches/adds a [lesser power](https://en.uesp.net/wiki/Skyrim:Powers#Lesser_Powers), [greater power](https://en.uesp.net/wiki/Skyrim:Powers#Greater_Powers), or [ability](https://en.uesp.net/wiki/Skyrim:Powers#Abilities).
+  - `OCF_BookSpellTome_Other` – A tome that teaches/adds a [lesser power](https://en.uesp.net/wiki/Skyrim:Powers#Lesser_Powers), [greater power](https://en.uesp.net/wiki/Skyrim:Powers#Greater_Powers), or [ability](https://en.uesp.net/wiki/Skyrim:Powers#Abilities).
 
-  - `OCF_BookSpellTome_Shehai` - A tome that teaches/adds a [Shehai](https://en.uesp.net/wiki/Lore:Shehai) power or spell.
+  - `OCF_BookSpellTome_Shehai` – A tome that teaches/adds a [Shehai](https://en.uesp.net/wiki/Lore:Shehai) power or spell.
 
 ---
 
@@ -1250,9 +1250,9 @@
 
 ### Artifacts
 
-- `OCF_Artifact` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
+- `OCF_Artifact` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
 
-  - `OCF_ArtifactDaedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ArtifactDaedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_ArtifactDaedric_Bittercup`
 
@@ -1260,13 +1260,13 @@
 
     - `OCF_ArtifactLegendary_WhitePhial`
 
-- `OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).
+- `OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).
 
-  - `OCF_RelicAyleid` - A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
+  - `OCF_RelicAyleid` – A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
 
     - `OCF_RelicAyleid_Crystal`
 
-  - `OCF_RelicDwarven` - A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_RelicDwarven` – A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
     - `OCF_RelicDwarven_Fairy`
 
@@ -1284,7 +1284,7 @@
 
   - `OCF_AlchBlood_Werebeast`
 
-  - `_SHBloodDrink`
+  - `_SHBloodDrink` \[`0xF3DD80~Update.esm`\]
 
 ### Food Condition
 
@@ -1292,15 +1292,15 @@
 
 - `VendorItemFoodPrepared`
 
-  - `VendorItemFoodCooked`
+  - `VendorItemFoodCooked` \[`0xAF1001~Update.esm`\]
 
-    - `FrostfallWarmFoodDrinkKeyword`
+    - `FrostfallWarmFoodDrinkKeyword` \[`0xCC0E08~Update.esm`\]
 
-  - `VendorItemFoodPreserved`
+  - `VendorItemFoodPreserved` \[`0xAF1003~Update.esm`\]
 
-- `VendorItemFoodUncooked`
+- `VendorItemFoodUncooked` \[`0xAF1002~Update.esm`\]
 
-  - `VendorItemFoodRaw`
+  - `VendorItemFoodRaw` \[`0xA0E56~Skyrim.esm`\]
 
     - `OCF_AlchDrink_MilkRaw`
 
@@ -1330,7 +1330,7 @@
 
 ### Inventory Sorting
 
-- `CraftingSmithingForge`
+- `CraftingSmithingForge` \[`0x88105~Skyrim.esm`\]
 
 ### Model
 
@@ -1350,13 +1350,15 @@
 
   - ~~`OCF_VesselBottleWine`~~ **UNUSED**
 
-  - `_SH_MeadBottleKeyword`
+  - `_SH_MeadBottleKeyword` \[`0xF3DD70~Update.esm`\]
 
-  - `_SH_SujammaBottleKeyword`
+  - `_SH_SujammaBottleKeyword` \[`0xF3DD76~Update.esm`\]
 
-  - `_SH_WineBottleKeyword`
+  - `_SH_WineBottleKeyword` \[`0xF3DD71~Update.esm`\]
 
 - `OCF_VesselBowl`
+
+- ~~`OCF_VesselCloth`~~ **UNUSED**
 
 - `OCF_VesselCup`
 
@@ -1402,7 +1404,7 @@
 
 ### Throwable
 
-- `OCF_WeapThrowable`
+- `OCF_WeapThrowable` \[`0x86C~OCF.esp`\]
 
 ### Type
 
@@ -1410,49 +1412,51 @@
 
   - `OCF_AlchDrink`
 
-    - `OCF_AlchDrinkAlcohol`
+    - `OCF_AlchDrinkAlcohol` \[`0xAF101A~Update.esm`\]
 
-    - `OCF_AlchDrinkSoft`
+    - `OCF_AlchDrinkSoft` \[`0xAF101B~Update.esm`\]
 
       - `OCF_AlchDrink_Coffee`
 
       - `OCF_AlchDrink_Juice`
 
-      - `OCF_AlchDrink_Milk`
+      - `OCF_AlchDrink_Milk` \[`0xAF101D~Update.esm`\]
 
       - `OCF_AlchDrink_Tea`
 
-      - `OCF_AlchDrink_Water`
+      - `OCF_AlchDrink_Water` \[`0xAF101C~Update.esm`\]
 
-        - `_SHSaltWaterKeyword`
+        - `_SHSaltWaterKeyword` \[`0xF3DD3F~Update.esm`\]
 
   - `OCF_AlchFood`
 
-    - `OCF_AlchFood_Baked`
+    - `OCF_AlchFood_Baked` \[`0xAF1010~Update.esm`\]
 
-    - `OCF_AlchFood_Bread`
+    - `OCF_AlchFood_Bread` \[`0xAF100F~Update.esm`\]
 
-    - `OCF_AlchFood_Cheese`
+    - `OCF_AlchFood_Cheese` \[`0xAF100A~Update.esm`\]
 
-    - `OCF_AlchFood_Egg`
+      - ~~`OCF_AlchFood_CheeseBowl` \[`0xAF100B~Update.esm`\]~~ **UNUSED**
 
-    - `OCF_AlchFood_Fish`
+    - `OCF_AlchFood_Egg` \[`0xAF100C~Update.esm`\]
 
-      - `OCF_AlchFood_Seafood`
+    - `OCF_AlchFood_Fish` \[`0xAF1007~Update.esm`\]
 
-    - `OCF_AlchFood_Fruit`
+      - `OCF_AlchFood_Seafood` \[`0xAF1006~Update.esm`\]
+
+    - `OCF_AlchFood_Fruit` \[`0xAF1008~Update.esm`\]
 
     - `OCF_AlchFood_Ingredient`
 
-      - `OCF_AlchFood_IngredientDry`
+      - `OCF_AlchFood_IngredientDry` \[`0xAF100E~Update.esm`\]
 
-      - `OCF_AlchFood_IngredientWet`
+      - `OCF_AlchFood_IngredientWet` \[`0xAF100D~Update.esm`\]
 
-    - `OCF_AlchFood_Meal`
+    - `OCF_AlchFood_Meal` \[`0xAF1013~Update.esm`\]
 
-    - `OCF_AlchFood_Meat`
+    - `OCF_AlchFood_Meat` \[`0xAF1004~Update.esm`\]
 
-      - `OCF_AlchFood_Seafood`
+      - `OCF_AlchFood_Seafood` \[`0xAF1006~Update.esm`\]
 
       - `OCF_IngrRemains_Bug`
 
@@ -1470,11 +1474,11 @@
 
     - `OCF_AlchFood_Sandwich`
 
-    - `OCF_AlchFood_Stew`
+    - `OCF_AlchFood_Stew` \[`0xAF1012~Update.esm`\]
 
-    - `OCF_AlchFood_Treat`
+    - `OCF_AlchFood_Treat` \[`0xAF1011~Update.esm`\]
 
-    - `OCF_AlchFood_Vegetable`
+    - `OCF_AlchFood_Vegetable` \[`0xAF1009~Update.esm`\]
 
       - `OCF_IngrPlant`
 
@@ -1494,7 +1498,7 @@
 
   - `OCF_AlchDrugSap`
 
-  - `OCF_AlchDrugSkooma`
+  - `OCF_AlchDrugSkooma` \[`0xD9FF06~Update.esm`\]
 
   - `OCF_AlchDrugTonic`
 
@@ -1520,6 +1524,8 @@
 
 - `OCF_MiscEmptyVessel_Jar`
 
+- `OCF_MiscWashcloth`
+
 - `OCF_Placeholder_Dummy`
 
 - `OCF_Placeholder_Learn`
@@ -1530,17 +1536,17 @@
 
 - `OCF_VesselWaterskin_000`
 
-- `VendorItemPoison`
+- `VendorItemPoison` \[`0x8CDED~Skyrim.esm`\]
 
-  - `CACO_MagicAlchWeaponOil`
+  - `CACO_MagicAlchWeaponOil` \[`0xCCA048~Update.esm`\]
 
   - `OCF_AlchPoison_Food`
 
-- `VendorItemPotion`
+- `VendorItemPotion` \[`0x8CDEC~Skyrim.esm`\]
 
   - `OCF_AlchPotion_Misc`
 
-- `WAF_WeapTypeGrenade`
+- `WAF_WeapTypeGrenade` \[`0xAF0237~Update.esm`\]
 
 ---
 
@@ -1548,7 +1554,7 @@
 
 ### Artifacts
 
-- ~~`OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).~~ **UNUSED**
+- ~~`OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).~~ **UNUSED**
 
   - ~~`OCF_RelicRedguard`~~ **UNUSED**
 
@@ -1618,7 +1624,7 @@
 
 - `OCF_IngrMisc`
 
-  - `OCF_AlchFood_Treat`
+  - `OCF_AlchFood_Treat` \[`0xAF1011~Update.esm`\]
 
   - `OCF_AlchSnow`
 
@@ -1766,45 +1772,45 @@
 
 ### Plane
 
-- `OCF_LctnAetherius` - [Aetherius](https://en.uesp.net/wiki/Lore:Aetherius).
+- `OCF_LctnAetherius` – [Aetherius](https://en.uesp.net/wiki/Lore:Aetherius).
 
-  - `OCF_LctnAetherius_Sovngarde` - [Sovngarde](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde)  (ruled by Shor).
+  - `OCF_LctnAetherius_Sovngarde` – [Sovngarde](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Sovngarde)  (ruled by Shor).
 
-- `OCF_LctnOblivion` - [Oblivion](https://en.uesp.net/wiki/Lore:Oblivion).
+- `OCF_LctnOblivion` – [Oblivion](https://en.uesp.net/wiki/Lore:Oblivion).
 
-  - `OCF_LctnOblivion_Apocrypha` - [Apocrypha](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha) (ruled by Hermaeus Mora). Also used for any adjacent realms or subrealms.
+  - `OCF_LctnOblivion_Apocrypha` – [Apocrypha](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Apocrypha) (ruled by Hermaeus Mora). Also used for any adjacent realms or subrealms.
 
-  - ~~`OCF_LctnOblivion_Ashpit` - [Ashpit](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit) (ruled by Malacath). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_Ashpit` – [Ashpit](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Ashpit) (ruled by Malacath). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_AttributionShare` - [Attribution's Share](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia) (ruled by Boethiah). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_AttributionShare` – [Attribution's Share](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Realm_of_Boethia) (ruled by Boethiah). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_Coldharbour` - [Coldharbour](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour) (ruled by Molag Bal). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_Coldharbour` – [Coldharbour](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Coldharbour) (ruled by Molag Bal). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_ColoredRooms` - [The Colored Rooms](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms) (ruled by Meridia). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_ColoredRooms` – [The Colored Rooms](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Colored_Rooms) (ruled by Meridia). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_Deadlands` - [The Deadlands](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands) (ruled by Mehrunes Dagon). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_Deadlands` – [The Deadlands](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Deadlands) (ruled by Mehrunes Dagon). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_Evergloam` - [The Evergloam](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam) (ruled by Nocturnal). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_Evergloam` – [The Evergloam](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Evergloam) (ruled by Nocturnal). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_FieldsRegret` - [The Fields of Regret](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret) (ruled by Clavicus Vile). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_FieldsRegret` – [The Fields of Regret](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Fields_of_Regret) (ruled by Clavicus Vile). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_HuntingGrounds` - [The Hunting Grounds](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds) (ruled by Hircine). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_HuntingGrounds` – [The Hunting Grounds](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Hunting_Grounds) (ruled by Hircine). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_Moonshadow` - [Moonshadow](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow) (ruled by Azura). Also used for any adjacent realms or subrealms.
+  - `OCF_LctnOblivion_Moonshadow` – [Moonshadow](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Moonshadow) (ruled by Azura). Also used for any adjacent realms or subrealms.
 
-  - ~~`OCF_LctnOblivion_MyriadRealmsRevelry` - [The Myriad Realms of Revelry](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry) (ruled by Sanguine). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_MyriadRealmsRevelry` – [The Myriad Realms of Revelry](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Myriad_Realms_of_Revelry) (ruled by Sanguine). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - ~~`OCF_LctnOblivion_Pits` - [The Pits](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits) (ruled by Peryite). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_Pits` – [The Pits](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Pits) (ruled by Peryite). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_Quagmire` - [Quagmire](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire) (ruled by Vaermina). Also used for any adjacent realms or subrealms.
+  - `OCF_LctnOblivion_Quagmire` – [Quagmire](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Quagmire) (ruled by Vaermina). Also used for any adjacent realms or subrealms.
 
-  - ~~`OCF_LctnOblivion_ScuttlingVoid` - [The Scuttling Void](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void) (ruled by Namira). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_ScuttlingVoid` – [The Scuttling Void](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Scuttling_Void) (ruled by Namira). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
-  - `OCF_LctnOblivion_ShiveringIsles` - [The Shivering Isles](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles) (ruled by Sheogorath). Also used for any adjacent realms or subrealms.
+  - `OCF_LctnOblivion_ShiveringIsles` – [The Shivering Isles](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Shivering_Isles) (ruled by Sheogorath). Also used for any adjacent realms or subrealms.
 
-  - `OCF_LctnOblivion_SoulCairn` - [The Soul Cairn](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn) (ruled by the Ideal Masters). Also used for any adjacent realms or subrealms.
+  - `OCF_LctnOblivion_SoulCairn` – [The Soul Cairn](https://en.uesp.net/wiki/Lore:Planes_of_Existence#Soul_Cairn) (ruled by the Ideal Masters). Also used for any adjacent realms or subrealms.
 
-  - ~~`OCF_LctnOblivion_SpiralSkein` - [The Spiral Skein](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein) (ruled by Mephala). Also used for any adjacent realms or subrealms.~~ **UNUSED**
+  - ~~`OCF_LctnOblivion_SpiralSkein` – [The Spiral Skein](https://en.uesp.net/wiki/Lore:Planes_of_Existence#The_Spiral_Skein) (ruled by Mephala). Also used for any adjacent realms or subrealms.~~ **UNUSED**
 
 ### Temperature
 
@@ -1908,9 +1914,9 @@
 
 ### Delivery
 
-- `MagicCloak`
+- `MagicCloak` \[`0xB62E4~Skyrim.esm`\]
 
-- `MagicRune`
+- `MagicRune` \[`0x109D79~Skyrim.esm`\]
 
 - ~~`OCF_MgefDeliverHazard`~~ **UNUSED**
 
@@ -1992,107 +1998,81 @@
 
 - `OCF_MiscCampingGear`
 
-- `OCF_WeapTypeBattleaxe2H`
+- `OCF_WeapTypeBattleaxe2H` \[`0x837~OCF.esp`\]
 
-- `OCF_WeapTypeBow2H`
+- `OCF_WeapTypeBow2H` \[`0x84C~OCF.esp`\]
 
-- `OCF_WeapTypeClaw1H`
+- `OCF_WeapTypeClaw1H` \[`0x777776~Update.esm`\]
 
-- `OCF_WeapTypeCrescent2H`
+- `OCF_WeapTypeCrescent2H` \[`0x839~OCF.esp`\]
 
-- `OCF_WeapTypeCrossbow2H`
+- `OCF_WeapTypeCrossbow2H` \[`0x853~OCF.esp`\]
 
-- `OCF_WeapTypeDagger1H`
+- `OCF_WeapTypeDagger1H` \[`0x802~OCF.esp`\]
 
-- `OCF_WeapTypeFishingRod1H`
+- `OCF_WeapTypeFishingRod1H` \[`0x81F~OCF.esp`\]
 
-- `OCF_WeapTypeGreatsword2H`
+- `OCF_WeapTypeGreatsword2H` \[`0x867~OCF.esp`\]
 
-- `OCF_WeapTypeHalberd2H`
+- `OCF_WeapTypeHalberd2H` \[`0x844~OCF.esp`\]
 
-- `OCF_WeapTypeHuntingKnife1H`
+- `OCF_WeapTypeHuntingKnife1H` \[`0x80A~OCF.esp`\]
 
-- `OCF_WeapTypeKatana1H`
+- `OCF_WeapTypeKatana1H` \[`0x777779~Update.esm`\]
 
-- `OCF_WeapTypeKatana2H`
+- `OCF_WeapTypeKatana2H` \[`0x82E~OCF.esp`\]
 
-- `OCF_WeapTypeKunai1H`
+- `OCF_WeapTypeKunai1H` \[`0x803~OCF.esp`\]
 
-- `OCF_WeapTypeMace1H`
+- `OCF_WeapTypeMace1H` \[`0x821~OCF.esp`\]
 
-- `OCF_WeapTypePickaxe1H`
+- `OCF_WeapTypePickaxe1H` \[`0x816~OCF.esp`\]
 
-- `OCF_WeapTypePike2H`
+- `OCF_WeapTypePike2H` \[`0x847~OCF.esp`\]
 
-- `OCF_WeapTypeQuarterstaff2H`
+- `OCF_WeapTypeQuarterstaff2H` \[`0x777775~Update.esm`\]
 
-- `OCF_WeapTypeRapier1H`
+- `OCF_WeapTypeRapier1H` \[`0x777774~Update.esm`\]
 
-- `OCF_WeapTypeScimitar1H`
+- `OCF_WeapTypeScimitar1H` \[`0x80F~OCF.esp`\]
 
-- `OCF_WeapTypeScythe2H`
+- `OCF_WeapTypeScythe2H` \[`0x777777~Update.esm`\]
 
-- `OCF_WeapTypeShuriken1H`
+- `OCF_WeapTypeShuriken1H` \[`0x807~OCF.esp`\]
 
-- `OCF_WeapTypeSpear1H`
+- `OCF_WeapTypeSpear1H` \[`0x82B~OCF.esp`\]
 
-- `OCF_WeapTypeSword1H`
+- `OCF_WeapTypeSword1H` \[`0x810~OCF.esp`\]
 
-- `OCF_WeapTypeWarhammer2H`
+- `OCF_WeapTypeWarAxe1H` \[`0x818~OCF.esp`\]
 
-- `OCF_WeapTypeWhip1H`
+- `OCF_WeapTypeWarhammer2H` \[`0x841~OCF.esp`\]
 
-- `OCF_WeapTypeWoodaxe1H`
+- `OCF_WeapTypeWhip1H` \[`0x777778~Update.esm`\]
 
-- `WAF_ClothingCloak`
+- `OCF_WeapTypeWoodaxe1H` \[`0x81A~OCF.esp`\]
+
+- `WAF_ClothingCloak` \[`0xAF0128~Update.esm`\]
 
 ### Survival (Fortify Warmth)
 
-- `CCSM_FortifyWarmth`
+- ~~`CCSM_FortifyWarmth`~~ **UNUSED**
 
 ### Survival (Hunger)
 
-- `CCSM_RestoreHungerLarge`
+- ~~`CCSM_RestoreHungerLarge`~~ **UNUSED**
 
-- `CCSM_RestoreHungerMedium`
+- ~~`CCSM_RestoreHungerMedium`~~ **UNUSED**
 
-- `CCSM_RestoreHungerSmall`
+- ~~`CCSM_RestoreHungerSmall`~~ **UNUSED**
 
-- `CCSM_RestoreHungerTiny`
+- ~~`CCSM_RestoreHungerTiny`~~ **UNUSED**
 
 ### Survival (Restore Cold)
 
-- `CCSM_RestoreCold`
+- ~~`CCSM_RestoreCold`~~ **UNUSED**
 
 ### Type A
-
-- `MagicArmorSpell`
-
-- `MagicDamageFire`
-
-- `MagicDamageFrost`
-
-- `MagicDamageShock`
-
-- `MagicSummonFire`
-
-- `MagicSummonFrost`
-
-- `MagicSummonShock`
-
-- `MAG_MagicDamagePoison`
-
-- `MAG_MagicDamageSun`
-
-- `MAG_MagicShieldFire`
-
-- `MAG_MagicShieldFrost`
-
-- `MAG_MagicShieldPoison`
-
-- `MAG_MagicShieldShock`
-
-### Type B
 
 - `OCF_MgefPowerAction`
 
@@ -2634,6 +2614,66 @@
 
 - `OCF_MgefSpellWard`
 
+### Type B
+
+- `MagicArmorSpell` \[`0x1EA72~Skyrim.esm`\]
+
+- `MagicDamageFire` \[`0x1CEAD~Skyrim.esm`\]
+
+- `MagicDamageFrost` \[`0x1CEAE~Skyrim.esm`\]
+
+- `MagicDamageShock` \[`0x1CEAF~Skyrim.esm`\]
+
+- `MagicFlameCloak` \[`0x2EDA~Update.esm`\]
+
+- `MagicInfluence` \[`0x78098~Skyrim.esm`\]
+
+  - `MagicInfluenceCharm` \[`0x424EE~Skyrim.esm`\]
+
+  - `MagicInfluenceFear` \[`0x424E0~Skyrim.esm`\]
+
+  - `MagicInfluenceFrenzy` \[`0xC44B6~Skyrim.esm`\]
+
+- `MagicInvisibility` \[`0x1EA6F~Skyrim.esm`\]
+
+- `MagicNightEye` \[`0xAD7C6~Skyrim.esm`\]
+
+- `MagicParalysis` \[`0x1EA70~Skyrim.esm`\]
+
+- `MagicSlow` \[`0xB729E~Skyrim.esm`\]
+
+- `MagicSummonFamiliar` \[`0x1091CF~Skyrim.esm`\]
+
+- `MagicSummonFire` \[`0x24823~Skyrim.esm`\]
+
+- `MagicSummonFrost` \[`0x24829~Skyrim.esm`\]
+
+- `MagicSummonShock` \[`0x2482A~Skyrim.esm`\]
+
+- `MagicSummonUndead` \[`0x2482B~Skyrim.esm`\]
+
+- `MagicTelekinesis` \[`0x7F404~Skyrim.esm`\]
+
+- `MagicTurnUndead` \[`0xBD83F~Skyrim.esm`\]
+
+- `MagicVampireDrain` \[`0x101BDE~Skyrim.esm`\]
+
+- `MagicWard` \[`0x1EA69~Skyrim.esm`\]
+
+- `MAG_MagicDamagePoison` \[`0xADA001~Update.esm`\]
+
+- `MAG_MagicDamageSun` \[`0xADA002~Update.esm`\]
+
+- `MAG_MagicShieldFire` \[`0xADA134~Update.esm`\]
+
+- `MAG_MagicShieldFrost` \[`0xADA135~Update.esm`\]
+
+- `MAG_MagicShieldPoison` \[`0xADA137~Update.esm`\]
+
+- `MAG_MagicShieldShock` \[`0xADA136~Update.esm`\]
+
+- `MAG_PoisonCloakSpell` \[`0xADA127~Update.esm`\]
+
 ---
 
 ## MISC. ITEM [`MISC`]
@@ -2648,9 +2688,9 @@
 
 ### Artifacts
 
-- `OCF_Artifact` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
+- `OCF_Artifact` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
 
-  - `OCF_ArtifactDaedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ArtifactDaedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_ArtifactDaedric_Bittercup`
 
@@ -2662,7 +2702,7 @@
 
     - `OCF_ArtifactDaedric_SkeletonKey`
 
-  - ~~`OCF_ArtifactDwarven` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.~~ **UNUSED**
+  - ~~`OCF_ArtifactDwarven` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.~~ **UNUSED**
 
   - `OCF_ArtifactLegendary`
 
@@ -2670,7 +2710,7 @@
 
     - `OCF_ArtifactLegendary_WhitePhial`
 
-- `OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).
+- `OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).
 
   - ~~`OCF_RelicAkaviri`~~ **UNUSED**
 
@@ -2678,17 +2718,17 @@
 
     - `OCF_RelicAedric_Sapling`
 
-  - `OCF_RelicAyleid` - A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
+  - `OCF_RelicAyleid` – A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
 
     - `OCF_RelicAyleid_Crystal`
 
-  - `OCF_RelicDaedric` - A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_RelicDaedric` – A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_RelicDaedric_SigilStone`
 
-  - `OCF_RelicDunmer` - A relic with [Dunmer](https://en.uesp.net/wiki/Lore:Dunmer) (or [Chimer](https://en.uesp.net/wiki/Lore:Chimer)) origins and/or associations.
+  - `OCF_RelicDunmer` – A relic with [Dunmer](https://en.uesp.net/wiki/Lore:Dunmer) (or [Chimer](https://en.uesp.net/wiki/Lore:Chimer)) origins and/or associations.
 
-  - `OCF_RelicDwarven` - A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_RelicDwarven` – A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
   - `OCF_RelicFalmer`
 
@@ -2700,7 +2740,7 @@
 
     - `OCF_RelicNordic_SkullKey`
 
-- ~~`OCF_Replica` - An imitation or replica of an artifact, relic, or other item.~~ **UNUSED**
+- ~~`OCF_Replica` – An imitation or replica of an artifact, relic, or other item.~~ **UNUSED**
 
 ### Inventory Color
 
@@ -2718,13 +2758,13 @@
 
 ### Inventory Sorting
 
-- `CraftingSmithingForge`
+- `CraftingSmithingForge` \[`0x88105~Skyrim.esm`\]
 
 ### Model
 
-- `ClothingBody`
+- `ClothingBody` \[`0xA8657~Skyrim.esm`\]
 
-- `ClothingCrown`
+- `ClothingCrown` \[`0x10AB46~Update.esm`\]
 
 - `OCF_BodyTypePants`
 
@@ -2764,11 +2804,11 @@
 
   - ~~`OCF_VesselBottleWine`~~ **UNUSED**
 
-  - `_SH_MeadBottleKeyword`
+  - `_SH_MeadBottleKeyword` \[`0xF3DD70~Update.esm`\]
 
-  - `_SH_SujammaBottleKeyword`
+  - `_SH_SujammaBottleKeyword` \[`0xF3DD76~Update.esm`\]
 
-  - `_SH_WineBottleKeyword`
+  - `_SH_WineBottleKeyword` \[`0xF3DD71~Update.esm`\]
 
 - `OCF_VesselBowl`
 
@@ -2834,29 +2874,29 @@
 
 - `OCF_WeapBroken`
 
-- `OCF_WeapTypeCutlery1H`
+- `OCF_WeapTypeCutlery1H` \[`0x801~OCF.esp`\]
 
 ### Type
 
-- `BYOHAdoptionClothesKeyword`
+- `BYOHAdoptionClothesKeyword` \[`0xD823~HearthFires.esm`\]
 
-- `BYOHAdoptionToyKeyword`
+- `BYOHAdoptionToyKeyword` \[`0xD824~HearthFires.esm`\]
 
   - `OCF_MiscChildToy_Doll`
 
-- `ClothingCirclet`
+- `ClothingCirclet` \[`0x10CD08~Skyrim.esm`\]
 
-- `ClothingNecklace`
+- `ClothingNecklace` \[`0x10CD0A~Skyrim.esm`\]
 
-- `ClothingRing`
+- `ClothingRing` \[`0x10CD09~Skyrim.esm`\]
 
-- `OCF_AlchDrink_Water`
+- `OCF_AlchDrink_Water` \[`0xAF101C~Update.esm`\]
 
   - `OCF_AlchDrink_WaterRaw`
 
   - ~~`OCF_AlchDrink_WaterSalt`~~ **UNUSED**
 
-  - `_SHSaltWaterKeyword`
+  - `_SHSaltWaterKeyword` \[`0xF3DD3F~Update.esm`\]
 
 - `OCF_AlchFood_Ingredient`
 
@@ -2960,7 +3000,7 @@
 
     - `OCF_MiscMaterial_Stone`
 
-    - `VendorItemFireword`
+    - `VendorItemFireword` \[`0xBECD7~Skyrim.esm`\]
 
   - `OCF_MiscMaterialSmithing`
 
@@ -3108,27 +3148,27 @@
 
   - `OCF_ToolSpyglass`
 
-  - `OCF_WeapTypeFishingRod1H`
+  - `OCF_WeapTypeFishingRod1H` \[`0x81F~OCF.esp`\]
 
-  - ~~`OCF_WeapTypeHuntingKnife1H`~~ **UNUSED**
+  - ~~`OCF_WeapTypeHuntingKnife1H` \[`0x80A~OCF.esp`\]~~ **UNUSED**
 
-  - `OCF_WeapTypePickaxe1H`
+  - `OCF_WeapTypePickaxe1H` \[`0x816~OCF.esp`\]
 
-  - ~~`OCF_WeapTypePickaxe2H`~~ **UNUSED**
+  - ~~`OCF_WeapTypePickaxe2H` \[`0x83A~OCF.esp`\]~~ **UNUSED**
 
-  - `OCF_WeapTypeWoodaxe1H`
+  - `OCF_WeapTypeWoodaxe1H` \[`0x81A~OCF.esp`\]
 
-  - ~~`OCF_WeapTypeWoodaxe2H`~~ **UNUSED**
+  - ~~`OCF_WeapTypeWoodaxe2H` \[`0x83D~OCF.esp`\]~~ **UNUSED**
 
-  - ~~`WAF_WeapTypeScalpel`~~ **UNUSED**
+  - ~~`WAF_WeapTypeScalpel` \[`0xAF0239~Update.esm`\]~~ **UNUSED**
 
-- `OCF_WeapTypeClub2H`
+- `OCF_WeapTypeClub2H` \[`0x83F~OCF.esp`\]
 
-- ~~`OCF_WeapTypeDagger1H`~~ **UNUSED**
+- ~~`OCF_WeapTypeDagger1H` \[`0x802~OCF.esp`\]~~ **UNUSED**
 
 - ~~`OCF_WeapTypeStaff`~~ **UNUSED**
 
-- `VendorItemAnimalHide`
+- `VendorItemAnimalHide` \[`0x914EA~Skyrim.esm`\]
 
   - `OCF_AnimalHideFurPlate`
 
@@ -3138,7 +3178,7 @@
 
   - `OCF_AnimalHideStrip`
 
-- `VendorItemAnimalPart`
+- `VendorItemAnimalPart` \[`0x914EB~Skyrim.esm`\]
 
   - `OCF_IngrRemains_Bone`
 
@@ -3196,7 +3236,7 @@
 
     - `OCF_IngrRemains_PlateScales`
 
-    - `WAF_MaterialChitin`
+    - `WAF_MaterialChitin` \[`0xAF0133~Update.esm`\]
 
   - `OCF_IngrRemains_Sharp`
 
@@ -3214,7 +3254,7 @@
 
   - `OCF_ScrlSpider`
 
-- `VendorItemClutter`
+- `VendorItemClutter` \[`0x914E9~Skyrim.esm`\]
 
   - `OCF_MiscEmptyVessel_Bottle`
   
@@ -3234,15 +3274,15 @@
 
   - `OCF_VesselWaterskin_000`
 
-- `VendorItemGem`
+- `VendorItemGem` \[`0x914ED~Skyrim.esm`\]
 
-- `VendorItemIngredient`
+- `VendorItemIngredient` \[`0x8CDEB~Skyrim.esm`\]
 
-- `VendorItemKey`
+- `VendorItemKey` \[`0x914EF~Skyrim.esm`\]
 
-- `WeapTypeDagger`
+- `WeapTypeDagger` \[`0x1E713~Skyrim.esm`\]
 
-- `WeapTypeStaff`
+- `WeapTypeStaff` \[`0x1E716~Skyrim.esm`\]
 
 ---
 
@@ -3292,9 +3332,9 @@
 
 - ~~`OCF_RaceAnimal`~~ **UNUSED**
 
-  - `ActorTypeTroll`
+  - `ActorTypeTroll` \[`0xF5D16~Skyrim.esm`\]
 
-  - `DLC2NetchKeyword`
+  - `DLC2NetchKeyword` \[`0x3A157~Dragonborn.esm`\]
 
   - ~~`OCF_RaceAnimal_BantamGuar`~~ **UNUSED**
 
@@ -3530,15 +3570,15 @@
 
 - `OCF_MaterialEthereal`
 
-  - `MAG_WeapTypeBound`
+  - `MAG_WeapTypeBound` \[`0xADA117~Update.esm`\]
 
 ### Throwable
 
-- `OCF_WeapThrowable`
+- `OCF_WeapThrowable` \[`0x86C~OCF.esp`\]
 
 ### Type
 
-- ~~`BYOHAdoptionToyKeyword`~~ **UNUSED**
+- ~~`BYOHAdoptionToyKeyword` \[`0xD824~HearthFires.esm`\]~~ **UNUSED**
 
   - ~~`OCF_MiscChildToy_Doll`~~ **UNUSED**
 
@@ -3554,15 +3594,15 @@
 
 - `OCF_ScrlSpider`
 
-- `OCF_WeapTypeMelee`
+- `OCF_WeapTypeMelee` \[`0x866~OCF.esp`\]
 
-  - `WeapTypeDagger`
+  - `WeapTypeDagger` \[`0x1E713~Skyrim.esm`\]
 
     - `OCF_WeapTypeDart1H`
 
-    - `OCF_WeapTypeKunai1H`
+    - `OCF_WeapTypeKunai1H` \[`0x803~OCF.esp`\]
 
-    - `OCF_WeapTypeShuriken1H`
+    - `OCF_WeapTypeShuriken1H` \[`0x807~OCF.esp`\]
 
 ---
 
@@ -3570,29 +3610,29 @@
 
 ### Artifacts
 
-- `OCF_Artifact` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
+- `OCF_Artifact` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
 
-  - `OCF_ArtifactDaedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ArtifactDaedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_ArtifactDaedric_AzuraStar`
 
     - `OCF_ArtifactDaedric_BlackStar`
 
-- `OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).
+- `OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).
 
-  - `OCF_RelicAyleid` - A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
+  - `OCF_RelicAyleid` – A relic with [Ayleid](https://en.uesp.net/wiki/Lore:Ayleid) origins and/or associations.
 
     - `OCF_RelicAyleid_Crystal`
 
-  - `OCF_RelicDaedric` - A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_RelicDaedric` – A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - ~~`OCF_RelicDaedric_SigilStone`~~ **UNUSED**
 
     - `OCF_RelicDaedric_SoulTomato`
 
-- `OCF_Replica` - An imitation or replica of an artifact, relic, or other item.
+- `OCF_Replica` – An imitation or replica of an artifact, relic, or other item.
 
-  - `OCF_ReplicaDaedric` - An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ReplicaDaedric` – An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_ReplicaDaedric_AzuraStar`
 
@@ -3666,7 +3706,7 @@
 
 ### Type
 
-- `BYOHAdoptionToyKeyword`
+- `BYOHAdoptionToyKeyword` \[`0xD824~HearthFires.esm`\]
 
   - `OCF_MiscChildToy_Doll`
 
@@ -3784,13 +3824,13 @@
 
 ### Gathering
 
-- ~~`OCF_CanChopWood`~~ **UNUSED**
+- ~~`OCF_CanChopWood` \[`0x868~OCF.esp`\]~~ **UNUSED**
 
-- `OCF_CanMineOre`
+- `OCF_CanMineOre` \[`0x869~OCF.esp`\]
 
   - ~~`OCF_CanMineAetherium`~~ **UNUSED**
 
-  - `OCF_CanMineStalhrim`
+  - `OCF_CanMineStalhrim` \[`0x86A~OCF.esp`\]
 
 ### Type
 
@@ -4346,9 +4386,9 @@
 
 ### Artifacts
 
-- `OCF_Artifact` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
+- `OCF_Artifact` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) (ancient items of significant power, fame, and historic relevance).
 
-  - `OCF_ArtifactAedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
+  - `OCF_ArtifactAedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
 
     - `OCF_ArtifactAedric_AurielBow`
 
@@ -4362,7 +4402,7 @@
 
     - `OCF_ArtifactAedric_StendarrHammer`
 
-  - `OCF_ArtifactDaedric` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ArtifactDaedric` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_ArtifactDaedric_BowShadows`
 
@@ -4440,7 +4480,7 @@
 
     - `OCF_ArtifactDaedric_Wabbajack`
 
-  - `OCF_ArtifactDwarven` - An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_ArtifactDwarven` – An [artifact](https://en.uesp.net/wiki/Lore:Artifacts) with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
     - `OCF_ArtifactDwarven_AetherialStaff`
 
@@ -4506,15 +4546,15 @@
 
     - `OCF_ArtifactLegendary_Wuuthrad`
 
-- `OCF_Relic` - A relic (items of some power, fame, and/or historic relevance).
+- `OCF_Relic` – A relic (items of some power, fame, and/or historic relevance).
 
   - ~~`OCF_RelicArgonian`~~ **UNUSED**
 
   - `OCF_RelicBreton`
 
-  - `OCF_RelicDaedric` - A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_RelicDaedric` – A relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
-  - `OCF_RelicDwarven` - A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_RelicDwarven` – A relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
   - ~~`OCF_RelicImperial`~~ **UNUSED**
 
@@ -4526,13 +4566,13 @@
 
   - `OCF_RelicNordic`
 
-- `OCF_Replica` - An imitation or replica of an artifact, relic, or other item.
+- `OCF_Replica` – An imitation or replica of an artifact, relic, or other item.
 
-  - `OCF_ReplicaAedric` - An imitation or replica of an artifact or relic with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
+  - `OCF_ReplicaAedric` – An imitation or replica of an artifact or relic with [Aedric](https://en.uesp.net/wiki/Lore:Aedra), [godly](https://en.uesp.net/wiki/Lore:Gods), or primordial origins and/or associations.
 
     - `OCF_ReplicaAedric_AurielBow`
 
-  - `OCF_ReplicaDaedric` - An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
+  - `OCF_ReplicaDaedric` – An imitation or replica of an artifact or relic with [Daedric](https://en.uesp.net/wiki/Lore:Daedra) ([Princely](https://en.uesp.net/wiki/Lore:Daedric_Princes) or otherwise) origins and/or associations.
 
     - `OCF_ReplicaDaedric_Crescent`
 
@@ -4570,13 +4610,13 @@
 
     - `OCF_ReplicaDaedric_Volendrung`
 
-  - `OCF_ReplicaDwarven` - An imitation or replica of an artifact or relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
+  - `OCF_ReplicaDwarven` – An imitation or replica of an artifact or relic with [Dwemer](https://en.uesp.net/wiki/Lore:Dwemer) origins and/or associations.
 
     - `OCF_ReplicaDwarven_Keening`
 
     - `OCF_ReplicaDwarven_Sunder`
 
-  - `OCF_ReplicaLegendary` - An imitation or replica of an artifact with mortal or other origins and/or associations.
+  - `OCF_ReplicaLegendary` – An imitation or replica of an artifact with mortal or other origins and/or associations.
 
     - `OCF_ReplicaLegendary_BlackwaterBlade`
 
@@ -4610,17 +4650,17 @@
 
 ### Gathering
 
-- `OCF_CanChopWood`
+- `OCF_CanChopWood` \[`0x868~OCF.esp`\]
 
-- `OCF_CanMineOre`
+- `OCF_CanMineOre` \[`0x869~OCF.esp`\]
 
   - `OCF_CanMineAetherium`
 
-  - `OCF_CanMineStalhrim`
+  - `OCF_CanMineStalhrim` \[`0x86A~OCF.esp`\]
 
 ### Grip
 
-- `OCF_WeapReverseGrip`
+- `OCF_WeapReverseGrip` \[`0x86B~OCF.esp`\]
 
 ### Inventory Color
 
@@ -4676,7 +4716,7 @@
 
 - `OCF_MaterialEthereal`
 
-  - `MAG_WeapTypeBound`
+  - `MAG_WeapTypeBound` \[`0xADA117~Update.esm`\]
 
 ### Model
 
@@ -4692,7 +4732,7 @@
 
 ### Throwable
 
-- `OCF_WeapThrowable`
+- `OCF_WeapThrowable` \[`0x86C~OCF.esp`\]
 
 ### Tools
 
@@ -4700,263 +4740,267 @@
 
   - `OCF_ToolShovel`
 
-  - `OCF_WeapTypeFishingRod1H`
+  - `OCF_WeapTypeFishingRod1H` \[`0x81F~OCF.esp`\]
 
-  - `OCF_WeapTypePickaxe1H`
+  - `OCF_WeapTypePickaxe1H` \[`0x816~OCF.esp`\]
 
-  - `OCF_WeapTypePickaxe2H`
+  - `OCF_WeapTypePickaxe2H` \[`0x83A~OCF.esp`\]
 
-  - `OCF_WeapTypeToolKnife1H`
+  - `OCF_WeapTypeToolKnife1H` \[`0x809~OCF.esp`\]
 
-    - `OCF_WeapTypeHuntingKnife1H`
+    - `OCF_WeapTypeHuntingKnife1H` \[`0x80A~OCF.esp`\]
 
-    - `WAF_WeapTypeScalpel`
+    - `WAF_WeapTypeScalpel` \[`0xAF0239~Update.esm`\]
 
-  - `OCF_WeapTypeWoodaxe1H`
+  - `OCF_WeapTypeWoodaxe1H` \[`0x81A~OCF.esp`\]
 
-  - `OCF_WeapTypeWoodaxe2H`
+  - `OCF_WeapTypeWoodaxe2H` \[`0x83D~OCF.esp`\]
 
-  - `OCF_WeapTypeWoodHatchet1H`
+  - `OCF_WeapTypeWoodHatchet1H` \[`0x81B~OCF.esp`\]
 
 ### Type A
 
-- `OCF_WeapTypeMelee`
+- `OCF_WeapTypeMelee` \[`0x866~OCF.esp`\]
 
-  - `WeapTypeDagger`
+  - `WeapTypeDagger` \[`0x1E713~Skyrim.esm`\]
 
-    - `OCF_WeapTypeChakram1H`
+    - `OCF_WeapTypeChakram1H` \[`0x800~OCF.esp`\]
 
-    - `OCF_WeapTypeClaw1H`
+    - `OCF_WeapTypeClaw1H` \[`0x777776~Update.esm`\]
 
-    - `OCF_WeapTypeCutlery1H`
+    - `OCF_WeapTypeCutlery1H` \[`0x801~OCF.esp`\]
 
-    - `OCF_WeapTypeDagger1H`
+    - `OCF_WeapTypeDagger1H` \[`0x802~OCF.esp`\]
 
-    - `OCF_WeapTypeKunai1H`
+    - `OCF_WeapTypeKunai1H` \[`0x803~OCF.esp`\]
 
-    - `OCF_WeapTypeRevDagger1H`
+    - `OCF_WeapTypeRevDagger1H` \[`0x804~OCF.esp`\]
 
-    - `OCF_WeapTypeSai1H`
+    - `OCF_WeapTypeSai1H` \[`0x805~OCF.esp`\]
 
-    - `OCF_WeapTypeShiv1H`
+    - `OCF_WeapTypeShiv1H` \[`0x806~OCF.esp`\]
 
-    - `OCF_WeapTypeShuriken1H`
+    - `OCF_WeapTypeShuriken1H` \[`0x807~OCF.esp`\]
 
-    - `OCF_WeapTypeTanto1H`
+    - `OCF_WeapTypeTanto1H` \[`0x808~OCF.esp`\]
 
-    - `OCF_WeapTypeToolKnife1H`
+    - `OCF_WeapTypeToolKnife1H` \[`0x809~OCF.esp`\]
 
-      - `OCF_WeapTypeHuntingKnife1H`
+      - `OCF_WeapTypeHuntingKnife1H` \[`0x80A~OCF.esp`\]
 
-      - `WAF_WeapTypeScalpel`
+      - `WAF_WeapTypeScalpel` \[`0xAF0239~Update.esm`\]
 
     - ~~`OCF_WeapTypeTwinDagger1H`~~ **UNUSED**
 
-  - `WeapTypeSword`
+  - `WeapTypeSword` \[`0x1E711~Skyrim.esm`\]
 
-    - `OCF_WeapTypeKatana1H`
+    - `OCF_WeapTypeKatana1H` \[`0x777779~Update.esm`\]
 
-    - `OCF_WeapTypeLightsaber1H`
+    - `OCF_WeapTypeLightsaber1H` \[`0x80B~OCF.esp`\]
 
-      - `OCF_WeapTypeLightsaber1H_1Blade`
+      - `OCF_WeapTypeLightsaber1H_1Blade` \[`0x80C~OCF.esp`\]
 
-      - `OCF_WeapTypeLightsaber1H_2Blade`
+      - `OCF_WeapTypeLightsaber1H_2Blade` \[`0x80D~OCF.esp`\]
 
     - ~~`OCF_WeapTypeMassiveSword1H`~~ **UNUSED**
 
-    - `OCF_WeapTypeRapier1H`
+    - `OCF_WeapTypeRapier1H` \[`0x777774~Update.esm`\]
 
-    - `OCF_WeapTypeSaber1H`
+    - `OCF_WeapTypeSaber1H` \[`0x80E~OCF.esp`\]
 
-    - `OCF_WeapTypeScimitar1H`
+    - `OCF_WeapTypeScimitar1H` \[`0x80F~OCF.esp`\]
 
-    - `OCF_WeapTypeSword1H`
+    - ~~`OCF_WeapTypeShortsword1H` \[`0x83B~OCF.esp`\]~~ **UNUSED**
 
-    - `OCF_WeapTypeTwinblade1H`
+    - `OCF_WeapTypeSword1H` \[`0x810~OCF.esp`\]
 
-  - `WeapTypeWarAxe`
+    - `OCF_WeapTypeTwinblade1H` \[`0x811~OCF.esp`\]
 
-    - `OCF_WeapTypeCleaver1H`
+  - `WeapTypeWarAxe` \[`0x1E712~Skyrim.esm`\]
 
-    - `OCF_WeapTypeCrescent1H`
+    - `OCF_WeapTypeCleaver1H` \[`0x812~OCF.esp`\]
 
-    - `OCF_WeapTypeHandBlade1H`
+    - `OCF_WeapTypeCrescent1H` \[`0x813~OCF.esp`\]
 
-    - `OCF_WeapTypeHatchet1H`
+    - `OCF_WeapTypeHandBlade1H` \[`0x814~OCF.esp`\]
 
-    - `OCF_WeapTypePickaxe1H`
+    - `OCF_WeapTypeHatchet1H` \[`0x815~OCF.esp`\]
 
-    - `OCF_WeapTypeSickle1H`
+    - `OCF_WeapTypePickaxe1H` \[`0x816~OCF.esp`\]
 
-    - `OCF_WeapTypeWarAxe1H`
+    - `OCF_WeapTypeSickle1H` \[`0x817~OCF.esp`\]
 
-    - `OCF_WeapTypeWarpick1H`
+    - `OCF_WeapTypeWarAxe1H` \[`0x818~OCF.esp`\]
 
-    - `OCF_WeapTypeWoodaxe1H`
+    - `OCF_WeapTypeWarpick1H` \[`0x819~OCF.esp`\]
 
-    - `OCF_WeapTypeWoodHatchet1H`
+    - `OCF_WeapTypeWoodaxe1H` \[`0x81A~OCF.esp`\]
 
-  - `WeapTypeMace`
+    - `OCF_WeapTypeWoodHatchet1H` \[`0x81B~OCF.esp`\]
 
-    - `OCF_WeapTypeBoomerang1H`
+  - `WeapTypeMace` \[`0x1E714~Skyrim.esm`\]
 
-    - `OCF_WeapTypeCestus1H`
+    - `OCF_WeapTypeBoomerang1H` \[`0x81C~OCF.esp`\]
 
-    - `OCF_WeapTypeClub1H`
+    - `OCF_WeapTypeCestus1H` \[`0x81D~OCF.esp`\]
 
-    - `OCF_WeapTypeFishingRod1H`
+    - `OCF_WeapTypeClub1H` \[`0x81E~OCF.esp`\]
 
-    - `OCF_WeapTypeHammer1H`
+    - `OCF_WeapTypeFishingRod1H` \[`0x81F~OCF.esp`\]
 
-    - `OCF_WeapTypeMace1H`
+    - `OCF_WeapTypeHammer1H` \[`0x820~OCF.esp`\]
 
-    - `OCF_WeapTypeQuarterstaff1H`
+    - `OCF_WeapTypeMace1H` \[`0x821~OCF.esp`\]
 
-    - `OCF_WeapTypeWhip1H`
+    - `OCF_WeapTypeQuarterstaff1H` \[`0x823~OCF.esp`\]
 
-  - `OCF_WeapTypePole1H`
+    - `OCF_WeapTypeWhip1H` \[`0x777778~Update.esm`\]
 
-    - `OCF_WeapTypeJavelin1H`
+  - `OCF_WeapTypePole1H` \[`0x824~OCF.esp`\]
 
-    - `OCF_WeapTypePole1H_Swing`
+    - `OCF_WeapTypeJavelin1H` \[`0x777771~Update.esm`\]
 
-      - `OCF_WeapTypeGlaive1H`
+    - `OCF_WeapTypePole1H_Swing` \[`0x825~OCF.esp`\]
 
-      - `OCF_WeapTypeHalberd1H`
+      - `OCF_WeapTypeGlaive1H` \[`0x826~OCF.esp`\]
 
-      - `OCF_WeapTypeWarscythe1H`
+      - `OCF_WeapTypeHalberd1H` \[`0x827~OCF.esp`\]
 
-    - `OCF_WeapTypePole1H_Thrust`
+      - `OCF_WeapTypeWarscythe1H` \[`0x828~OCF.esp`\]
 
-      - `OCF_WeapTypeLance1H`
+    - `OCF_WeapTypePole1H_Thrust` \[`0xCD0100~Update.esm`\]
 
-      - `OCF_WeapTypePike1H`
+      - `OCF_WeapTypeLance1H` \[`0x829~OCF.esp`\]
 
-      - `OCF_WeapTypeSpear1H`
+      - `OCF_WeapTypePike1H` \[`0x82A~OCF.esp`\]
 
-      - `OCF_WeapTypeTrident1H`
+      - `OCF_WeapTypeSpear1H` \[`0x82B~OCF.esp`\]
 
-  - `OCF_WeapTypeUnarmed`
+      - `OCF_WeapTypeTrident1H` \[`0x82C~OCF.esp`\]
 
-  - `WeapTypeGreatsword`
+  - `OCF_WeapTypeUnarmed` \[`0x82D~OCF.esp`\]
 
-    - `OCF_WeapTypeKatana2H`
+  - `WeapTypeGreatsword` \[`0x6D931~Skyrim.esm`\]
 
-    - `OCF_WeapTypeLightsaber2H`
+    - `OCF_WeapTypeGreatsword2H` \[`0x867~OCF.esp`\]
 
-      - `OCF_WeapTypeLightsaber2H_1Blade`
+    - `OCF_WeapTypeKatana2H` \[`0x82E~OCF.esp`\]
 
-      - `OCF_WeapTypeLightsaber2H_2Blade`
+    - `OCF_WeapTypeLightsaber2H` \[`0x82F~OCF.esp`\]
+
+      - `OCF_WeapTypeLightsaber2H_1Blade` \[`0x830~OCF.esp`\]
+
+      - `OCF_WeapTypeLightsaber2H_2Blade` \[`0x831~OCF.esp`\]
 
     - ~~`OCF_WeapTypeLongsword2H`~~ **UNUSED**
 
-    - `OCF_WeapTypeMassiveSword2H`
+    - `OCF_WeapTypeMassiveSword2H` \[`0x832~OCF.esp`\]
 
-    - `OCF_WeapTypeRapier2H`
+    - `OCF_WeapTypeRapier2H` \[`0x833~OCF.esp`\]
 
-    - `OCF_WeapTypeSaber2H`
+    - `OCF_WeapTypeSaber2H` \[`0x834~OCF.esp`\]
 
-    - `OCF_WeapTypeScimitar2H`
+    - `OCF_WeapTypeScimitar2H` \[`0x835~OCF.esp`\]
 
-    - `OCF_WeapTypeTwinblade2H`
+    - `OCF_WeapTypeTwinblade2H` \[`0x836~OCF.esp`\]
 
-  - `WeapTypeBattleaxe`
+  - `WeapTypeBattleaxe` \[`0x6D932~Skyrim.esm`\]
 
-    - `OCF_WeapTypeBattleaxe2H`
+    - `OCF_WeapTypeBattleaxe2H` \[`0x837~OCF.esp`\]
 
-    - `OCF_WeapTypeCleaver2H`
+    - `OCF_WeapTypeCleaver2H` \[`0x838~OCF.esp`\]
 
-    - `OCF_WeapTypeCrescent2H`
+    - `OCF_WeapTypeCrescent2H` \[`0x839~OCF.esp`\]
 
-    - `OCF_WeapTypePickaxe2H`
+    - `OCF_WeapTypePickaxe2H` \[`0x83A~OCF.esp`\]
 
-    - `OCF_WeapTypeScythe2H`
+    - `OCF_WeapTypeScythe2H` \[`0x777777~Update.esm`\]
 
-    - `OCF_WeapTypeWarpick2H`
+    - `OCF_WeapTypeWarpick2H` \[`0x83C~OCF.esp`\]
 
-    - `OCF_WeapTypeWoodaxe2H`
+    - `OCF_WeapTypeWoodaxe2H` \[`0x83D~OCF.esp`\]
 
-  - `WeapTypeWarhammer`
+  - `WeapTypeWarhammer` \[`0x6D930~Skyrim.esm`\]
 
-    - `OCF_WeapTypeBladestaff2H`
+    - `OCF_WeapTypeBladestaff2H` \[`0x83E~OCF.esp`\]
 
-    - `OCF_WeapTypeClub2H`
+    - `OCF_WeapTypeClub2H` \[`0x83F~OCF.esp`\]
 
-    - `OCF_WeapTypeMace2H`
+    - `OCF_WeapTypeMace2H` \[`0x840~OCF.esp`\]
 
-    - `OCF_WeapTypeQuarterstaff2H`
+    - `OCF_WeapTypeQuarterstaff2H` \[`0x777775~Update.esm`\]
 
-    - `OCF_WeapTypeWarhammer2H`
+    - `OCF_WeapTypeWarhammer2H` \[`0x841~OCF.esp`\]
 
-  - `OCF_WeapTypePole2H`
+  - `OCF_WeapTypePole2H` \[`0x842~OCF.esp`\]
 
-    - `OCF_WeapTypePole2H_Swing`
+    - `OCF_WeapTypePole2H_Swing` \[`0x777773~Update.esm`\]
 
-      - `OCF_WeapTypeGlaive2H`
+      - `OCF_WeapTypeGlaive2H` \[`0x843~OCF.esp`\]
 
-      - `OCF_WeapTypeHalberd2H`
+      - `OCF_WeapTypeHalberd2H` \[`0x844~OCF.esp`\]
 
-      - `OCF_WeapTypeWarscythe2H`
+      - `OCF_WeapTypeWarscythe2H` \[`0x845~OCF.esp`\]
 
-    - `OCF_WeapTypePole2H_Thrust`
+    - `OCF_WeapTypePole2H_Thrust` \[`0x777772~Update.esm`\]
 
-      - `OCF_WeapTypeLance2H`
+      - `OCF_WeapTypeLance2H` \[`0x846~OCF.esp`\]
 
-      - `OCF_WeapTypePike2H`
+      - `OCF_WeapTypePike2H` \[`0x847~OCF.esp`\]
 
-      - `OCF_WeapTypeSpear2H`
+      - `OCF_WeapTypeSpear2H` \[`0x848~OCF.esp`\]
 
-      - `OCF_WeapTypeTrident2H`
+      - `OCF_WeapTypeTrident2H` \[`0x849~OCF.esp`\]
 
-- `WAF_WeapTypeGrenade`
+- `WAF_WeapTypeGrenade` \[`0xAF0237~Update.esm`\]
 
-- `WeapTypeBow`
+- `WeapTypeBow` \[`0x1E715~Skyrim.esm`\]
 
-  - `OCF_WeapTypeBlowgun2H`
+  - `OCF_WeapTypeBlowgun2H` \[`0x84A~OCF.esp`\]
 
-  - `OCF_WeapTypeBow`
+  - `OCF_WeapTypeBow` \[`0x84B~OCF.esp`\]
 
-    - `OCF_WeapTypeBow2H`
+    - `OCF_WeapTypeBow2H` \[`0x84C~OCF.esp`\]
 
-    - `OCF_WeapTypeBowblade2H`
+    - `OCF_WeapTypeBowblade2H` \[`0x84D~OCF.esp`\]
 
-    - `OCF_WeapTypeGreatbow2H`
+    - `OCF_WeapTypeGreatbow2H` \[`0x84E~OCF.esp`\]
 
-    - ~~`OCF_WeapTypeLongbow2H`~~ **UNUSED**
+    - ~~`OCF_WeapTypeLongbow2H` \[`0x84F~OCF.esp`\]~~ **UNUSED**
 
-    - `OCF_WeapTypeShortbow2H`
+    - `OCF_WeapTypeShortbow2H` \[`0x850~OCF.esp`\]
 
-  - `OCF_WeapTypeCrossbow`
+  - `OCF_WeapTypeCrossbow` \[`0x851~OCF.esp`\]
 
-    - `OCF_WeapTypeCrossbow1H`
+    - `OCF_WeapTypeCrossbow1H` \[`0x852~OCF.esp`\]
 
-    - `OCF_WeapTypeCrossbow2H`
+    - `OCF_WeapTypeCrossbow2H` \[`0x853~OCF.esp`\]
 
-  - `OCF_WeapTypeGun`
+  - `OCF_WeapTypeGun` \[`0x77777A~Update.esm`\]
 
-    - `OCF_WeapTypeGun1H`
+    - `OCF_WeapTypeGun1H` \[`0x854~OCF.esp`\]
 
       - `OCF_WeapTypeGun1H_Axe`
 
-      - `OCF_WeapTypeGun1H_Basic`
+      - `OCF_WeapTypeGun1H_Basic` \[`0x855~OCF.esp`\]
 
         - ~~`OCF_WeapTypeGun1H_BasicAxe`~~ **UNUSED**
 
         - ~~`OCF_WeapTypeGun1H_BasicSword`~~ **UNUSED**
 
-      - `OCF_WeapTypeGun1H_Energy`
+      - `OCF_WeapTypeGun1H_Energy` \[`0x856~OCF.esp`\]
 
-      - `OCF_WeapTypeGun1H_Flamethrower`
+      - `OCF_WeapTypeGun1H_Flamethrower` \[`0x857~OCF.esp`\]
 
       - ~~`OCF_WeapTypeGun1H_Frostthrower`~~ **UNUSED**
 
-      - `OCF_WeapTypeGun1H_Launcher`
+      - `OCF_WeapTypeGun1H_Launcher` \[`0x858~OCF.esp`\]
 
-      - `OCF_WeapTypeGun1H_Gravity`
+      - `OCF_WeapTypeGun1H_Gravity` \[`0x859~OCF.esp`\]
 
-      - `OCF_WeapTypeGun1H_Shockthrower`
+      - `OCF_WeapTypeGun1H_Shockthrower` \[`0x85A~OCF.esp`\]
 
-      - `OCF_WeapTypeGun1H_Shotgun`
+      - `OCF_WeapTypeGun1H_Shotgun` \[`0x85B~OCF.esp`\]
 
         - ~~`OCF_WeapTypeGun1H_ShotgunAxe`~~ **UNUSED**
 
@@ -4966,21 +5010,21 @@
 
       - `OCF_WeapTypeGun1H_Sword`
 
-    - `OCF_WeapTypeGun2H`
+    - `OCF_WeapTypeGun2H` \[`0x85C~OCF.esp`\]
 
-      - `OCF_WeapTypeGun2H_Basic`
+      - `OCF_WeapTypeGun2H_Basic` \[`0x85D~OCF.esp`\]
 
         - ~~`OCF_WeapTypeGun2H_BasicSpear`~~ **UNUSED**
 
-      - `OCF_WeapTypeGun2H_Energy`
+      - `OCF_WeapTypeGun2H_Energy` \[`0x85E~OCF.esp`\]
 
       - ~~`OCF_WeapTypeGun2H_Flamethrower`~~ **UNUSED**
 
       - ~~`OCF_WeapTypeGun2H_Frostthrower`~~ **UNUSED**
 
-      - `OCF_WeapTypeGun2H_Launcher`
+      - `OCF_WeapTypeGun2H_Launcher` \[`0x85F~OCF.esp`\]
 
-      - `OCF_WeapTypeGun2H_Shotgun`
+      - `OCF_WeapTypeGun2H_Shotgun` \[`0x860~OCF.esp`\]
 
         - ~~`OCF_WeapTypeGun2H_ShotgunSpear`~~ **UNUSED**
 
@@ -4988,20 +5032,20 @@
 
       - ~~`OCF_WeapTypeGun2H_Special`~~ **UNUSED**
 
-  - `OCF_WeapTypeSlingshot2H`
+  - `OCF_WeapTypeSlingshot2H` \[`0x861~OCF.esp`\]
 
-- `WeapTypeStaff`
+- `WeapTypeStaff` \[`0x1E716~Skyrim.esm`\]
 
-  - `OCF_WeapTypeBlankStaff`
+  - `OCF_WeapTypeBlankStaff` \[`0x862~OCF.esp`\]
 
-  - `OCF_WeapTypeStaff`
+  - `OCF_WeapTypeStaff` \[`0x863~OCF.esp`\]
 
 ### Type B
 
-- ~~`OCF_WeapTypeCurvedSword1H` - Any 1H blade that's curved. Includes all weapons with the keywords 'OCF_WeapTypeSaber1H' or 'OCF_WeapTypeScimitar1H', and any weapons with the keyword 'OCF_WeapTypeSword1H' that also fit the description.~~ **UNUSED**
+- ~~`OCF_WeapTypeCurvedSword1H` \[`0x864~OCF.esp`\] – Any 1H blade that's curved. Includes all weapons with the keywords `OCF_WeapTypeSaber1H` or `OCF_WeapTypeScimitar1H`, and any weapons with the keyword `OCF_WeapTypeSword1H` that also fit the description.~~ **UNUSED**
 
-- ~~`OCF_WeapTypeCurvedSword2H` - Any 2H blade that's curved. Includes all weapons with the keywords 'OCF_WeapTypeSaber2H' or 'OCF_WeapTypeScimitar2H', and any weapons with the keyword 'OCF_WeapTypeGreatsword2H' that also fit the description.~~ **UNUSED**
+- ~~`OCF_WeapTypeCurvedSword2H` \[`0x865~OCF.esp`\] – Any 2H blade that's curved. Includes all weapons with the keywords `OCF_WeapTypeSaber2H` or `OCF_WeapTypeScimitar2H`, and any weapons with the keyword `OCF_WeapTypeGreatsword2H` that also fit the description.~~ **UNUSED**
 
-- ~~`OCF_WeapTypeWakizashi1H` - Any 1H blade with the name "Wakizashi". Includes any weapons with the keywords 'OCF_WeapTypeTanto1H' or 'OCF_WeapTypeKatana1H' that fit the description.~~ **UNUSED**
+- ~~`OCF_WeapTypeWakizashi1H` \[`0x822~OCF.esp`\] – Any 1H blade with the name "Wakizashi". Includes any weapons with the keywords `OCF_WeapTypeTanto1H` or `OCF_WeapTypeKatana1H` that fit the description.~~ **UNUSED**
 
 ---
