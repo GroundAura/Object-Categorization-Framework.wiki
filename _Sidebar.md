@@ -9,7 +9,6 @@
 #### **CELL [`CELL`]**
 
 - [Plane](https://github.com/GroundAura/Object-Categorization-Framework/wiki/FormList-Reference#plane)
-
 - [Temperature](https://github.com/GroundAura/Object-Categorization-Framework/wiki/FormList-Reference#temperature)
 
 #### **CONTAINER [`CONT`]**
@@ -19,7 +18,6 @@
 #### **DOOR [`DOOR`]**
 
 - [Trap](https://github.com/GroundAura/Object-Categorization-Framework/wiki/FormList-Reference#trap)
-
 - [Type](https://github.com/GroundAura/Object-Categorization-Framework/wiki/FormList-Reference#type-1)
 
 #### **EXPLOSION [`EXPL`]**
